@@ -18,7 +18,7 @@ def _engine():
     return Kokoro(MODEL, VOICES)
 
 
-def speak(text, voice="am_michael", speed=0.95):
+def speak(text, voice="am_michael", speed=1.08):
     """returns mono float32 at 24 kHz with leading/trailing silence trimmed."""
     lang = "en-gb" if voice.startswith("b") else "en-us"
     samples, sr = _engine().create(text, voice=voice, speed=speed, lang=lang)

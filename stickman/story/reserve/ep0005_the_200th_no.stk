@@ -1,66 +1,50 @@
-@ep TMS-0005 | 199 Labels Said No. The 200th Letter Was Different. | NIGHT | Setbacks | quiet loss
-premise: A songwriter opens his two hundredth rejection on the same night he learns that the one person who loved every song he wrote is running out of time.
-hook: What was inside the two hundredth envelope?
-final: A guitar case open on a train platform, a few coins inside, and a handwritten setlist titled For Nana.
-synopsis: For six years Mr Stickman mailed songs to record labels and collected rejection letters in a shoebox. His grandmother kept a second box with every demo he ever made. The night the two hundredth letter arrives, he finally understands who he was writing for.
+@ep TMS-0005 | His 200th Rejection Had One Handwritten Line | NIGHT | Setbacks | quiet loss
+premise: The night his two hundredth rejection arrives with one handwritten line asking him to cut a verse, a songwriter sits with the grandmother who has kept every song he ever made.
+hook: What did the one handwritten line on rejection number 200 say, and would he do it?
+final: Mr Stickman playing on a train platform, the lyric sheet of Song 41 beside him with the label-friendly verse crossed out and the first version restored.
+synopsis: For six years Mr Stickman mailed songs to labels and kept every rejection in a shoebox. The two hundredth is another no, but someone has added one line in pen: lose the second verse and send it again. That same night he sits with his Nana, who has been keeping a box of her own.
+closing: He let go of the only maybe in six years. Would you have cut the verse?
+object: the lyric sheet of Song 41
 tags: stickman, animated story, setbacks, music, rejection, grandmother, short film
-thumb: b02 | REJECTION|#200
+thumb: b02 | 200 NOS.|ONE LINE IN PEN.
 cast hero: Mr Stickman; acc=scarf,beanie; cap=60,70,110; voice=am_michael
-cast nana: Nana Ruth; acc=glasses,bow; tint=255,210,190; voice=af_sarah
-cast nurse: Nurse Joy; acc=ponytail; tint=180,230,220; voice=af_nicole
+cast nana: Nana Odette; acc=glasses,bow; tint=255,210,190; voice=af_sarah
+cast nurse: Nurse Priya; acc=ponytail; tint=180,230,220; voice=af_nicole
 cast kid: Kid; acc=cap; cap=230,180,60; voice=af_sky
-# s01 apartment night rain sad | hero x=540 act=stand f=1 p=letter
-b01 [hero act=hold e=normal] (sfx rain) It was raining the night the envelope came. Thin. White. A record label logo in the ~corner~.
-b02 {note x=540 y=820 hot=1: WE REGRET TO INFORM YOU / NOT THE RIGHT FIT} (sfx paper) He didn't need to open it. He opened it ~anyway~.
-b03 [hero act=sit_floor e=sad p=box] {card REJECTIONS 200} He dropped it into the shoebox with the others. Two hundred letters. Six years of ~no~.
-b04 [hero act=hug_knees e=closed] (pause 1.0) Some were kind. Most were printed forms. One was just his own envelope sent back, ~unopened~.
-b05 [hero act=phone e=wide p=phone] (sfx buzz) Then his phone buzzed. It was the hospital. It was about ~Nana~.
-# s02 bedroom day clear warm | card=SIX_YEARS_EARLIER | nana x=320 act=sit_chair f=1; hero x=700 act=sit_floor f=-1 p=guitar
-b06 Six years earlier, his first song had an audience of exactly ~one~.
-b07 [hero act=sit_floor p=guitar e=happy] (sfx strum) He played it on the floor of Nana's bedroom, on a guitar with five working ~strings~.
-b08 [nana act=cheer e=happy] @nana That one goes in the box. The ~good~ box.
-b09 She had an old cookie tin where she kept every recording he made her. She labeled each one by hand, with the ~date~.
-b10 [hero act=talk e=happy] @hero One day, Nana, you'll hear me on the ~radio~.
-b11 [nana act=point e=happy] @nana I don't need the radio. I've got the ~original~.
-# s03 office day clear neutral | hero x=-60 act=stand f=1 p=letter
-b12 [hero to=540] (sfx whoosh) {card YEAR 2} So he recorded. He mailed demos. He waited. The letters started to ~come~.
-b13 {note x=540 y=800 hot=2: THANK YOU FOR YOUR SUBMISSION / NOT FOR US} [hero act=slump e=sad] Every rejection felt like a door closing on a hallway with no ~end~.
-b14 [hero act=type e=normal p=null] {card YEAR 4|bar=0.5} He took a day job entering numbers into spreadsheets. He wrote songs on the bus, in the margins of ~invoices~.
-b15 [hero act=think e=sad] He played smaller and smaller rooms. Then, for a while, no rooms at ~all~.
-b16 [hero act=stand e=normal] (pause 0.6) But every new song still went to one place first. The cookie ~tin~.
-# s04 hospital night clear sad | nana x=330 y=1172 act=lie f=1 e=closed; nurse x=980 act=stand f=-1
-b17 [hero x=1150 to=760 move=run] (sfx heartbeat) He ran the whole way from the bus stop. The nurse met him in the ~hallway~.
-b18 [nurse act=talk e=sad] @nurse She's comfortable. But it's her heart. It could be days. It could be ~tonight~.
-b19 [hero act=stand e=sad] He sat by the bed and held her hand. It felt lighter than he ~remembered~.
-b20 [nana e=normal] @nana Did you bring your ~guitar~?
-b21 [hero act=shrug e=sad] @hero Nana, I came straight from ~home~.
-b22 [nana act=lie e=happy] (pause 0.8) @nana Then hum it. I'll know which ~one~.
-# s05 hospital night clear quiet | nana x=330 y=1172 act=lie f=1 e=closed; hero x=740 act=sit_chair f=-1
-b23 (sfx hum) So he hummed. Quietly, so he wouldn't wake the man in the next ~bed~.
-b24 {lab hero=SONG 1} He hummed the first song. The five-string song. She smiled with her eyes ~closed~.
-b25 He hummed the ones the labels said were too slow. Too sad. Too ~old fashioned~.
-b26 [hero act=think] Somewhere around the twentieth song, he noticed something. She knew every ~word~.
-b27 [nana e=happy] @nana Song forty-one. You changed the second verse. The first version was ~better~.
-b28 [hero act=cry e=sad] (pause 1.0) Two hundred strangers had listened for thirty seconds. One person had listened to every ~note~.
-# s06 hospital dawn clear grief | nana x=330 y=1172 act=lie f=1 e=closed; hero x=740 act=slump f=-1; nurse x=980 act=stand f=-1
-b29 (sfx monitor) Nana Ruth died a little after sunrise. The song he was humming didn't have an ending ~yet~.
-b30 [nurse act=talk e=sad p=box] @nurse She asked me to give you this. She said you'd know what it ~was~.
-b31 [hero act=hold p=box e=sad] It was the cookie tin. Inside, two hundred and twelve recordings. Each with a date in her ~handwriting~.
-b32 {note x=540 y=780 hot=2: FOR WHEN THE LETTERS / GET HEAVY} [hero act=kneel e=closed] Taped to the lid was a note. Her writing was ~shaky~.
-b33 [hero act=hug_knees e=sad] (pause 1.2) He had kept a box of every no. She had kept a box of every ~yes~.
-# s07 apartment night clear quiet | hero x=540 act=sit_floor f=1 p=letter
-b34 [hero act=sit_floor e=sad] A week later, he took the shoebox of rejections down from the ~shelf~.
-b35 He didn't burn them. That felt too dramatic. Nana would have rolled her ~eyes~.
-b36 [hero act=stand e=normal p=null] He put them in the recycling, one by one. It took about four ~minutes~.
-b37 [hero act=think e=normal] (pause 0.8) He realized he'd spent six years asking strangers for permission to do the thing he already ~loved~.
-# s08 station night clear hopeful | board=PLATFORM_2_-_LAST_TRAIN_23:40 | hero x=-60 act=stand f=1 p=guitar; kid x=900 act=stand f=-1 s=1.0
-b38 [hero to=420] (sfx train) So on Friday night, he took the guitar to the train station. It had six strings ~now~.
-b39 [hero act=sit_floor p=guitar e=normal] (sfx strum) He opened the case, put down a handwritten sign, and played song forty-one. The ~first~ version.
-b40 Most people walked past. A few dropped coins. One man filmed for ten seconds and then ~missed~ his train.
-b41 [kid to=700 act=stand e=wide] A little kid stopped and stayed for the whole ~song~.
-b42 [kid act=talk e=happy] @kid Is that on the ~radio~?
-b43 [hero act=sit_floor e=happy] @hero No. It's the ~original~.
-# s09 station night clear warm | board=PLATFORM_2_-_LAST_TRAIN_23:40 | hero x=420 act=sit_floor f=1 p=guitar e=happy
-b44 {sign x=540 y=1150: SONGS FOR NANA} (sfx strum) He still plays there most Fridays. Nobody has offered him a ~record deal~.
-b45 [hero act=sit_floor e=closed] He doesn't send letters anymore. He records every new song, writes the date on it by hand, and puts it in a cookie ~tin~.
-b46 (pause 1.4) (sfx train) The labels were right about one thing. His songs weren't for everyone. They were for ~someone~.
+# s01 apartment night rain sad | when=now | hero x=540 act=stand f=1 p=letter
+b01 [hero act=hold] (sfx paper) Rejection number two hundred came on a rainy ~Tuesday~.
+b02 {note x=540 y=760 hot=1: NOT FOR US AT THIS TIME. / in pen: Lose the porch light verse. / Make it upbeat. Send it again.} The usual printed no. But underneath, someone had written one line in ~pen~.
+b03 [hero act=sit_floor p=box] {card REJECTIONS 200} Six years. Two hundred letters in a shoebox. And the first one that said ~maybe~.
+b04 [hero act=write p=pen] {note x=540 y=720 hot=2 strike=1: SONG 41 / You left the porch light on / We're burning up tonight} It was song forty-one. By midnight he had already rewritten the ~verse~.
+b05 [hero act=phone p=phone] (sfx buzz) {popup hot=2: CITY HOSPITAL / Your grandmother / is asking for you} Then his phone buzzed. It was about ~Nana~.
+b06 [hero act=stand p=null] (pause 0.6) Nana had heard song forty-one before anyone. The first ~version~.
+# s02 bedroom day clear warm | when=past card=SIX_YEARS_EARLIER | nana x=320 act=sit_chair f=1 p=box; hero x=700 act=sit_floor f=-1 p=guitar
+b07 [hero act=sit_floor p=guitar] Six years earlier, his songs had an audience of one, and a guitar with five working ~strings~.
+b08 [nana act=cheer] @nana That one goes in the box. The ~good~ box.
+b09 {note x=540 y=740 hot=1: SONG 41 / You left the porch light on} She kept every recording in a cookie tin, dated by hand. Forty-one was her ~favorite~.
+b10 [nana act=point] @nana The labels can keep the radio. I've got the ~original~.
+# s03 hospital night clear sad | when=now | nana x=330 y=1172 act=lie f=1; nurse x=980 act=stand f=-1; hero x=1150 act=stand f=-1
+b11 [hero to=760 move=run] (sfx heartbeat) He ran from the bus stop. Nurse Priya met him in the ~hallway~.
+b12 [nurse act=talk] @nurse It's her heart. It could be days. It could be ~tonight~.
+b13 [nana act=lie] {lab nana=NANA} @nana No guitar? Then hum. I'll know which ~one~.
+# s04 hospital night clear quiet | when=now | nana x=330 y=1172 act=lie f=1; hero x=740 act=sit_chair f=-1
+b14 {card SONG 1} So he hummed, softly, so he wouldn't wake the man in the next ~bed~.
+b15 {card SONG 20|bar=0.5} The slow ones. The sad ones. The ones the labels called old ~fashioned~.
+b16 [hero act=think] {card SONG 41|bar=1.0} He hummed forty-one the new way. The way the letter ~asked~.
+b17 [nana act=lie] @nana You changed the second verse. The first was ~better~.
+b18 [hero act=slump] (pause 1.0) Two hundred strangers had listened for thirty seconds. She had listened to every ~note~.
+# s05 hospital dawn clear grief | when=now | nana x=330 y=1172 act=lie f=1; hero x=740 act=slump f=-1; nurse x=980 act=stand f=-1 p=box
+b19 [hero act=kneel] (pause 1.2) (sfx heartbeat) Nana died a little after ~sunrise~.
+b20 [hero act=hold p=box; nurse p=null] {card RECORDINGS 212} Nurse Priya gave him the cookie tin. Two hundred and twelve recordings, each dated in her ~hand~.
+b21 [hero act=sit_floor p=box] {note x=540 y=740 hot=1: FOR WHEN THE LETTERS / GET HEAVY. - NANA} Taped inside the lid was a ~note~.
+b22 [hero act=hug_knees p=null] (pause 1.2) He had kept a box of every no. She had kept a box of every ~yes~.
+# s06 apartment night clear quiet | when=now | hero x=540 act=sit_chair f=1 p=letter
+b23 {text size=56 y=700 hot=1: SONG 41 - NEW VERSION} The new version was on the table, ready to post. One stamp and an ~envelope~.
+b24 [hero act=hold p=letter] The only maybe in six years. The closest he had ever ~come~.
+b25 [hero act=stand p=box] (sfx paper) (pause 1.2) He folded the letter, put it in the shoebox with the other hundred and ninety-nine, and closed the ~lid~.
+# s07 station night clear hopeful | when=now board=PLATFORM_2_-_LAST_TRAIN_23:40 | hero x=-60 act=stand f=1 p=guitar; kid x=1150 act=stand f=-1
+b26 [hero to=420] (sfx train) On Friday night he took his guitar to the station. Six strings ~now~.
+b27 [hero act=sit_floor p=guitar] {note x=540 y=700 hot=2 strike=1: SONG 41 / We're burning up tonight / You left the porch light on} He propped the lyric sheet against the case and played forty-one. The first ~version~.
+b28 [kid to=700] Most people walked past. One kid stayed for the whole ~song~.
+b29 [kid act=talk] @kid Is that on the ~radio~?
+b30 [hero act=sit_floor p=guitar] @hero No. It's the ~original~.

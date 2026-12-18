@@ -1,64 +1,47 @@
-@ep TMS-0015 | He Wrote Her a Song Every Year. She Never Heard One. | SPOT | Relationships | quiet loss
-premise: For ten years Mr Stickman writes a birthday song for the girl he loved in school and never sends any of them, until he finally sings one in public and she is not there to hear it.
-hook: Why does a man keep writing songs for someone he hasn't spoken to in ten years?
-final: A guitar case open on a stage floor, ten folded song sheets inside, one of them missing.
-synopsis: Mr Stickman never told Lena how he felt. So every year on her birthday he wrote her a song and put it in a drawer. On the tenth birthday, he finally gets up the courage to sing one out loud, and learns what the songs were really for.
-tags: stickman, animated story, relationships, first love, music, letting go, short film
-thumb: b02 | 10 SONGS.|NEVER SENT.
+@ep TMS-0015 | He Wrote Her a Song Every Year. Then Her Fiancé Asked Him to Play. | SPOT | Relationships | quiet loss
+premise: For ten years Mr Stickman writes a birthday song for the girl he loved in music class and never sends one. Then her fiancé books him to play at their engagement party, and he has one chance to sing the song she asked him for.
+hook: Will he finally sing her the song, in front of the man she is about to marry?
+final: A guitar case on a dark street, ten folded song sheets inside, the lid closing on song ten.
+synopsis: In music class Iris asked Mr Stickman to write her a song. He wrote it that night and never gave it to her, then wrote one every birthday for ten years. When her fiancé Nico asks him to play at their engagement party, song ten is on the music stand and eighty people are listening. He has to decide what those songs were for.
+closing: Song ten stayed unsung. Was keeping quiet the kind choice, or the cowardly one?
+object: song ten, the folded sheet called Borrowed Pencil
+tags: stickman, animated story, relationships, first love, music, unspoken feelings, short film
+thumb: b15 | TEN SONGS FOR HER.|HER FIANCE IS LISTENING.
 cast hero: Mr Stickman; acc=scarf; voice=am_michael
-cast lena: Lena; acc=ponytail,bow; hair=200,140,60; tint=255,215,180; voice=af_sky
-cast host: Max; acc=beanie,glasses; cap=46,92,255; voice=am_eric
-cast fan: Girl at the bar; acc=hair; hair=60,40,30; tint=255,200,150; voice=af_bella
-# s01 stage night clear tense | cones=gold@540 | hero x=540 act=stand f=1 p=guitar
-b01 [hero act=stand e=wide] (sfx heartbeat) Open mic night. Mr Stickman had a guitar, a folded sheet of paper, and ten years of ~songs~.
-b02 [hero act=hold e=sad] {card SONG 10 OF 10} Every single one of them was for the same girl. She had never heard ~any~ of them.
-b03 [host act=talk e=happy] @host Next up. First time on stage. Give it up for ~Mr Stickman~!
-b04 (pause 1.0) His hands were shaking so badly the strings were already out of ~tune~.
-# s02 classroom day clear warm | card=TEN_YEARS_EARLIER | hero x=360 act=sit_chair f=1 p=book; lena x=700 act=sit_chair f=-1 p=pen
-b05 Ten years earlier, Lena sat two desks in front of him in music ~class~.
-b06 [lena act=talk e=happy] She laughed at everything. She hummed when she ~concentrated~. She always borrowed his ~pencil~.
-b07 [lena act=talk e=happy] @lena You play guitar? You should write a song ~sometime~. Write one for ~me~.
-b08 [hero act=talk e=wide] @hero Ha. Sure. ~Maybe~.
-b09 [hero act=think e=happy] He went home and wrote one that night. It took him six hours. It was ~terrible~. He loved ~it~.
-b10 [hero act=slump e=sad] (pause 0.6) He never gave it to her. Every time he tried, the words got stuck somewhere between his chest and his ~mouth~.
-# s03 hallway day clear sad | lena x=700 act=stand f=-1 p=bag; hero x=360 act=stand f=1
-b11 [lena act=wave e=happy] At graduation, Lena told everyone she was moving to another city for ~university~.
-b12 [lena act=talk e=happy] @lena Keep playing, okay? I want to hear you on the radio ~someday~.
-b13 [hero act=wave e=sad] @hero Okay. ~Someday~.
-b14 [lena x=700 to=1150] (sfx door) And she was gone. With his ~pencil~.
-b14a [hero act=stand e=sad] He stood in the hallway long after everyone left, holding a song that didn't have anywhere to ~go~.
-# s04 bedroom night clear quiet | hero x=540 act=sit_chair f=1 p=guitar
-b15 [hero act=sit_chair e=normal] {card YEAR 2} On her next birthday, he wrote another song. He didn't send it. He put it in a ~drawer~.
-b16 [hero act=write e=normal] {card YEAR 5|bar=0.5} Year five. He was working at an office. He still wrote one every ~year~.
-b17 [hero act=think e=sad] {card YEAR 8|bar=0.8} Year eight. He saw on social media that she was engaged. He wrote that year's song ~anyway~.
-b18 [hero act=hug_knees e=sad] It was the saddest one. It was also, by far, the ~best~.
-b19 (pause 0.8) He knew it was strange. A man in his late twenties, writing songs for a girl from music class. But the drawer was the only place he ever said what he ~felt~.
-# s05 cafe day clear neutral | host x=760 act=stand f=-1; hero x=360 act=sit_chair f=1 p=cup
-b20 [host act=talk e=happy] @host You write songs? Come to open mic. Thursday. Five minutes. What's the ~worst~ that could happen?
-b21 [hero act=talk e=normal] @hero I could forget every word in front of strangers and die of ~embarrassment~.
-b22 [host act=shrug e=happy] @host That's not the worst. The worst is writing for ten years and nobody ever ~hearing~ it.
-b23 [hero act=think e=wide] (pause 1.0) He thought about that drawer for three ~days~. Then he signed up.
-b23a [hero act=write e=normal] He practiced every night. Song ten, over and over, until his neighbors knew the words better than ~he~ did.
-# s06 stage night clear tense | cones=gold@540 | hero x=540 act=sit_chair f=1 p=guitar; fan x=950 act=sit_chair f=-1
-b24 [hero act=sit_chair e=wide] (sfx strum) So here he was. He looked out at the crowd, half hoping. Half terrified. She wasn't ~there~.
-b25 [hero act=sit_chair e=sad] Of course she wasn't. She lived in another city. She had a husband. She had no idea this song ~existed~.
-b26 [hero act=sit_chair e=closed] (sfx strum) He played it anyway. Song ten. The one called Borrowed ~Pencil~.
-b27 (pause 1.2) His voice cracked on the first line. By the chorus, it ~didn't~.
-b28 [fan act=sit_chair e=sad] At the bar, a girl he had never met put down her drink and ~listened~.
-b29 [hero act=stand e=normal] (sfx applause) When he finished, the room was quiet for one second. Then everyone ~clapped~.
-# s07 street night clear quiet | hero x=380 act=stand f=1 p=guitar; fan x=700 act=stand f=-1
-b30 [fan act=talk e=sad] @fan That song. Who was it ~for~?
-b31 [hero act=talk e=normal] @hero A girl from music class. Ten years ago. She never heard ~it~.
-b32 [fan act=talk e=sad] @fan I had a boy from music class. I never told him ~either~. I thought I was the only one who kept the ~drawer~.
-b33 [hero act=stand e=wide] (pause 1.0) For a moment, neither of them said anything. Two strangers with the same ~drawer~.
-b34 [fan act=wave e=happy] @fan Thank you. I think I needed to hear that someone else ~sang~ theirs.
-b34a [fan x=700 to=1150] She walked off into the night. He never learned her ~name~.
-# s08 bedroom night clear quiet | hero x=540 act=sit_chair f=1 p=letter
-b35 [hero act=hold e=normal] That night, he took out all ten songs. He read them one by ~one~.
-b36 [hero act=think e=sad] He finally understood. They were never really for Lena. She was ~happy~. She had her own life, her own ~songs~.
-b37 [hero act=write e=normal] They were for the boy who was too scared to say anything. He had been carrying that boy around for ten ~years~.
-b38 [hero act=hold e=happy] He put nine songs back in the drawer. He left the tenth one on the stage the next week, for anyone who needed it. And then he closed the ~drawer~.
-b38a [hero act=think e=happy] It didn't feel like losing her. She had never been his to lose. It felt like putting down something very ~heavy~.
-# s09 park day clear hope | seed=25 | hero x=420 act=sit_chair f=1 p=guitar
-b39 [hero act=sit_chair e=happy] (sfx strum) He still writes songs. New ones. Not for anyone in particular. He plays them out loud ~now~.
-b40 (pause 1.0) Lena never heard a single one. He has made peace with that. Some songs aren't meant to reach the person. They're meant to set you ~free~.
+cast iris: Iris; acc=ponytail,bow; hair=200,140,60; tint=255,215,180; voice=af_sky
+cast nico: Nico; acc=glasses,tie; tint=230,200,170; voice=am_eric
+# s01 cafe night clear warm | when=now seed=15 | hero x=380 act=stand f=1 p=guitar; nico x=720 act=stand f=-1
+b01 [nico act=wave e=happy] (sfx applause) {text size=84 y=300 hot: IRIS + NICO} An engagement party. Fairy lights, eighty guests, and one guitar player who wanted to be anywhere ~else~.
+b02 [nico act=talk e=happy] @nico Iris says you were the boy with the guitar in music class. Play something for her? It's a ~surprise~.
+b03 [hero act=hold e=wide] {note x=540 y=780 hot=1: SONG 10 / BORROWED PENCIL} In his guitar case were ten folded songs. Every one of them was for ~Iris~.
+b04 (pause 0.8) She had never heard a single one. That started with a borrowed ~pencil~.
+# s02 classroom day clear warm | when=past card=TEN_YEARS_EARLIER | hero x=360 act=sit_chair f=1 p=guitar; iris x=700 act=sit_chair f=-1 p=pen
+b05 [iris act=talk e=happy] Iris sat two desks ahead in music class. She hummed when she concentrated. She always borrowed his ~pencil~.
+b06 [iris act=talk e=happy] @iris You play guitar? Write me a song ~sometime~.
+b07 [hero act=write p=paper e=happy] {note x=540 y=760 hot=1: BORROWED PENCIL / for Iris} He wrote it that night. Six hours. It was ~terrible~. He loved ~it~.
+b08 [hero act=slump e=sad; iris x=700 to=1150] He never gave it to her. Then she moved away, still holding his ~pencil~.
+# s03 bedroom night clear quiet | when=past | hero x=540 act=sit_chair f=1 p=paper
+b09 [hero act=write e=normal] {card YEAR 2} Every birthday after that, he wrote her another song, and put it in a ~drawer~.
+b10 [hero act=think e=sad] {card YEAR 8|bar=0.8} The year he heard she was engaged, he wrote the best one of ~all~.
+# s04 hallway night clear tense | when=now | hero x=380 act=stand f=1 p=guitar; iris x=-60 act=stand f=1
+b11 [iris to=700 f=-1 act=wave e=happy] Backstage, someone tapped his shoulder. Iris. Ten years older. Same ~laugh~.
+b12 [iris act=talk e=happy] @iris Nico says you still write. Did you ever write the one for ~me~?
+b13 [hero act=hold e=wide] (pause 0.8) The true answer was folded in his case. Ten ~times~.
+b14 [hero act=talk e=normal] @hero You'll have to ~listen~.
+# s05 stage night clear tense | when=now cones=gold@540 | hero x=540 act=sit_chair f=1 p=guitar; iris x=860 act=sit_chair f=-1; nico x=980 act=sit_chair f=-1
+b15 [hero act=sit_chair e=wide] {note x=540 y=760 hot=1: BORROWED PENCIL / verse 1} He unfolded song ten on the music stand. Eighty faces. One of them was ~hers~.
+b16 [hero act=sit_chair e=closed] (sfx ding) He played the first four chords. Iris tilted her head. He used to hum those chords in ~class~.
+b17 [nico act=sit_chair e=happy] {bubble x=900 y=520: THANK YOU} Next to her, Nico squeezed her hand and mouthed, thank ~you~.
+b18 (pause 1.2) One more bar and the words would start. Ten years of them. In front of the man she was ~marrying~.
+b19 [hero act=sit_chair e=sad] (sfx paper) He folded the sheet. He changed key. And he played the silly song their whole class used to murder every ~Friday~.
+b20 [iris act=cheer e=happy; nico act=cheer e=happy] (sfx applause) Iris laughed until she cried. Everyone sang. Nobody heard the song he didn't ~sing~.
+# s06 cafe night clear quiet | when=now seed=15 | hero x=380 act=stand f=1 p=guitar; iris x=700 act=stand f=-1 p=pen
+b21 [iris act=hold e=happy] {lab iris=HIS PENCIL} Later, Iris found him packing up. She held out an old yellow ~pencil~.
+b22 [iris act=talk e=happy] @iris I've had this for ten years. I always meant to give it ~back~.
+b23 [hero act=talk e=normal] @hero Keep it. You might want to write something ~sometime~.
+b24 [iris act=talk e=sad] (pause 1.0) {bubble x=700 y=420: THOSE FOUR CHORDS?} @iris Those first chords. What was ~that~?
+b25 [hero act=shrug e=normal] @hero Just something I never ~finished~.
+b26 [iris x=700 to=1150] Nico called her name. She looked back once. Then she ~went~.
+# s07 street night clear quiet | when=now | hero x=540 act=kneel f=1 p=guitar
+b27 [hero act=hold p=paper e=sad] {note x=540 y=760 hot=1: SONG 10 / BORROWED PENCIL / for Iris} Outside, under a streetlight, he unfolded song ten one last ~time~.
+b28 [hero act=kneel e=closed] (sfx thud) {text size=96 y=320 hot: 10 / 10} He laid it in the case with the other nine, and closed the ~lid~.

@@ -16,6 +16,11 @@
      "x": 820,
      "act": "stand",
      "face": -1
+    },
+    "coach": {
+     "x": 240,
+     "act": "stand",
+     "face": 1
     }
    },
    "beats": [
@@ -30,20 +35,23 @@
      "sfx": [
       "heartbeat"
      ],
-     "key": "seven years old",
+     "card": "BEGINNERS: AGE 7",
+     "key": "old",
      "text": "The beginner swimming class had eight students. Seven of them were seven years old."
     },
     {
      "id": "b02",
      "actors": {
       "hero": {
-       "act": "hug_knees",
+       "act": "crouch",
        "expr": "sad"
       }
      },
-     "card": "AGE 41",
-     "key": "shaking",
-     "text": "The eighth was Mr Stickman. He was standing in the shallow end, and he was shaking."
+     "labels": {
+      "hero": "AGE 41"
+     },
+     "key": "Shaking",
+     "text": "The eighth was Mr Stickman. Standing in the shallow end. Shaking."
     },
     {
      "id": "b03",
@@ -66,228 +74,19 @@
       }
      },
      "speaker": "hero",
-     "key": "up to it",
+     "key": "it",
      "text": "I know. I'm working up to it."
-    },
-    {
-     "id": "b05",
-     "pause": 0.8,
-     "key": "did",
-     "text": "Nobody in the class knew why a grown man would put himself through this. Only one person in the building did."
-    },
-    {
-     "id": "b05a",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "sad"
-      }
-     },
-     "key": "him",
-     "text": "He was not doing this for himself. He was doing it for a boy who had stopped waiting for him."
     }
-   ]
+   ],
+   "when": "now",
+   "banner": "SHALLOW END"
   },
   {
    "id": "s02",
-   "location": "apartment",
-   "time": "day",
-   "weather": "clear",
-   "mood": "warm",
-   "cast": {
-    "leo": {
-     "x": 380,
-     "act": "stand",
-     "face": 1,
-     "prop": "bag"
-    },
-    "hero": {
-     "x": 720,
-     "act": "sit_chair",
-     "face": -1,
-     "prop": "book"
-    }
-   },
-   "beats": [
-    {
-     "id": "b06",
-     "key": "way",
-     "text": "Two years earlier, every Saturday started the same way."
-    },
-    {
-     "id": "b07",
-     "actors": {
-      "leo": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "leo",
-     "key": "around",
-     "text": "Dad, come to the pool! They have a slide that goes all the way around!"
-    },
-    {
-     "id": "b08",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "hero",
-     "key": "work",
-     "text": "Next week, buddy. Dad's got work."
-    },
-    {
-     "id": "b09",
-     "key": "since",
-     "text": "It was never work. Mr Stickman had almost drowned at a lake when he was nine. He had not been in water above his waist since."
-    },
-    {
-     "id": "b10",
-     "actors": {
-      "leo": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "scared",
-     "text": "He told Leo it was work because it was easier than telling him he was scared."
-    },
-    {
-     "id": "b11",
-     "actors": {
-      "leo": {
-       "x": 380,
-       "to": -80
-      }
-     },
-     "sfx": [
-      "door"
-     ],
-     "key": "all",
-     "text": "So Leo went with his mother, or his friends, or not at all."
-    },
-    {
-     "id": "b11a",
-     "actors": {
-      "hero": {
-       "act": "sit_chair",
-       "expr": "sad"
-      }
-     },
-     "key": "Saturdays",
-     "text": "Every time, Mr Stickman told himself the same thing. There will be other Saturdays."
-    },
-    {
-     "id": "b11b",
-     "key": "thought",
-     "text": "There were. Just not as many as he thought."
-    }
-   ],
-   "card": "TWO YEARS EARLIER"
-  },
-  {
-   "id": "s03",
-   "location": "apartment",
-   "time": "day",
-   "weather": "clear",
-   "mood": "quiet",
-   "cast": {
-    "hero": {
-     "x": 540,
-     "act": "stand",
-     "face": 1,
-     "prop": "phone"
-    }
-   },
-   "beats": [
-    {
-     "id": "b12",
-     "actors": {
-      "hero": {
-       "act": "phone",
-       "expr": "normal"
-      }
-     },
-     "key": "left",
-     "text": "Then one Saturday, Leo didn't ask. He just picked up his towel and left."
-    },
-    {
-     "id": "b13",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "sad"
-      }
-     },
-     "key": "either",
-     "text": "The next Saturday, he didn't ask either. Or the one after that."
-    },
-    {
-     "id": "b14",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "pause": 1.0,
-     "key": "answer",
-     "text": "Mr Stickman realized his son had stopped asking because he already knew the answer."
-    },
-    {
-     "id": "b15",
-     "actors": {
-      "hero": {
-       "act": "phone",
-       "expr": "wide"
-      }
-     },
-     "show": [
-      {
-       "kind": "popup",
-       "hot": 1,
-       "lines": [
-        "ADULT BEGINNER CLASS",
-        "FULL",
-        "KIDS CLASS: 1 SPOT"
-       ]
-      }
-     ],
-     "key": "spot",
-     "text": "That night he searched for adult swimming lessons. The adult class was full. The children's class had one spot left."
-    },
-    {
-     "id": "b16",
-     "actors": {
-      "hero": {
-       "act": "type",
-       "expr": "normal"
-      }
-     },
-     "key": "out of it",
-     "text": "He signed up before he could talk himself out of it."
-    },
-    {
-     "id": "b16a",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "normal"
-      }
-     },
-     "key": "happen",
-     "text": "He did not tell Leo. If he failed, at least his son would never have to watch it happen."
-    }
-   ]
-  },
-  {
-   "id": "s04",
    "location": "gym",
    "time": "day",
    "weather": "clear",
-   "mood": "tense",
+   "mood": "warm",
    "cast": {
     "coach": {
      "x": 760,
@@ -307,19 +106,20 @@
    },
    "beats": [
     {
-     "id": "b17",
+     "id": "b05",
      "actors": {
       "coach": {
        "act": "talk",
        "expr": "happy"
       }
      },
+     "card": "WEEK 1",
      "speaker": "coach",
      "key": "bubbles",
-     "text": "Week one. We put our faces in the water and blow bubbles."
+     "text": "Faces in the water. Blow bubbles."
     },
     {
-     "id": "b18",
+     "id": "b06",
      "actors": {
       "kid": {
        "act": "jump",
@@ -330,7 +130,7 @@
      "text": "Pip put his whole head under and came up laughing."
     },
     {
-     "id": "b19",
+     "id": "b07",
      "actors": {
       "hero": {
        "act": "crouch",
@@ -340,11 +140,11 @@
      "sfx": [
       "heartbeat"
      ],
-     "key": "sat down",
+     "key": "down",
      "text": "Mr Stickman put his chin in. Then his mouth. Then he stood up so fast he slipped and sat down."
     },
     {
-     "id": "b20",
+     "id": "b08",
      "actors": {
       "kid": {
        "act": "talk",
@@ -352,119 +152,156 @@
       }
      },
      "speaker": "kid",
-     "key": "too five",
+     "key": "five",
      "text": "It's okay. I was scared on my first day too. When I was five."
     },
     {
-     "id": "b21",
+     "id": "b09",
      "actors": {
       "hero": {
-       "act": "stand",
-       "expr": "happy"
-      }
-     },
-     "labels": {
-      "hero": "WEEK 1"
-     },
-     "key": "again",
-     "text": "He laughed, which surprised him. Then he tried again."
-    },
-    {
-     "id": "b21a",
-     "actors": {
-      "coach": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "coach",
-     "key": "wet",
-     "text": "Most adults quit after the first class. Their pride gets wet."
-    },
-    {
-     "id": "b21b",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "hero",
-     "key": "rest",
-     "text": "My pride drowned years ago. I'm only here for the rest of me."
-    }
-   ]
-  },
-  {
-   "id": "s05",
-   "location": "street",
-   "time": "dusk",
-   "weather": "clear",
-   "mood": "neutral",
-   "cast": {
-    "hero": {
-     "x": -60,
-     "act": "stand",
-     "face": 1,
-     "prop": "bag"
-    }
-   },
-   "beats": [
-    {
-     "id": "b22",
-     "actors": {
-      "hero": {
-       "to": 540
-      }
-     },
-     "card": "WEEK 6",
-     "bar": 0.3,
-     "key": "dentist",
-     "text": "He went every Tuesday and Thursday. He told no one at home. He told work he had a dentist."
-    },
-    {
-     "id": "b23",
-     "actors": {
-      "hero": {
-       "act": "stand",
+       "act": "walk",
+       "prop": "bag",
        "expr": "normal"
       }
      },
-     "key": "back",
-     "text": "By week six he could float for ten seconds, if somebody held his back."
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "TO: WORK",
+        "TUE + THU 5PM",
+        "DENTIST"
+       ]
+      }
+     ],
+     "key": "nobody",
+     "text": "Twice a week, he told work he had a dentist. At home, he told nobody."
     },
     {
-     "id": "b24",
+     "id": "b10",
+     "actors": {
+      "coach": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "coach",
+     "key": "you now",
+     "text": "Most adults quit after one class. So why you? Why now?"
+    },
+    {
+     "id": "b11",
      "actors": {
       "hero": {
        "act": "think",
        "expr": "sad"
       }
      },
-     "key": "at all",
-     "text": "By week eight he could swim the width of the pool, if he didn't think about the bottom at all."
+     "pause": 0.8,
+     "key": "bag",
+     "text": "He didn't answer. The answer was two years old, and it carried a swim bag."
+    }
+   ],
+   "when": "now",
+   "banner": "SHALLOW END"
+  },
+  {
+   "id": "s03",
+   "location": "apartment",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "rafi": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    },
+    "hero": {
+     "x": 720,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "rafi": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "rafi",
+     "key": "around",
+     "text": "Dad, come to the pool! The slide goes all the way around!"
     },
     {
-     "id": "b25",
-     "pause": 0.6,
-     "key": "alone",
-     "text": "The kids moved up to the deep end in week ten. Mr Stickman stayed behind in the shallow end, alone."
-    },
-    {
-     "id": "b25a",
+     "id": "b13",
      "actors": {
       "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 720,
+       "y": 420,
+       "text": "NOT TODAY. WORK."
+      }
+     ],
+     "speaker": "hero",
+     "key": "Work",
+     "text": "Not today, buddy. Work."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "key": "since",
+     "text": "It was never work. At nine, he had nearly drowned in a lake. He hadn't been in deep water since."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "rafi": {
        "act": "slump",
        "expr": "sad"
       }
      },
-     "key": "world was",
-     "text": "He watched them jump in, one after another, like it was the easiest thing in the world. For them, it was."
+     "card": "SATURDAY 9:00",
+     "key": "left",
+     "text": "Every Saturday at nine, Rafi asked. Then one Saturday, he just picked up his bag and left."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "rafi": {
+       "x": 380,
+       "to": -80
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "again",
+     "text": "After that, he never asked again."
     }
-   ]
+   ],
+   "when": "past",
+   "card": "TWO YEARS EARLIER"
   },
   {
-   "id": "s06",
+   "id": "s04",
    "location": "gym",
    "time": "day",
    "weather": "clear",
@@ -483,7 +320,19 @@
    },
    "beats": [
     {
-     "id": "b26",
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "card": "WEEK 10",
+     "key": "shallow",
+     "text": "In week ten, the kids moved to the deep end. Mr Stickman stayed in the shallow end."
+    },
+    {
+     "id": "b18",
      "actors": {
       "coach": {
        "act": "talk",
@@ -492,10 +341,10 @@
      },
      "speaker": "coach",
      "key": "stopping",
-     "text": "You can do this. Your body is ready. It's your head that keeps stopping."
+     "text": "Your body's ready. It's your head that keeps stopping."
     },
     {
-     "id": "b27",
+     "id": "b19",
      "actors": {
       "hero": {
        "act": "talk",
@@ -507,43 +356,48 @@
      "text": "My head has a very good memory."
     },
     {
-     "id": "b28",
+     "id": "b20",
      "actors": {
       "coach": {
        "act": "point",
        "expr": "happy"
       }
      },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "OPEN SWIM",
+        "SATURDAY 9:00",
+        "DEEP END - LIFEGUARD: BEA"
+       ]
+      }
+     ],
      "speaker": "coach",
-     "key": "there",
-     "text": "Then give it a new one. Saturday, nine a.m. Open swim. Deep end. I'll be there."
+     "key": "chair",
+     "text": "Then give it a new one. Saturday, nine. Open swim. I'll be on the chair."
     },
     {
-     "id": "b29",
+     "id": "b21",
      "actors": {
       "hero": {
        "act": "think",
        "expr": "wide"
       }
      },
-     "key": "swimming",
-     "text": "Saturday, nine a.m. was exactly when Leo went swimming."
-    },
-    {
-     "id": "b29a",
-     "actors": {
-      "hero": {
-       "act": "hug_knees",
-       "expr": "sad"
-      }
-     },
-     "key": "week door",
-     "text": "He almost cancelled three times that week. Each time, he pictured Leo picking up his towel and walking out the door."
+     "pause": 1.0,
+     "key": "friends",
+     "text": "Saturday at nine was when Rafi swam. With his friends."
     }
-   ]
+   ],
+   "when": "now",
+   "banner": "DEEP END - 3M"
   },
   {
-   "id": "s07",
+   "id": "s05",
    "location": "gym",
    "time": "day",
    "weather": "clear",
@@ -552,47 +406,52 @@
     "hero": {
      "x": 540,
      "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    },
+    "coach": {
+     "x": 200,
+     "act": "sit_chair",
      "face": 1
     },
-    "leo": {
-     "x": 900,
-     "act": "sit_chair",
+    "rafi": {
+     "x": 1150,
+     "act": "stand",
      "face": -1,
      "prop": "bag"
     }
    },
    "beats": [
     {
-     "id": "b30",
+     "id": "b22",
      "actors": {
-      "leo": {
-       "act": "sit_chair",
-       "expr": "wide"
+      "rafi": {
+       "to": 880
       }
      },
      "sfx": [
-      "whoosh"
+      "door"
      ],
      "key": "end",
-     "text": "On Saturday, Leo walked in with his friends and stopped. His father was standing on the edge of the deep end."
+     "text": "On Saturday, Rafi walked in with his friends and stopped. His father was standing at the edge of the deep end."
     },
     {
-     "id": "b31",
+     "id": "b23",
      "actors": {
-      "leo": {
+      "rafi": {
        "act": "stand",
        "expr": "wide"
       }
      },
-     "speaker": "leo",
-     "key": "doing",
+     "speaker": "rafi",
+     "key": "here",
      "text": "Dad? What are you doing here?"
     },
     {
-     "id": "b32",
+     "id": "b24",
      "actors": {
       "hero": {
-       "act": "stand",
+       "act": "talk",
        "expr": "sad"
       }
      },
@@ -601,7 +460,21 @@
      "text": "Something I should've done two years ago."
     },
     {
-     "id": "b33",
+     "id": "b25",
+     "actors": {
+      "coach": {
+       "act": "raise",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "coach": "LIFEGUARD"
+     },
+     "key": "nodded",
+     "text": "Bea stood up on her chair, float in hand, and nodded."
+    },
+    {
+     "id": "b26",
      "actors": {
       "hero": {
        "act": "jump",
@@ -612,27 +485,24 @@
       "crack"
      ],
      "fx": "shake",
-     "key": "chair",
-     "text": "Then he jumped. Badly. With his eyes closed and his arms out like a falling chair."
+     "key": "board laughed",
+     "text": "He jumped. Badly. Arms out, like a dropped ironing board. Rafi's friends laughed."
     },
     {
-     "id": "b34",
-     "pause": 1.2,
-     "key": "nine",
-     "text": "For three long seconds, there was nothing but noise and blue and that old lake from when he was nine."
-    },
-    {
-     "id": "b35",
+     "id": "b28",
      "actors": {
       "hero": {
        "act": "breathe",
        "expr": "happy"
       }
      },
-     "key": "wall",
-     "text": "Then his head came up. He kicked. He reached. He touched the wall."
+     "pause": 1.0,
+     "key": "lake wall",
+     "text": "Three long seconds of noise, and blue, and that old lake. Then his head came up. He kicked. He reached. He touched the wall."
     }
    ],
+   "when": "now",
+   "banner": "DEEP END - 3M",
    "cones": [
     {
      "color": "gold",
@@ -641,7 +511,7 @@
    ]
   },
   {
-   "id": "s08",
+   "id": "s06",
    "location": "gym",
    "time": "day",
    "weather": "clear",
@@ -652,7 +522,7 @@
      "act": "stand",
      "face": 1
     },
-    "leo": {
+    "rafi": {
      "x": 640,
      "act": "stand",
      "face": -1
@@ -661,37 +531,36 @@
      "x": 880,
      "act": "cheer",
      "face": -1
+    },
+    "coach": {
+     "x": 200,
+     "act": "sit_chair",
+     "face": 1
     }
    },
    "beats": [
     {
-     "id": "b36",
+     "id": "b29",
      "actors": {
-      "kid": {
-       "act": "cheer",
-       "expr": "happy"
-      }
-     },
-     "sfx": [
-      "applause"
-     ],
-     "key": "loudest",
-     "text": "The whole Saturday class started clapping. Pip clapped the loudest."
-    },
-    {
-     "id": "b37",
-     "actors": {
-      "leo": {
+      "rafi": {
        "act": "talk",
        "expr": "wide"
       }
      },
-     "speaker": "leo",
+     "show": [
+      {
+       "kind": "text",
+       "y": 420,
+       "hot": true,
+       "text": "DEEP END"
+      }
+     ],
+     "speaker": "rafi",
      "key": "could",
      "text": "You can't swim. You never could."
     },
     {
-     "id": "b38",
+     "id": "b30",
      "actors": {
       "hero": {
        "act": "talk",
@@ -703,33 +572,36 @@
      "text": "I couldn't. I've been taking lessons. With some very short classmates."
     },
     {
-     "id": "b39",
+     "id": "b31",
      "actors": {
-      "leo": {
-       "act": "hug",
+      "rafi": {
+       "act": "jump",
        "expr": "happy"
       },
-      "hero": {
-       "act": "hug"
+      "kid": {
+       "act": "cheer"
       }
      },
+     "sfx": [
+      "whoosh"
+     ],
      "key": "him",
-     "text": "Leo didn't say anything. He jumped in right next to him."
+     "text": "Rafi dropped his bag and jumped in right next to him."
     },
     {
-     "id": "b39a",
+     "id": "b32",
      "actors": {
-      "leo": {
+      "rafi": {
        "act": "talk",
        "expr": "happy"
       }
      },
-     "speaker": "leo",
+     "speaker": "rafi",
      "key": "wheel",
      "text": "You swim like a shopping cart with one bad wheel."
     },
     {
-     "id": "b39b",
+     "id": "b33",
      "actors": {
       "hero": {
        "act": "talk",
@@ -741,60 +613,12 @@
      "text": "Thank you. I've been practicing."
     }
    ],
+   "when": "now",
+   "banner": "DEEP END - 3M",
    "rays_at": [
     760,
     900
    ]
-  },
-  {
-   "id": "s09",
-   "location": "beach",
-   "time": "day",
-   "weather": "clear",
-   "mood": "hope",
-   "cast": {
-    "hero": {
-     "x": 400,
-     "act": "lie",
-     "face": 1
-    },
-    "leo": {
-     "x": 680,
-     "act": "lie",
-     "face": -1
-    }
-   },
-   "beats": [
-    {
-     "id": "b40",
-     "actors": {
-      "hero": {
-       "act": "lie",
-       "expr": "happy"
-      }
-     },
-     "key": "slow",
-     "text": "They float on their backs in the deep end every Saturday now. Mr Stickman is still slow."
-    },
-    {
-     "id": "b41",
-     "actors": {
-      "leo": {
-       "act": "lie",
-       "expr": "happy"
-      }
-     },
-     "key": "hilarious",
-     "text": "Leo still beats him to the wall every single time. He thinks it's hilarious."
-    },
-    {
-     "id": "b42",
-     "pause": 1.0,
-     "key": "yes",
-     "text": "It took two years and a class full of seven-year-olds. But this time, when his son asked him to come, the answer was yes."
-    }
-   ],
-   "seed": 17
   }
  ],
  "characters": {
@@ -805,8 +629,8 @@
    ],
    "voice": "am_michael"
   },
-  "leo": {
-   "name": "Leo",
+  "rafi": {
+   "name": "Rafi",
    "acc": [
     "cap"
    ],
@@ -819,7 +643,7 @@
    "voice": "am_puck"
   },
   "coach": {
-   "name": "Coach Mina",
+   "name": "Coach Bea",
    "acc": [
     "ponytail",
     "headband"
@@ -846,14 +670,16 @@
   }
  },
  "episode_id": "TMS-0010",
- "title": "He Was 41 and Still Afraid of the Deep End",
+ "title": "He Was 41. Everyone Else in His Swim Class Was 7.",
  "design": "SPOT",
  "theme": "Personal growth",
  "ending_type": "second chance",
- "premise": "A forty-one-year-old man who never learned to swim joins a class of seven-year-olds, while the son he once refused to take to the pool watches from the bench.",
+ "premise": "A forty-one-year-old man who never learned to swim secretly joins a class of seven-year-olds, and the reason only surfaces when he walks to the edge of the deep end on a Saturday morning.",
  "hook_question": "Why is a grown man standing in the kiddie lane, shaking?",
- "final_image": "Father and son floating on their backs in the deep end, looking up at the same ceiling.",
- "synopsis": "Mr Stickman has avoided water his whole life. When his son Leo stops asking him to come swimming, he signs up for beginner lessons with a class of seven-year-olds, and learns that fear is easier to face in public than regret.",
+ "final_image": "Mr Stickman and his son Rafi side by side in the deep end, the lifeguard watching from her chair.",
+ "synopsis": "Mr Stickman stands shaking in the shallow end of a beginner class full of seven-year-olds, tells work he's at the dentist, and tells no one at home. Two years ago, his son stopped asking him to come to the pool. On a Saturday at nine, he has to let his son see the thing he hid.",
+ "closing_question": "What do you keep saying \"not today\" to, and who stopped asking?",
+ "hero_object": "the swim bag",
  "tags": [
   "stickman",
   "animated story",
@@ -861,12 +687,13 @@
   "swimming",
   "father and son",
   "courage",
+  "fear",
   "short film"
  ],
  "thumbnail": {
-  "beat": "b02",
-  "text": "41 YEARS OLD.|STILL CAN'T SWIM."
+  "beat": "b03",
+  "text": "41 YEARS OLD.|KIDS' CLASS."
  },
  "narrator_voice": "bm_george",
- "speed": 0.95
+ "speed": 1.08
 }

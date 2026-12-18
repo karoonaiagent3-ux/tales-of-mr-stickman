@@ -5,7 +5,7 @@ channel:
   language: en
 timezone: Asia/Bangkok          # UTC+7, no DST
 episodes_per_day: 2
-video: {width: 1080, height: 1920, fps: 30, min_seconds: 240, max_seconds: 420}
+video: {width: 1080, height: 1920, fps: 30, min_seconds: 120, max_seconds: 179}   # under 3:00 = YouTube Shorts
 designs: [SPOT, NIGHT, RETRO]   # the 3 locked designs; rotated daily
 schedule:                        # Bangkok times (UTC equivalents in docs/SCHEDULE.md)
   ready_by: "11:00"

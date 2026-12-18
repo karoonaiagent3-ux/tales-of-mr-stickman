@@ -25,7 +25,15 @@
      "sfx": [
       "train"
      ],
-     "key": "train",
+     "show": [
+      {
+       "kind": "text",
+       "y": 420,
+       "hot": true,
+       "text": "HIS OFFICE IS WEST"
+      }
+     ],
+     "key": "eastbound",
      "text": "Every morning at seven forty-two, Mr Stickman boarded the eastbound train."
     },
     {
@@ -38,20 +46,10 @@
      },
      "card": "DAY 365",
      "key": "year",
-     "text": "His office was in the west. He had done this for a year."
+     "text": "An hour the wrong way. Every day, for a year."
     },
     {
      "id": "b03",
-     "actors": {
-      "hero": {
-       "act": "think"
-      }
-     },
-     "key": "back",
-     "text": "It added an hour to his commute. Two hours, if you counted the trip back."
-    },
-    {
-     "id": "b04",
      "actors": {
       "hero": {
        "act": "slump",
@@ -59,22 +57,24 @@
       }
      },
      "pause": 0.8,
-     "key": "empty",
-     "text": "And today, for the first time in a year, the seat by the window was empty."
+     "key": "empty spine",
+     "text": "Today, the window seat across from his was empty. Except for a paperback with a broken spine."
     },
     {
-     "id": "b04a",
+     "id": "b04",
      "actors": {
       "hero": {
-       "act": "think",
-       "expr": "sad"
+       "act": "hold",
+       "prop": "book",
+       "expr": "wide"
       }
      },
-     "key": "thing",
-     "text": "He told himself she was sick. Or on holiday. People take holidays. That was a perfectly normal thing."
+     "key": "way",
+     "text": "He knew that book. It was the reason he rode the wrong way."
     }
    ],
-   "board": "EASTBOUND - 7:42",
+   "when": "now",
+   "board": "EASTBOUND 7:42",
    "train": true
   },
   {
@@ -106,7 +106,7 @@
       }
      },
      "key": "mistake",
-     "text": "One year earlier, he took the eastbound train by mistake."
+     "text": "A year earlier, he took the eastbound train by mistake."
     },
     {
      "id": "b06",
@@ -116,8 +116,8 @@
        "expr": "happy"
       }
      },
-     "key": "page",
-     "text": "A woman sat by the window, reading a paperback with a broken spine. She laughed out loud at page forty."
+     "key": "loud",
+     "text": "A woman by the window was reading that paperback. At page forty, she laughed out loud."
     },
     {
      "id": "b07",
@@ -128,148 +128,63 @@
       }
      },
      "key": "funny",
-     "text": "He missed his stop on purpose to see what was so funny."
+     "text": "He missed his stop on purpose to find out what was so funny."
     },
     {
      "id": "b08",
-     "key": "care fifty",
-     "text": "He was late for work. He didn't care. He came back the next morning to find out what happened at page fifty."
-    },
-    {
-     "id": "b08a",
      "actors": {
       "lena": {
-       "act": "sit_chair",
-       "expr": "normal"
+       "act": "hold",
+       "expr": "happy"
       }
      },
-     "key": "reading",
-     "text": "She was on page fifty-one. She looked up once, right at him, and went back to reading."
-    },
-    {
-     "id": "b08b",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "wide"
+     "show": [
+      {
+       "kind": "text",
+       "y": 560,
+       "hot": true,
+       "text": "THE LONG WAY ROUND"
       }
-     },
-     "key": "months",
-     "text": "It lasted about one second. He thought about it for the next eleven months."
-    }
-   ],
-   "card": "ONE YEAR EARLIER",
-   "board": "EASTBOUND - 7:42"
-  },
-  {
-   "id": "s03",
-   "location": "office",
-   "time": "day",
-   "weather": "clear",
-   "mood": "neutral",
-   "cast": {
-    "boss": {
-     "x": 760,
-     "act": "stand",
-     "face": -1
+     ],
+     "key": "smiled",
+     "text": "She caught him squinting at the cover. So she held it up for him, and smiled."
     },
-    "hero": {
-     "x": 360,
-     "act": "type",
-     "face": 1
-    }
-   },
-   "beats": [
     {
      "id": "b09",
      "actors": {
-      "boss": {
-       "act": "point",
-       "expr": "angry"
+      "hero": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "happy"
       }
      },
-     "speaker": "boss",
-     "key": "month",
-     "text": "Late again. That's the third time this month."
+     "card": "BOOKS SHE SHOWED HIM: 31",
+     "bar": 0.5,
+     "key": "bought",
+     "text": "Next morning, he had his own copy. After that, every new book, she held up the cover. Every time, he bought it."
     },
     {
      "id": "b10",
      "actors": {
       "hero": {
-       "act": "shrug",
+       "act": "sit_chair",
        "expr": "normal"
       }
      },
-     "speaker": "hero",
-     "key": "unreliable",
-     "text": "The trains are very unreliable."
-    },
-    {
-     "id": "b11",
-     "actors": {
-      "boss": {
-       "act": "think"
-      }
-     },
-     "key": "direction",
-     "text": "The trains were perfectly reliable. He just kept riding them in the wrong direction."
-    },
-    {
-     "id": "b12",
-     "actors": {
-      "hero": {
-       "act": "type",
-       "expr": "happy"
-      }
-     },
-     "card": "BOOKS SHE READ 31",
-     "bar": 0.5,
-     "key": "all",
-     "text": "He kept a list of every book she read. Thirty-one so far. He had secretly read them all."
-    },
-    {
-     "id": "b13",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "sad"
-      }
-     },
-     "pause": 0.6,
-     "key": "name",
-     "text": "He knew her favorite authors. He did not know her name."
-    },
-    {
-     "id": "b13a",
-     "actors": {
-      "boss": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "boss",
-     "key": "it",
-     "text": "Whatever's making you late, either fix it or make it worth it."
-    },
-    {
-     "id": "b13b",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "waiting",
-     "text": "He couldn't explain that he was doing neither. He was just waiting."
+     "key": "word",
+     "text": "Thirty-one books. A nod across the aisle. Not one word."
     }
-   ]
+   ],
+   "when": "past",
+   "card": "ONE YEAR EARLIER",
+   "board": "EASTBOUND 7:42"
   },
   {
-   "id": "s04",
-   "location": "apartment",
-   "time": "night",
+   "id": "s03",
+   "location": "station",
+   "time": "day",
    "weather": "clear",
-   "mood": "quiet",
+   "mood": "sad",
    "cast": {
     "hero": {
      "x": 540,
@@ -280,229 +195,26 @@
    },
    "beats": [
     {
-     "id": "b14",
-     "actors": {
-      "hero": {
-       "act": "sit_chair",
-       "expr": "normal"
-      }
-     },
-     "key": "say",
-     "text": "At night, he practiced what he would say."
-    },
-    {
-     "id": "b15",
-     "actors": {
-      "hero": {
-       "act": "talk"
-      }
-     },
-     "speaker": "hero",
-     "key": "better",
-     "text": "Hi. I couldn't help noticing you're reading the sequel. The first one was better."
-    },
-    {
-     "id": "b16",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "again",
-     "text": "Too critical. He tried again."
-    },
-    {
-     "id": "b17",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "hero",
-     "key": "you",
-     "text": "Hi. I take the wrong train every day so I can sit across from you."
-    },
-    {
-     "id": "b18",
-     "actors": {
-      "hero": {
-       "act": "hug_knees",
-       "expr": "closed",
-       "prop": null
-      }
-     },
-     "pause": 1.0,
-     "key": "honest all",
-     "text": "Too honest. So for three hundred and sixty-four days, he said nothing at all."
-    }
-   ]
-  },
-  {
-   "id": "s05",
-   "location": "station",
-   "time": "day",
-   "weather": "clear",
-   "mood": "sad",
-   "cast": {
-    "hero": {
-     "x": 540,
-     "act": "stand",
-     "face": 1
-    }
-   },
-   "beats": [
-    {
-     "id": "b19",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "sad"
-      }
-     },
-     "card": "DAY 366",
-     "key": "again",
-     "text": "The next day, the seat was empty again."
-    },
-    {
-     "id": "b20",
-     "card": "DAY 371",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "week",
-     "text": "And the day after that. And the whole next week."
-    },
-    {
-     "id": "b21",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "sad"
-      }
-     },
-     "key": "existed",
-     "text": "He realized he had spent a year building a whole relationship in his head. With someone who didn't know he existed."
-    },
-    {
-     "id": "b21a",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "stay",
-     "text": "The worst part wasn't that she was gone. It was that he had never given her a single reason to stay."
-    },
-    {
-     "id": "b22",
-     "actors": {
-      "guard": {
-       "x": 1150,
-       "to": 820
-      }
-     },
-     "speaker": "guard",
-     "key": "you",
-     "text": "You're the scarf guy. Wrong train every day. Everyone at this station knows you."
-    },
-    {
-     "id": "b23",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "wide"
-      }
-     },
-     "speaker": "hero",
-     "key": "knows",
-     "text": "Everyone knows?"
-    },
-    {
-     "id": "b24",
-     "actors": {
-      "guard": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "guard",
-     "key": "once",
-     "text": "She knew too. She asked me about you once. Wanted to know where you were really going."
-    }
-   ],
-   "board": "EASTBOUND - 7:42"
-  },
-  {
-   "id": "s06",
-   "location": "station",
-   "time": "day",
-   "weather": "clear",
-   "mood": "tense",
-   "cast": {
-    "guard": {
-     "x": 760,
-     "act": "stand",
-     "face": -1
-    },
-    "hero": {
-     "x": 420,
-     "act": "stand",
-     "face": 1
-    }
-   },
-   "beats": [
-    {
-     "id": "b25",
-     "actors": {
-      "guard": {
-       "act": "shrug"
-      }
-     },
-     "speaker": "guard",
-     "key": "page fifty",
-     "text": "She moved. New job across the river. She said if the scarf guy ever asked, the answer was page fifty."
-    },
-    {
-     "id": "b26",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "wide"
-      }
-     },
-     "sfx": [
-      "heartbeat"
-     ],
-     "key": "day",
-     "text": "Page fifty. The page he came back to read on the second day."
-    },
-    {
-     "id": "b27",
+     "id": "b11",
      "actors": {
       "hero": {
        "act": "hold",
-       "prop": "book",
-       "expr": "normal"
+       "expr": "sad"
       }
      },
-     "key": "off",
-     "text": "He had the book. He had read it so many times the cover was coming off."
+     "key": "seat",
+     "text": "Now he opened the copy she had left on her seat."
     },
     {
-     "id": "b28",
+     "id": "b12",
      "show": [
       {
        "kind": "note",
        "x": 540,
-       "y": 780,
-       "hot": 2,
+       "y": 760,
+       "hot": 1,
        "lines": [
+        "PAGE 50",
         "SOME PEOPLE WAIT",
         "FOR THE RIGHT TRAIN"
        ]
@@ -510,34 +222,137 @@
      ],
      "actors": {
       "hero": {
-       "act": "stand",
+       "act": "hold",
        "expr": "wide"
       }
      },
-     "key": "him",
-     "text": "Page fifty had one line underlined. In pencil. Not by him."
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "train",
+     "text": "On page fifty, one line was underlined in pencil. Some people wait for the right train."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "key": "sentence",
+     "text": "For a whole year, she had been waiting too. For one sentence."
+    },
+    {
+     "id": "b14",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 900,
+       "hot": 0,
+       "lines": [
+        "KETTLE BOOKS",
+        "RIVERSIDE"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "Riverside",
+     "text": "Tucked behind the page was a bookmark. Kettle Books. Riverside."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "FROM: BOSS",
+        "9:00 PITCH",
+        "LATE AGAIN AND IT'S GONE"
+       ]
+      }
+     ],
+     "key": "buzzed",
+     "text": "Then his phone buzzed."
     }
    ],
-   "board": "EASTBOUND - 7:42"
+   "when": "now",
+   "board": "EASTBOUND 7:42"
   },
   {
-   "id": "s07",
-   "location": "street",
+   "id": "s04",
+   "location": "station",
    "time": "day",
    "weather": "clear",
-   "mood": "hopeful",
+   "mood": "tense",
    "cast": {
     "hero": {
-     "x": -60,
+     "x": 540,
      "act": "stand",
-     "face": 1
+     "face": 1,
+     "prop": "book"
     }
    },
    "beats": [
     {
-     "id": "b29",
+     "id": "b16",
      "actors": {
       "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "train"
+     ],
+     "key": "river",
+     "text": "At the next stop, two trains pulled in. West, to the pitch he had built for a month. Or across the river."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "show": [
+      {
+       "kind": "text",
+       "y": 420,
+       "text": "WEST  OR  RIVER"
+      }
+     ],
+     "key": "romance done",
+     "text": "He had ridden the wrong way for a year and called it romance. It was the safest thing he had ever done."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "x": 540,
        "to": 1150,
        "move": "run"
       }
@@ -546,92 +361,112 @@
       "whoosh"
      ],
      "key": "river",
-     "text": "He didn't go to work that day. He took the train across the river."
-    },
-    {
-     "id": "b30",
-     "key": "library",
-     "text": "He asked at three bookshops, two cafes and one very confused library."
-    },
-    {
-     "id": "b31",
-     "actors": {
-      "hero": {
-       "x": -60,
-       "to": 540,
-       "expr": "sad"
-      }
-     },
-     "key": "station",
-     "text": "By evening, his feet hurt and he had nothing. He sat down on the steps of the river station."
-    },
-    {
-     "id": "b32",
-     "actors": {
-      "hero": {
-       "act": "sit_floor",
-       "expr": "closed"
-      }
-     },
-     "pause": 0.8,
-     "key": "been enough",
-     "text": "He thought about a year of mornings. All that time, a sentence would have been enough."
-    },
-    {
-     "id": "b32a",
-     "actors": {
-      "hero": {
-       "act": "hold",
-       "prop": "book",
-       "expr": "sad"
-      }
-     },
-     "key": "steady",
-     "text": "He opened the book to page fifty one more time. The pencil line was faint, but it was steady. Whoever drew it had meant it."
-    },
-    {
-     "id": "b32b",
-     "key": "pretending",
-     "text": "He decided he would wait one more train. Just one. Then he would go home and finally stop pretending."
+     "text": "He got on the river train."
     }
    ],
-   "seed": 31
+   "when": "now",
+   "board": "WEST 8:05 / RIVER 8:07",
+   "train": true
   },
   {
-   "id": "s08",
-   "location": "station",
-   "time": "dusk",
+   "id": "s05",
+   "location": "street",
+   "time": "day",
    "weather": "clear",
-   "mood": "warm",
+   "mood": "hopeful",
    "cast": {
     "hero": {
-     "x": 360,
-     "act": "sit_chair",
-     "face": 1
-    },
-    "lena": {
-     "x": 1150,
+     "x": -60,
      "act": "stand",
-     "face": -1,
+     "face": 1,
      "prop": "book"
     }
    },
    "beats": [
     {
-     "id": "b33",
+     "id": "b19",
      "actors": {
-      "lena": {
-       "to": 720
+      "hero": {
+       "to": 540
       }
      },
      "sfx": [
-      "train"
+      "buzz"
      ],
-     "key": "spine",
-     "text": "Then the westbound train pulled in. And a woman stepped off reading a paperback with a broken spine."
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "FROM: BOSS",
+        "PITCH REASSIGNED",
+        "WE'LL TALK"
+       ]
+      }
+     ],
+     "key": "gone",
+     "text": "At nine fifteen, his phone buzzed again. The pitch was gone."
     },
     {
-     "id": "b34",
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "y": 440,
+       "hot": true,
+       "text": "KETTLE BOOKS"
+      }
+     ],
+     "key": "door",
+     "text": "He kept walking. Over the bridge, past two cafes, to a narrow shop with a kettle painted on the door."
+    }
+   ],
+   "when": "now",
+   "seed": 31
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "lena": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "book"
+    },
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "to": 420
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "bell",
+     "text": "Behind the counter, a woman was shelving paperbacks. She turned at the bell."
+    },
+    {
+     "id": "b22",
      "actors": {
       "lena": {
        "act": "stand",
@@ -642,7 +477,7 @@
      "text": "She saw the scarf before she saw his face."
     },
     {
-     "id": "b35",
+     "id": "b23",
      "actors": {
       "lena": {
        "act": "talk",
@@ -650,115 +485,90 @@
       }
      },
      "speaker": "lena",
+     "key": "Again",
      "text": "You're on the wrong side of the river. Again."
     },
     {
-     "id": "b36",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "happy"
-      }
-     },
-     "speaker": "hero",
-     "key": "that",
-     "text": "I'm Mr Stickman. I'm sorry it took me a year to say that."
-    },
-    {
-     "id": "b37",
-     "actors": {
-      "lena": {
-       "act": "shrug",
-       "expr": "happy"
-      }
-     },
-     "speaker": "lena",
-     "key": "waiting",
-     "text": "I'm Lena. I'm sorry it took me a year to stop waiting for you to say it."
-    }
-   ],
-   "board": "WESTBOUND - 17:15"
-  },
-  {
-   "id": "s09",
-   "location": "station",
-   "time": "dusk",
-   "weather": "clear",
-   "mood": "warm",
-   "cast": {
-    "hero": {
-     "x": 420,
-     "act": "sit_chair",
-     "face": 1,
-     "prop": "cup"
-    },
-    "lena": {
-     "x": 660,
-     "act": "sit_chair",
-     "face": -1,
-     "prop": "cup"
-    }
-   },
-   "beats": [
-    {
-     "id": "b38",
-     "card": "PAGE 50",
-     "actors": {
-      "hero": {
-       "act": "sit_chair",
-       "expr": "happy"
-      }
-     },
-     "key": "mornings",
-     "text": "They talked until the last train. Mostly about books. A little about mornings."
-    },
-    {
-     "id": "b39",
-     "actors": {
-      "lena": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "lena",
-     "key": "right",
-     "text": "You know the sequel is better, right?"
-    },
-    {
-     "id": "b40",
+     "id": "b24",
      "actors": {
       "hero": {
        "act": "talk",
-       "expr": "happy"
+       "expr": "normal"
       }
      },
-     "speaker": "hero",
-     "key": "them",
-     "text": "I have strong opinions about that. I've had a year to form them."
-    },
-    {
-     "id": "b40a",
-     "actors": {
-      "lena": {
-       "act": "point",
-       "expr": "happy"
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 420,
+       "y": 420,
+       "text": "HI. I'M MR STICKMAN."
       }
-     },
-     "speaker": "lena",
-     "key": "right",
-     "text": "Then you're buying the coffee tomorrow. On the right train."
-    },
-    {
-     "id": "b41",
-     "pause": 1.2,
-     "sfx": [
-      "train"
      ],
-     "key": "seat",
-     "text": "He takes the right train now. It goes west. She's usually in the window seat."
+     "speaker": "hero",
+     "key": "Stickman",
+     "text": "I've been on the wrong train for a year. On purpose. I'm Mr Stickman."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "lena": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "lena",
+     "key": "seat come",
+     "text": "Lena. I rode the early train just to leave that on the seat. I didn't think you'd come."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "boss",
+     "text": "Neither did my boss."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "PAGE 51"
+       ]
+      }
+     ],
+     "key": "page",
+     "text": "He set the book on the counter between them, and turned the page."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "lena": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "lena",
+     "key": "better",
+     "text": "Good. That's where it gets better."
     }
    ],
-   "board": "WESTBOUND - 17:15"
+   "when": "now"
   }
  ],
  "characters": {
@@ -786,30 +596,6 @@
     185
    ],
    "voice": "af_bella"
-  },
-  "boss": {
-   "name": "Boss",
-   "acc": [
-    "tie"
-   ],
-   "tint": [
-    200,
-    210,
-    230
-   ],
-   "voice": "am_onyx"
-  },
-  "guard": {
-   "name": "Station Guard",
-   "acc": [
-    "cap"
-   ],
-   "cap": [
-    40,
-    60,
-    120
-   ],
-   "voice": "am_eric"
   }
  },
  "episode_id": "TMS-0007",
@@ -817,10 +603,12 @@
  "design": "SPOT",
  "theme": "Relationships",
  "ending_type": "second chance",
- "premise": "A man rides the wrong train every morning just to sit across from a stranger, and the day he finally speaks, she is gone.",
+ "premise": "For a year Mr Stickman rides an hour the wrong way to share a silent book club with a stranger. When she leaves him her paperback and vanishes, he has to choose between his big pitch and one sentence.",
  "hook_question": "Why would anyone ride an hour in the wrong direction every single day?",
- "final_image": "Two coffee cups on a station bench, one with a scarf drawn on the lid.",
- "synopsis": "For a year Mr Stickman took the eastbound train to a job in the west, because of a woman who read paperbacks by the window. When she stops coming, he has to decide whether a year of silence was romance or fear.",
+ "final_image": "A paperback with a broken spine turned to page fifty-one on a bookshop counter, between Mr Stickman and Lena.",
+ "synopsis": "Every morning a woman on the eastbound train held up the cover of her next book, and every morning Mr Stickman showed up with his own copy. Thirty-one books, not one word. The day she stops coming, she leaves him the first paperback with a line underlined on page fifty, and he has to decide what a year of silence was worth.",
+ "closing_question": "Lena waited a year too. Who should have spoken first?",
+ "hero_object": "the paperback with the broken spine",
  "tags": [
   "stickman",
   "animated story",
@@ -828,12 +616,13 @@
   "love",
   "second chance",
   "train",
+  "books",
   "short film"
  ],
  "thumbnail": {
-  "beat": "b02",
-  "text": "WRONG TRAIN|365 DAYS"
+  "beat": "b12",
+  "text": "PAGE 50.|ONE LINE."
  },
  "narrator_voice": "bm_george",
- "speed": 0.95
+ "speed": 1.08
 }

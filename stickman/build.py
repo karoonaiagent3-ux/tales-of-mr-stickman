@@ -20,8 +20,8 @@ from .render.style import DESIGNS, font, W, H
 from .render import engine
 
 LEAD, PAUSE, MIN_BEAT = 0.25, 0.5, 2.2
-MIN_DUR, MAX_DUR = 240.0, 420.0
-END_CARD = 4.5
+MIN_DUR, MAX_DUR = 120.0, 179.0   # under 3:00 so YouTube treats the vertical upload as a Short
+END_CARD = 5.0   # long enough to read the closing question
 
 
 def fmt_srt(t):
@@ -38,7 +38,7 @@ def synth_lines(m, cache_dir, log=print):
     for i, b in enumerate(beats):
         spk = b.get("speaker", "narrator")
         v = narrator if spk == "narrator" else cast.get(spk, {}).get("voice", narrator)
-        spd = m.get("speed", 0.95)
+        spd = m.get("speed", 1.08)
         key = hashlib.sha1(f"{v}|{spd}|{b['text']}".encode()).hexdigest()[:16]
         p = cache_dir / f"{key}.npy"
         if p.exists():
@@ -186,12 +186,13 @@ def thumbnails(m, out_dir):
 def metadata(m):
     desc = m.get("description") or m.get("synopsis", "")
     tags = m.get("tags", [])
-    body = (f"{desc}\n\n"
+    cq = (m.get("closing_question") or "").strip()
+    body = ((f"{cq}\n\n" if cq else "") + f"{desc}\n\n"
             f"Tales of Mr Stickman — Simple lines. Complicated lives.\n"
             f"An original animated short story. This is a work of fiction; any resemblance to real people is coincidental.\n"
             f"Narration voice is synthetic (Kokoro TTS). Music and sound are original and generated for this channel.\n\n"
             + " ".join("#" + t.replace(" ", "") for t in tags[:5]))
-    return dict(title=m["title"][:100], description=body[:4900], tags=tags[:15])
+    return dict(title=m["title"][:100], description=body[:4900], tags=tags[:15], pinned_comment=cq or None)
 
 
 def build(story_path, out_dir, workers=None, log=print):
@@ -206,7 +207,7 @@ def build(story_path, out_dir, workers=None, log=print):
         extra += 0.15
         dur = resolve_timing(m, extra)
     if not (MIN_DUR <= dur <= MAX_DUR):
-        raise SystemExit(f"runtime {dur:.1f}s outside 4:00–7:00; revise the script")
+        raise SystemExit(f"runtime {dur:.1f}s outside 2:00–2:59; revise the script")
     log(f"  runtime {dur:.1f}s ({int(dur // 60)}:{int(dur % 60):02d})")
     write_srt(m, out_dir / "captions.en.srt")
     mix_audio(m, out_dir / "audio.wav")

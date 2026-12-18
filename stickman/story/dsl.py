@@ -2,6 +2,7 @@
 
 @ep TMS-0003 | Title | DESIGN | Theme | ending type
 premise: ...        hook: ...        final: ...        synopsis: ...
+closing: one honest question for the end card / pinned comment      object: the hero object (shown in 3 states)
 tags: a, b, c       thumb: b03 | LINE ONE|LINE TWO      narrator: bm_george
 cast <id>: Name; acc=scarf,cap; tint=r,g,b; hair=r,g,b; cap=r,g,b; voice=am_michael
 # <id> <location> <time> <weather> <mood> | opt=val opt=val | <actor> k=v ...; <actor> k=v ...
@@ -56,7 +57,7 @@ def parse(text):
             f = [x.strip() for x in line[4:].split("|")]
             m.update(episode_id=f[0], title=f[1], design=f[2], theme=f[3], ending_type=f[4])
             continue
-        mm = re.match(r"^(premise|hook|final|synopsis|tags|thumb|narrator):\s*(.*)$", line)
+        mm = re.match(r"^(premise|hook|final|synopsis|tags|thumb|narrator|closing|object):\s*(.*)$", line)
         if mm and sc is None:
             k, v = mm.groups()
             if k == "tags":
@@ -67,7 +68,7 @@ def parse(text):
             elif k == "narrator":
                 m["narrator_voice"] = v
             else:
-                m[{"hook": "hook_question", "final": "final_image"}.get(k, k)] = v
+                m[{"hook": "hook_question", "final": "final_image", "closing": "closing_question", "object": "hero_object"}.get(k, k)] = v
             continue
         if line.startswith("cast "):
             cid, rest = line[5:].split(":", 1)
@@ -173,7 +174,7 @@ def parse(text):
             b.pop("text")
         sc["beats"].append(b)
     m.setdefault("narrator_voice", "bm_george")
-    m.setdefault("speed", 0.95)
+    m.setdefault("speed", 1.08)
     return m
 
 

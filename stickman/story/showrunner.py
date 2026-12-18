@@ -21,7 +21,7 @@ BANK = Path(__file__).parent / "bank"
 RESERVE = Path(__file__).parent / "reserve"
 DESIGNS = ["SPOT", "NIGHT", "RETRO"]
 ACTIONS = set(POSES) | {"walk", "run", "talk", "cheer", "jump", "cry", "type", "write", "fall", "wave", "phone", "breathe"}
-ENDINGS = ["reversal", "reconciliation", "quiet loss", "second chance", "bittersweet realization"]
+from .lint import ENDINGS, lint as story_lint  # noqa: E402  (6 endings incl. "open choice")
 THEMES = ["Discipline vs Talent", "Obsession vs Motivation", "Friendship", "Relationships", "Work", "Setbacks", "Personal growth"]
 
 
@@ -30,7 +30,7 @@ def designs_for(day: date):
     return DESIGNS[i], DESIGNS[(i + 1) % 3]
 
 
-def validate_manifest(m):
+def validate_manifest(m, library=()):
     errs = []
     for k in ("episode_id", "title", "design", "theme", "premise", "hook_question", "ending_type", "final_image", "synopsis", "characters", "scenes"):
         if not m.get(k):
@@ -58,10 +58,9 @@ def validate_manifest(m):
             spk = b.get("speaker", "narrator")
             if spk != "narrator" and spk not in m["characters"]:
                 errs.append(f"beat {b.get('id')}: unknown speaker {spk}")
-    if not 620 <= words <= 1050:
-        errs.append(f"script has {words} words; needs ~650-1000 for a 4-7 minute episode")
-    if len(locs) < 4:
-        errs.append("backgrounds must change with the story: use at least 4 locations")
+    if len(locs) < 2:
+        errs.append("backgrounds must change with the story: use at least 2 locations")
+    errs += story_lint(m, library)[0]
     if m["scenes"][0]["beats"][0].get("t0", 0) > 0:
         pass
     return errs
@@ -107,19 +106,29 @@ def pick_two(candidates, history, threshold=0.35):
 
 
 WRITER_PROMPT = """You write episodes for the YouTube/Facebook channel "Tales of Mr Stickman" (tagline: Simple lines. Complicated lives.).
-Write ONE original episode as JSON exactly in the format of the EXAMPLE below (same keys; new content).
-Rules:
-- Natural, accessible English for a worldwide audience. 700-900 words of narration/dialogue in total (4-7 minutes).
+Write ONE original episode as JSON in the format of the EXAMPLE below (same keys; new content). The example shows the format, not a
+structure to copy: do not reuse its plot shape, its lines or its names.
+Length and pace (each episode runs under 3 minutes, a YouTube Short):
+- 300-400 words of narration/dialogue in total, at most 32 beats, 6-9 scenes in at least 2 locations. Every line moves the story; no recap, no epilogue.
+- Third-person narrator. Mr Stickman ("hero", acc ["scarf"]) is an ordinary person and the one who changes. He is not the wise teacher.
+Story rules:
 - Theme: {theme}. Ending type: {ending}. Must differ from these recent premises: {recent}.
-- First beat: emotional curiosity in the first 3-8 seconds (someone struggling alone, a friendship breaking down, or a decision with an immediate consequence) and one concrete question.
-- Within 30 seconds: what the character wants, what they could lose, who else is affected.
-- Middle: 2-3 escalating turns shown through behaviour and consequences, smaller payoffs, readable with sound off (use "show", "card", "labels").
-- Ending: resolve the opening question, earned by what the character did; end on a memorable image or short line. Never declare a winner in narration.
-- Cast must include "hero" (Mr Stickman, acc ["scarf"]). Up to 4 more characters with acc from: hair, ponytail, cap, beanie, bow, glasses, tie, headband.
-- Backgrounds must change with the story: 9-14 scenes, at least 5 different locations from: {locations}. time: dawn|day|dusk|night. weather: clear|rain|snow|fog. mood: neutral|hopeful|tense|sad|warm|joy|quiet|grief|hope|triumph.
-- actor fields: x (60-1020), to (walk target), move (walk|run), act (one of {actions}), face (1|-1), expr (normal|happy|sad|wide|closed|angry), prop (phone|book|letter|paper|mic|trophy|cup|flower|ball|guitar|pen|bag|umbrella|medal|ticket|box|stopwatch|brush|null).
+- First beat: emotional curiosity in the first 3 seconds and one concrete question. Do NOT answer it in the next lines.
+- Backstory at most 30% of the words. If you flash back, the line before the card promises why the past matters now.
+  A flashback card is optional; telling the story in order is welcome.
+- One hero object (field "hero_object") shown on screen in three states (e.g. whole -> torn -> taped). The final scene draws it.
+- At the climax Mr Stickman makes the choice himself and pays a real price for it. No one else solves it for him, no coincidence.
+- Ending: resolve the opening question, then stop on an image, a line of dialogue or an unmade choice. NEVER end with narration that
+  states the moral or a "now he..." epilogue; the picture carries the meaning. With ending "open choice" stop just before he decides.
+- "closing_question": one honest question (under 110 characters, ends with "?") the viewer keeps thinking about: who was right,
+  what is yours, or what happens next. No engagement bait ("type 1", "like if", "tag someone").
+- Readable with sound off: at least 8 on-screen items (show / card / labels); show any note, sign or line the narration mentions.
+- Do not use these character names: {names}. Do not end on a line close to: {closings}. Never use the phrase "Which brings us back".
+- Cast: "hero" plus up to 3 more characters with acc from: hair, ponytail, cap, beanie, bow, glasses, tie, headband.
+- Locations from: {locations}. time: dawn|day|dusk|night. weather: clear|rain|snow|fog. mood: neutral|hopeful|tense|sad|warm|joy|quiet|grief|hope|triumph.
+- actor fields: x (60-1020), to (walk target), move (walk|run), act (one of {actions}), face (1|-1), expr (normal|happy|sad|wide|closed|angry), prop (phone|book|letter|paper|mic|trophy|cup|flower|ball|guitar|pen|bag|umbrella|medal|ticket|box|stopwatch|brush|kite|notebook|watch|cake|null).
 - show kinds: note{{lines,hot}}, popup{{lines,hot}}, text{{text,size,hot}}, heart{{broken}}, bubble{{text}}. Optional: card (big state text like "DAY 71"), bar (0-1), sfx list from thud|chime|ding|buzz|whoosh|paper|heartbeat|door|applause|crack|pop|train, fx (shake|rays), cones [{{x,color:red|gold|white}}] on scenes.
-- Return ONLY the JSON. episode_id "{episode_id}", design "{design}".
+- Return ONLY the JSON. episode_id "{episode_id}", design "{design}", speed 1.08.
 EXAMPLE:
 {example}
 """
@@ -160,28 +169,30 @@ class ModelMissing(RuntimeError):
     pass
 
 
-def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=300):
+def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=300, library=()):
     """one episode from the free Gemini tier. model may be a list (tried in order when a model is missing or
     out of quota). One repair round feeds validation errors back. Raises if nothing valid comes back."""
     models = [model] if isinstance(model, str) else list(model)
+    names, closings = ledger(library)
     prompt = WRITER_PROMPT.format(theme=theme, ending=ending, recent="; ".join(recent[-12:]) or "none", locations=", ".join(sorted(LOCATIONS)),
+                                  names=", ".join(names) or "none", closings=" | ".join(closings[-20:]) or "none",
                                   actions=", ".join(sorted(ACTIONS)), episode_id=episode_id, design=design, example=json.dumps(example)[:24000])
     last = None
     for mdl in models:
         try:
             m = _gemini_call(api_key, mdl, prompt, timeout)
             m["episode_id"], m["design"] = episode_id, design
-            errs = validate_manifest(m)
+            errs = validate_manifest(m, library)
             if errs:
                 fix = prompt + "\n\nYOUR PREVIOUS ANSWER HAD THESE PROBLEMS, FIX THEM AND RETURN THE FULL JSON AGAIN:\n- " + "\n- ".join(errs[:8]) + \
                     "\nPREVIOUS ANSWER:\n" + json.dumps(m)[:20000]
                 m = _gemini_call(api_key, mdl, fix, timeout)
                 m["episode_id"], m["design"] = episode_id, design
-                errs = validate_manifest(m)
+                errs = validate_manifest(m, library)
             if errs:
                 raise ValueError("; ".join(errs[:6]))
             m.setdefault("narrator_voice", "bm_george")
-            m.setdefault("speed", 0.95)
+            m.setdefault("speed", 1.08)
             m["writer"] = {"provider": "gemini", "model": mdl}
             return m
         except (QuotaError, ModelMissing) as e:
@@ -189,6 +200,27 @@ def gemini_write(api_key, model, theme, ending, recent, episode_id, design, exam
             print(f"writer: {e}; trying the next model", flush=True)
             continue
     raise last or RuntimeError("no Gemini model available")
+
+
+def ledger(library):
+    """names and closing lines already used in the library, so new stories don't repeat them."""
+    from .lint import GENERIC_NAMES
+    names, closings = set(), []
+    for o in library:
+        for k, c in o.get("characters", {}).items():
+            n = c.get("name", "")
+            if k != "hero" and n and n.lower() not in GENERIC_NAMES:
+                names.add(n)
+        spoken = [b["text"] for sc in o.get("scenes", []) for b in sc.get("beats", []) if b.get("text")]
+        if spoken:
+            closings.append(spoken[-1])
+    return sorted(names), closings
+
+
+def pick_example(library, n=0):
+    """rotate the format example through stories that pass the current rules, so the writer doesn't clone one plot shape."""
+    good = [m for m in library if not story_lint(m)[0]]
+    return good[n % len(good)] if good else None
 
 
 def unused_stock(candidates, history, threshold=0.35):
