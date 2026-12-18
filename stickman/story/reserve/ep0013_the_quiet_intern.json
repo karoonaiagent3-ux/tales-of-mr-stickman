@@ -2,25 +2,16 @@
  "scenes": [
   {
    "id": "s01",
-   "location": "office",
+   "location": "hallway",
    "time": "day",
    "weather": "clear",
    "mood": "tense",
    "cast": {
     "hero": {
-     "x": 360,
+     "x": 420,
      "act": "stand",
-     "face": 1
-    },
-    "client": {
-     "x": 820,
-     "act": "sit_chair",
-     "face": -1
-    },
-    "ruth": {
-     "x": 1000,
-     "act": "sit_chair",
-     "face": -1
+     "face": 1,
+     "prop": "paper"
     }
    },
    "beats": [
@@ -28,76 +19,68 @@
      "id": "b01",
      "actors": {
       "hero": {
-       "act": "point",
-       "expr": "happy"
+       "act": "hold",
+       "expr": "wide"
       }
      },
      "sfx": [
-      "chime"
+      "paper"
      ],
-     "key": "perfectly",
-     "text": "Ten o'clock. The biggest client of Mr Stickman's career sat across the table. Slide one went perfectly."
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "hot": 1,
+       "lines": [
+        "PAGE 41, FOOTNOTE 6",
+        "YOUR NUMBERS ARE WRONG",
+        "- R."
+       ]
+      }
+     ],
+     "key": "note",
+     "text": "Nine fifty. The biggest pitch of Mr Stickman's career started in ten minutes. Then he found the note on his laptop."
     },
     {
      "id": "b02",
      "actors": {
       "hero": {
-       "act": "point",
-       "expr": "wide"
+       "act": "think",
+       "expr": "normal"
       }
      },
-     "sfx": [
-      "buzz"
+     "show": [
+      {
+       "kind": "text",
+       "size": 110,
+       "y": 700,
+       "hot": true,
+       "text": "+30%"
+      }
      ],
-     "fx": "shake",
-     "key": "black",
-     "text": "On slide two, the screen went black."
+     "key": "growth",
+     "text": "Ten years chasing the Vance account. Every slide stood on one number. Thirty percent growth."
     },
     {
      "id": "b03",
      "actors": {
       "hero": {
        "act": "stand",
-       "expr": "wide"
-      }
-     },
-     "show": [
-      {
-       "kind": "text",
-       "size": 96,
-       "y": 760,
-       "hot": true,
-       "text": "FILE CORRUPTED"
-      }
-     ],
-     "key": "watch",
-     "text": "The file was corrupted. The backup was on a laptop in a taxi. The client checked his watch."
-    },
-    {
-     "id": "b04",
-     "actors": {
-      "ruth": {
-       "act": "raise",
-       "expr": "normal"
-      }
-     },
-     "pause": 1.0,
-     "key": "months",
-     "text": "In the corner, the intern raised her hand. Nobody had heard her speak in three months."
-    },
-    {
-     "id": "b04a",
-     "actors": {
-      "hero": {
-       "act": "stand",
        "expr": "sad"
       }
      },
-     "key": "up",
-     "text": "He had ignored that hand all summer. Now it was the only one in the room that was up."
+     "key": "name",
+     "text": "The note was from the intern. It took him a second to remember her name."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "summer",
+     "text": "Ruth. She had been trying to tell him something all summer."
     }
    ],
-   "board": "VANCE PITCH 10:00"
+   "when": "now"
   },
   {
    "id": "s02",
@@ -106,40 +89,40 @@
    "weather": "clear",
    "mood": "neutral",
    "cast": {
-    "boss": {
-     "x": 760,
-     "act": "stand",
-     "face": -1
-    },
     "hero": {
-     "x": 360,
-     "act": "stand",
+     "x": 380,
+     "act": "point",
      "face": 1
     },
     "ruth": {
-     "x": 560,
-     "act": "stand",
-     "face": 1,
-     "prop": "book"
+     "x": 860,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "notebook"
     }
    },
    "beats": [
     {
      "id": "b05",
-     "key": "intern",
-     "text": "Three months earlier, Dee from management walked in with a new intern."
+     "actors": {
+      "ruth": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "key": "anyone",
+     "text": "In every meeting, Ruth sat in the corner with a small black notebook. She never interrupted anyone."
     },
     {
      "id": "b06",
      "actors": {
-      "boss": {
-       "act": "talk",
-       "expr": "happy"
+      "ruth": {
+       "act": "raise",
+       "expr": "normal"
       }
      },
-     "speaker": "boss",
-     "key": "summer everything",
-     "text": "This is Ruth. She's yours for the summer. Teach her everything."
+     "key": "hand",
+     "text": "Once, she raised her hand."
     },
     {
      "id": "b07",
@@ -150,175 +133,57 @@
       }
      },
      "speaker": "hero",
-     "key": "notes",
-     "text": "Great. Can she get coffee and take notes?"
+     "key": "later",
+     "text": "Not now, Ruth. Questions later."
     },
     {
      "id": "b08",
-     "actors": {
-      "ruth": {
-       "act": "hold",
-       "expr": "normal"
-      }
-     },
-     "key": "weeks",
-     "text": "Ruth nodded and wrote that down. It was the only instruction he gave her for weeks."
-    },
-    {
-     "id": "b09",
-     "actors": {
-      "hero": {
-       "act": "type",
-       "expr": "normal"
-      }
-     },
-     "key": "once",
-     "text": "Mr Stickman was busy. He had spent ten years trying to land the Vance account. Interns came and went. Vance came once."
-    },
-    {
-     "id": "b09a",
-     "actors": {
-      "boss": {
-       "act": "shrug",
-       "expr": "normal"
-      }
-     },
-     "key": "summer",
-     "text": "Dee left. Ruth found a chair in the corner. It became her chair for the whole summer."
-    }
-   ],
-   "card": "THREE MONTHS EARLIER"
-  },
-  {
-   "id": "s03",
-   "location": "office",
-   "time": "day",
-   "weather": "clear",
-   "mood": "neutral",
-   "cast": {
-    "hero": {
-     "x": 380,
-     "act": "type",
-     "face": 1
-    },
-    "ruth": {
-     "x": 820,
-     "act": "write",
-     "face": -1,
-     "prop": "book"
-    }
-   },
-   "beats": [
-    {
-     "id": "b10",
-     "actors": {
-      "ruth": {
-       "act": "write",
-       "expr": "normal"
-      }
-     },
-     "card": "WEEK 3",
-     "key": "anyone",
-     "text": "She sat in every meeting. She wrote in a small black notebook. She never interrupted anyone."
-    },
-    {
-     "id": "b11",
-     "actors": {
-      "ruth": {
-       "act": "raise",
-       "expr": "normal"
-      }
-     },
-     "key": "year",
-     "text": "Once, she raised her hand to say the client's sales numbers were from the wrong year."
-    },
-    {
-     "id": "b12",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "hero",
-     "key": "later",
-     "text": "Not now, Ruth. We'll do questions later."
-    },
-    {
-     "id": "b13",
      "actors": {
       "ruth": {
        "act": "write",
        "expr": "sad"
       }
      },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "NOT NOW: I"
+       ]
+      }
+     ],
      "key": "too",
      "text": "There was never a later. She wrote that down too."
     },
     {
-     "id": "b14",
-     "pause": 0.6,
-     "key": "didn't",
-     "text": "He did not mean to be cruel. He just never imagined she could know something he didn't."
-    }
-   ]
-  },
-  {
-   "id": "s03b",
-   "location": "station",
-   "time": "day",
-   "weather": "clear",
-   "mood": "quiet",
-   "cast": {
-    "ruth": {
-     "x": 540,
-     "act": "sit_chair",
-     "face": 1,
-     "prop": "book"
-    }
-   },
-   "beats": [
-    {
-     "id": "b14a",
+     "id": "b09",
      "actors": {
       "ruth": {
-       "act": "sit_chair",
+       "act": "raise",
        "expr": "normal"
       }
      },
-     "sfx": [
-      "train"
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "NOT NOW: IIII IIII"
+       ]
+      }
      ],
-     "key": "emails",
-     "text": "Every morning on the train, Ruth read. Annual reports. Market studies. Old client emails."
-    },
-    {
-     "id": "b14b",
-     "actors": {
-      "ruth": {
-       "act": "write",
-       "expr": "normal"
-      }
-     },
-     "key": "end",
-     "text": "She read the way other people scrolled. Quickly, quietly, and all the way to the end."
-    },
-    {
-     "id": "b14c",
-     "actors": {
-      "ruth": {
-       "act": "think",
-       "expr": "normal"
-      }
-     },
-     "key": "stations times",
-     "text": "She found the mistake in the Vance numbers on a Tuesday, somewhere between two stations. She tried to tell him eight more times."
+     "key": "times",
+     "text": "She raised it eight more times."
     }
    ],
-   "train": true
+   "when": "past",
+   "card": "WEEK 3"
   },
   {
-   "id": "s04",
+   "id": "s03",
    "location": "office",
    "time": "night",
    "weather": "clear",
@@ -338,19 +203,7 @@
    },
    "beats": [
     {
-     "id": "b15",
-     "actors": {
-      "hero": {
-       "act": "type",
-       "expr": "wide"
-      }
-     },
-     "card": "NIGHT BEFORE THE PITCH",
-     "key": "Ruth",
-     "text": "The night before the pitch, he stayed until midnight. So did Ruth."
-    },
-    {
-     "id": "b16",
+     "id": "b10",
      "actors": {
       "hero": {
        "act": "talk",
@@ -359,10 +212,10 @@
      },
      "speaker": "hero",
      "key": "do",
-     "text": "You can go home. Nothing here for you to do."
+     "text": "Go home. Nothing here for you to do."
     },
     {
-     "id": "b17",
+     "id": "b11",
      "actors": {
       "ruth": {
        "act": "talk",
@@ -371,31 +224,94 @@
      },
      "speaker": "ruth",
      "key": "numbers",
-     "text": "I'm just checking the numbers again."
+     "text": "I'm just checking the numbers."
     },
     {
-     "id": "b18",
+     "id": "b12",
      "actors": {
       "hero": {
        "act": "shrug",
        "expr": "normal"
       }
      },
-     "key": "at all",
-     "text": "He laughed. He had checked them himself. Twice. He went home and didn't think about her at all."
+     "key": "Twice",
+     "text": "He laughed. He had checked them himself. Twice."
+    }
+   ],
+   "when": "past",
+   "card": "THE NIGHT BEFORE"
+  },
+  {
+   "id": "s04",
+   "location": "hallway",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "VANCE ANNUAL REPORT",
+        "PAGE 41, FOOTNOTE 6",
+        "LAST YEAR: RESTATED DOWN"
+       ]
+      }
+     ],
+     "key": "sales",
+     "text": "Page forty-one. Footnote six. Vance had quietly corrected last year's sales."
     },
     {
-     "id": "b18a",
+     "id": "b14",
      "actors": {
-      "ruth": {
-       "act": "type",
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 110,
+       "y": 700,
+       "hot": true,
+       "text": "+30% = +9%"
+      }
+     ],
+     "key": "nine",
+     "text": "His thirty percent was really nine."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "think",
        "expr": "normal"
       }
      },
-     "key": "case",
-     "text": "Ruth stayed another hour. She saved everything in three different places. Just in case."
+     "pause": 1.0,
+     "key": "know",
+     "text": "Nobody reads footnote six. He could walk in and pitch thirty. Vance would probably never know."
     }
-   ]
+   ],
+   "when": "now"
   },
   {
    "id": "s05",
@@ -410,200 +326,139 @@
      "face": 1
     },
     "client": {
-     "x": 820,
+     "x": 760,
      "act": "sit_chair",
      "face": -1
     },
     "ruth": {
      "x": 1000,
-     "act": "stand",
-     "face": -1,
-     "prop": "book"
-    }
-   },
-   "beats": [
-    {
-     "id": "b19",
-     "actors": {
-      "ruth": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "ruth",
-     "key": "laptop",
-     "text": "I rebuilt the deck last night. With the corrected numbers. It's on my laptop."
-    },
-    {
-     "id": "b20",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "wide"
-      }
-     },
-     "pause": 0.8,
-     "key": "leave",
-     "text": "Every instinct told him to say not now. The client was standing up to leave."
-    },
-    {
-     "id": "b21",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "hero",
-     "key": "Please",
-     "text": "Ruth. Please."
-    },
-    {
-     "id": "b22",
-     "actors": {
-      "ruth": {
-       "act": "type",
-       "expr": "normal"
-      }
-     },
-     "sfx": [
-      "ding"
-     ],
-     "key": "year",
-     "text": "Slide two appeared on the screen. Then three. Better than his. Cleaner. And the numbers were from the right year."
-    },
-    {
-     "id": "b23",
-     "actors": {
-      "client": {
-       "act": "sit_chair",
-       "expr": "normal"
-      }
-     },
-     "key": "down",
-     "text": "Mr Vance sat back down."
-    }
-   ],
-   "board": "VANCE PITCH 10:00"
-  },
-  {
-   "id": "s06",
-   "location": "office",
-   "time": "day",
-   "weather": "clear",
-   "mood": "tense",
-   "cast": {
-    "hero": {
-     "x": 360,
-     "act": "stand",
-     "face": 1
-    },
-    "client": {
-     "x": 820,
      "act": "sit_chair",
-     "face": -1
-    },
-    "ruth": {
-     "x": 600,
-     "act": "stand",
-     "face": 1,
-     "prop": "book"
+     "face": -1,
+     "prop": "notebook"
     }
    },
    "beats": [
     {
-     "id": "b24",
-     "actors": {
-      "client": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "client",
-     "key": "week",
-     "text": "These figures don't match the ones your team sent last week."
-    },
-    {
-     "id": "b25",
+     "id": "b16",
      "actors": {
       "hero": {
-       "act": "stand",
-       "expr": "wide"
+       "act": "point",
+       "expr": "happy"
       }
      },
      "sfx": [
-      "heartbeat"
+      "chime"
      ],
-     "key": "them",
-     "text": "Mr Stickman had no idea why. He had sent them."
-    },
-    {
-     "id": "b26",
-     "actors": {
-      "ruth": {
-       "act": "talk",
-       "expr": "normal"
+     "show": [
+      {
+       "kind": "text",
+       "size": 110,
+       "y": 420,
+       "hot": true,
+       "text": "+30%"
       }
-     },
-     "speaker": "ruth",
-     "key": "six",
-     "text": "The figures last week used your 2024 report. Your 2025 report restated revenue in March. Page forty-one, footnote six."
+     ],
+     "key": "percent",
+     "text": "Slide one went perfectly. Slide two said thirty percent."
     },
     {
-     "id": "b27",
+     "id": "b17",
      "actors": {
-      "client": {
+      "hero": {
        "act": "stand",
-       "expr": "wide"
+       "expr": "normal"
+      },
+      "ruth": {
+       "act": "write"
       }
      },
      "pause": 1.2,
-     "key": "morning",
-     "text": "The client stared at her. Then he laughed for the first time all morning."
+     "key": "now",
+     "text": "He looked at the slide. Then at the corner. Ruth had her pen ready, waiting for the next not now."
     },
     {
-     "id": "b28",
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "wrong percent",
+     "text": "Before we go on. This number is wrong. Page forty-one, footnote six. It's nine percent."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "ruth": "RUTH"
+     },
+     "speaker": "hero",
+     "key": "now",
+     "text": "Ruth found it in week three. I told her not now."
+    },
+    {
+     "id": "b20",
      "actors": {
       "client": {
        "act": "talk",
        "expr": "happy"
       }
      },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 420,
+       "text": "FOOTNOTE 6"
+      }
+     ],
      "speaker": "client",
      "key": "accountants",
      "text": "Nobody reads footnote six. Not even my own accountants."
     },
     {
-     "id": "b29",
+     "id": "b21",
      "actors": {
-      "ruth": {
-       "act": "shrug",
+      "client": {
+       "act": "stand",
        "expr": "normal"
       }
      },
-     "speaker": "ruth",
-     "key": "footnotes read",
-     "text": "I read all the footnotes. Nobody asks me to talk, so I read."
+     "speaker": "client",
+     "key": "thirty",
+     "text": "The other agency promised me thirty."
     },
     {
-     "id": "b29a",
+     "id": "b22",
      "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "wide"
+      "client": {
+       "to": 1150
       }
      },
-     "key": "six",
-     "text": "The room went quiet. The only sound was Mr Vance turning pages to footnote six."
+     "sfx": [
+      "door"
+     ],
+     "card": "ACCOUNT LOST",
+     "key": "Ruth's",
+     "text": "On his way out, Mr Vance shook one hand. Ruth's."
     }
-   ]
+   ],
+   "when": "now",
+   "board": "VANCE PITCH 10:00"
   },
   {
-   "id": "s07",
+   "id": "s06",
    "location": "hallway",
    "time": "day",
    "weather": "clear",
-   "mood": "warm",
+   "mood": "quiet",
    "cast": {
     "hero": {
      "x": 400,
@@ -614,94 +469,36 @@
      "x": 680,
      "act": "stand",
      "face": -1,
-     "prop": "book"
+     "prop": "notebook"
     }
    },
    "beats": [
     {
-     "id": "b30",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "sad"
-      }
-     },
-     "card": "ACCOUNT WON",
-     "key": "start",
-     "text": "They won the account. In the hallway afterwards, Mr Stickman didn't know where to start."
-    },
-    {
-     "id": "b31",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "sad"
-      }
-     },
-     "speaker": "hero",
-     "key": "now",
-     "text": "You told me about the numbers in week three. I said not now."
-    },
-    {
-     "id": "b32",
+     "id": "b23",
      "actors": {
       "ruth": {
-       "act": "hold",
+       "act": "talk",
        "expr": "normal"
       }
      },
      "speaker": "ruth",
-     "key": "notebook",
-     "text": "You said it nine times. I counted. It's in the notebook."
+     "key": "known",
+     "text": "You could have used the old deck. He'd never have known."
     },
     {
-     "id": "b33",
+     "id": "b24",
      "actors": {
       "hero": {
-       "act": "slump",
+       "act": "talk",
        "expr": "sad"
       }
      },
-     "key": "interns",
-     "text": "He thought about every person he had ever been too busy to hear. The list was long. It started with interns."
-    },
-    {
-     "id": "b34",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
      "speaker": "hero",
-     "text": "What else is in that notebook?"
+     "key": "have me",
+     "text": "You would have. Why didn't you just interrupt me?"
     },
     {
-     "id": "b35",
-     "actors": {
-      "ruth": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "ruth",
-     "key": "client",
-     "text": "About four ideas that could win us the next client."
-    },
-    {
-     "id": "b35a",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "hero",
-     "key": "interrupt",
-     "text": "Why didn't you just interrupt me?"
-    },
-    {
-     "id": "b35b",
+     "id": "b25",
      "actors": {
       "ruth": {
        "act": "talk",
@@ -710,120 +507,47 @@
      },
      "speaker": "ruth",
      "key": "printer talking",
-     "text": "Because every time I tried, you looked at me like I was a printer that had started talking."
-    }
-   ]
-  },
-  {
-   "id": "s08",
-   "location": "cafe",
-   "time": "day",
-   "weather": "clear",
-   "mood": "warm",
-   "cast": {
-    "hero": {
-     "x": 380,
-     "act": "sit_chair",
-     "face": 1,
-     "prop": "cup"
+     "text": "Because every time I tried, you looked at me like a printer that had started talking."
     },
-    "ruth": {
-     "x": 700,
-     "act": "sit_chair",
-     "face": -1,
-     "prop": "book"
-    }
-   },
-   "beats": [
     {
-     "id": "b36",
+     "id": "b26",
      "actors": {
       "hero": {
-       "act": "sit_chair",
-       "expr": "happy"
+       "act": "slump",
+       "expr": "sad"
       }
      },
-     "key": "coffee",
-     "text": "That afternoon, for the first time, he bought the coffee."
+     "pause": 1.2,
+     "key": "notebook",
+     "text": "He had no answer to that. He held out his hand for the notebook."
     },
     {
-     "id": "b37",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "hero",
-     "key": "beginning anywhere",
-     "text": "Okay. All four ideas. From the beginning. I'm not going anywhere."
-    },
-    {
-     "id": "b38",
+     "id": "b27",
      "actors": {
       "ruth": {
-       "act": "talk",
-       "expr": "happy"
+       "act": "hold",
+       "expr": "normal"
       }
      },
-     "key": "notes",
-     "text": "Ruth opened the notebook. She talked for two hours. He took the notes."
-    },
-    {
-     "id": "b38a",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "happy"
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "NOT NOW: IIII IIII",
+        "______________"
+       ]
       }
-     },
-     "key": "met",
-     "text": "Somewhere around the second hour, he realized she wasn't his intern. She was the best strategist he had ever met."
-    }
-   ]
-  },
-  {
-   "id": "s09",
-   "location": "office",
-   "time": "day",
-   "weather": "clear",
-   "mood": "hope",
-   "cast": {
-    "hero": {
-     "x": 380,
-     "act": "stand",
-     "face": 1
-    },
-    "ruth": {
-     "x": 680,
-     "act": "stand",
-     "face": -1
-    }
-   },
-   "beats": [
-    {
-     "id": "b39",
-     "actors": {
-      "ruth": {
-       "act": "point",
-       "expr": "happy"
-      },
-      "hero": {
-       "act": "stand",
-       "expr": "happy"
-      }
-     },
-     "key": "footnote",
-     "text": "Ruth works there full time now. She leads half the pitches. She still reads every footnote."
-    },
-    {
-     "id": "b40",
-     "pause": 1.0,
-     "key": "noticed",
-     "text": "And Mr Stickman has a new rule in every meeting. Before anyone says not now, they ask the quietest person in the room what they noticed."
+     ],
+     "key": "page",
+     "text": "Ruth opened it to the page with nine marks. She drew a line under them. Then she turned the page."
     }
    ],
-   "seed": 33
+   "when": "now"
   }
  ],
  "characters": {
@@ -861,47 +585,33 @@
     230
    ],
    "voice": "am_onyx"
-  },
-  "boss": {
-   "name": "Dee",
-   "acc": [
-    "hair"
-   ],
-   "hair": [
-    150,
-    40,
-    40
-   ],
-   "tint": [
-    255,
-    200,
-    150
-   ],
-   "voice": "af_nicole"
   }
  },
  "episode_id": "TMS-0013",
- "title": "Everyone Ignored the Intern. Then the Big Pitch Crashed.",
+ "title": "Ten Minutes Before His Biggest Pitch, the Intern Left Him a Note",
  "design": "SPOT",
  "theme": "Work",
- "ending_type": "reversal",
- "premise": "On the morning of the biggest pitch of his career, Mr Stickman's presentation crashes, and the only person who can save it is the quiet intern he has spent all summer ignoring.",
- "hook_question": "Why is the most experienced person in the room asking the intern for help?",
- "final_image": "Two coffee cups on a meeting table, one labeled TEAM LEAD and one labeled INTERN, pushed side by side.",
- "synopsis": "Mr Stickman has worked for a decade to land the agency's biggest client. He barely notices Ruth, the intern who takes notes in the corner. When the pitch falls apart in front of the client, he learns what she has been noticing all summer.",
+ "ending_type": "bittersweet realization",
+ "premise": "Ten minutes before the pitch he has chased for ten years, Mr Stickman finds a note from the intern he ignored all summer saying his numbers are wrong.",
+ "hook_question": "What does the intern's note say, and will he listen this time?",
+ "final_image": "Ruth's open notebook: NOT NOW with nine tally marks, and a line drawn under them.",
+ "synopsis": "All summer, Mr Stickman told the quiet intern, Ruth, \"not now.\" On the morning of the Vance pitch, her note tells him the number his whole deck stands on is wrong. Nobody reads footnote six. He could pitch it anyway. Instead he tells the truth, credits her in front of the client, and pays for it.",
+ "closing_question": "He told the truth and lost the account he'd chased for ten years. Would you have?",
+ "hero_object": "Ruth's black notebook",
  "tags": [
   "stickman",
   "animated story",
   "work",
   "office",
-  "teamwork",
-  "respect",
+  "listening",
+  "honesty",
+  "intern",
   "short film"
  ],
  "thumbnail": {
-  "beat": "b03",
-  "text": "THE PITCH CRASHED.|THE INTERN STOOD UP."
+  "beat": "b01",
+  "text": "10 MINUTES.|ONE NOTE."
  },
  "narrator_voice": "bm_george",
- "speed": 0.95
+ "speed": 1.08
 }

@@ -17,7 +17,7 @@
      "x": -60,
      "act": "stand",
      "face": 1,
-     "prop": "paper"
+     "prop": "kite"
     }
    },
    "beats": [
@@ -29,17 +29,21 @@
        "expr": "happy"
       }
      },
-     "key": "screwdriver",
-     "text": "Saturday morning in the garage. The robot was ninety percent finished. Mr Stickman had the screwdriver ready."
+     "card": "WEEK 52",
+     "key": "ready",
+     "text": "Saturday, in the garage. The robot was ninety percent done. Mr Stickman had the screwdriver ready."
     },
     {
      "id": "b02",
      "actors": {
       "theo": {
-       "to": 760
+       "to": 760,
+       "face": -1
       }
      },
-     "card": "WEEK 52",
+     "labels": {
+      "theo": "NEWSPAPER + TAPE"
+     },
      "key": "tape",
      "text": "Then Theo walked in holding a kite made of newspaper and tape."
     },
@@ -52,16 +56,17 @@
       }
      },
      "speaker": "theo",
-     "key": "instead",
-     "text": "Dad. I don't want to do the robot anymore. I want to enter this instead."
+     "key": "this",
+     "text": "Dad. I don't want to do the robot. I want to enter this."
     },
     {
      "id": "b04",
-     "pause": 1.2,
-     "key": "hour",
-     "text": "Fifty-two weekends. Three hundred parts. One kite made in an hour."
+     "pause": 1.0,
+     "key": "ten",
+     "text": "The fair was tomorrow. To see why that kite hurt, you'd have to see Mr Stickman at ten."
     }
-   ]
+   ],
+   "when": "now"
   },
   {
    "id": "s02",
@@ -80,11 +85,6 @@
    "beats": [
     {
      "id": "b05",
-     "key": "cardboard",
-     "text": "When Mr Stickman was ten, he entered the school science fair with a volcano made of cardboard."
-    },
-    {
-     "id": "b06",
      "actors": {
       "hero": {
        "act": "hold",
@@ -95,11 +95,20 @@
       "crack"
      ],
      "fx": "shake",
+     "show": [
+      {
+       "kind": "text",
+       "size": 84,
+       "y": 320,
+       "hot": true,
+       "text": "LAST PLACE"
+      }
+     ],
      "key": "shoes",
-     "text": "It exploded early, all over the judge's shoes."
+     "text": "His cardboard volcano exploded early, all over the judge's shoes."
     },
     {
-     "id": "b07",
+     "id": "b06",
      "actors": {
       "hero": {
        "act": "slump",
@@ -107,124 +116,14 @@
       }
      },
      "key": "reunions",
-     "text": "He came last. Everyone remembered. Some people still brought it up at reunions."
-    },
-    {
-     "id": "b08",
-     "pause": 0.6,
-     "key": "once",
-     "text": "He never told anyone how badly he wanted to win something, just once."
-    },
-    {
-     "id": "b08a",
-     "actors": {
-      "hero": {
-       "act": "think",
-       "expr": "sad"
-      }
-     },
-     "key": "second chance",
-     "text": "Some part of him was still standing in that gym, covered in fake lava, waiting for a second chance."
+     "text": "People still brought it up at reunions."
     }
    ],
+   "when": "past",
    "card": "WHEN HE WAS TEN"
   },
   {
    "id": "s03",
-   "location": "apartment",
-   "time": "day",
-   "weather": "clear",
-   "mood": "warm",
-   "cast": {
-    "theo": {
-     "x": 420,
-     "act": "stand",
-     "face": 1,
-     "prop": "paper"
-    },
-    "hero": {
-     "x": 720,
-     "act": "sit_chair",
-     "face": -1
-    }
-   },
-   "beats": [
-    {
-     "id": "b09",
-     "actors": {
-      "theo": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "key": "fair",
-     "text": "One year earlier, Theo came home with a flyer for the city science fair."
-    },
-    {
-     "id": "b10",
-     "actors": {
-      "theo": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "theo",
-     "key": "project",
-     "text": "Can we make something? Together? Like, a project?"
-    },
-    {
-     "id": "b11",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "happy"
-      }
-     },
-     "labels": {
-      "hero": "FINALLY"
-     },
-     "key": "robot sensors",
-     "text": "Mr Stickman's eyes lit up. Not a volcano. A robot. A real one, with motors and sensors."
-    },
-    {
-     "id": "b12",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "hero",
-     "key": "seen",
-     "text": "We're going to make something they've never seen, buddy."
-    },
-    {
-     "id": "b13",
-     "actors": {
-      "theo": {
-       "act": "cheer",
-       "expr": "happy"
-      }
-     },
-     "key": "started",
-     "text": "Theo cheered. He had no idea what he had just started."
-    },
-    {
-     "id": "b13a",
-     "actors": {
-      "hero": {
-       "act": "type",
-       "expr": "happy"
-      }
-     },
-     "key": "sofa",
-     "text": "That night, Mr Stickman stayed up until three drawing plans. Theo fell asleep on the sofa next to him, smiling."
-    }
-   ],
-   "card": "ONE YEAR EARLIER"
-  },
-  {
-   "id": "s04",
    "location": "studio",
    "time": "day",
    "weather": "clear",
@@ -233,7 +132,8 @@
     "hero": {
      "x": 420,
      "act": "type",
-     "face": 1
+     "face": 1,
+     "prop": "box"
     },
     "theo": {
      "x": 760,
@@ -243,19 +143,19 @@
    },
    "beats": [
     {
-     "id": "b14",
+     "id": "b07",
      "actors": {
       "hero": {
        "act": "type",
-       "expr": "normal"
+       "expr": "happy"
       }
      },
      "card": "WEEK 6",
      "key": "midnight",
-     "text": "Every Saturday became robot day. Mr Stickman ordered parts at midnight."
+     "text": "So when Theo asked to build something together, his father ordered robot parts at midnight."
     },
     {
-     "id": "b15",
+     "id": "b08",
      "actors": {
       "theo": {
        "act": "reach",
@@ -267,7 +167,7 @@
      "text": "Can I do the wires?"
     },
     {
-     "id": "b16",
+     "id": "b09",
      "actors": {
       "hero": {
        "act": "talk",
@@ -276,131 +176,27 @@
      },
      "speaker": "hero",
      "key": "screws",
-     "text": "Better let me. If we cross them, we lose a month. You hand me the screws."
+     "text": "Better let me. You hand me the screws."
     },
     {
-     "id": "b17",
-     "actors": {
-      "theo": {
-       "act": "sit_floor",
-       "expr": "sad"
-      }
-     },
-     "card": "WEEK 20",
-     "bar": 0.4,
-     "key": "handing",
-     "text": "So Theo handed him screws. Week after week. He got very good at handing."
-    },
-    {
-     "id": "b18",
-     "actors": {
-      "theo": {
-       "act": "sit_floor",
-       "expr": "sad"
-      }
-     },
-     "pause": 0.8,
-     "key": "alone",
-     "text": "By week thirty, he mostly sat on the floor and watched his father build alone."
-    },
-    {
-     "id": "b18a",
+     "id": "b10",
      "actors": {
       "theo": {
        "act": "hug_knees",
        "expr": "sad"
       }
      },
-     "key": "coming",
-     "text": "He didn't complain. Kids rarely do. They just slowly stop coming to the garage."
+     "card": "WEEK 30",
+     "bar": 0.6,
+     "key": "garage",
+     "text": "So Theo handed him screws. Week after week. Then he stopped coming to the garage."
     }
-   ]
+   ],
+   "when": "past",
+   "card": "ONE YEAR EARLIER"
   },
   {
-   "id": "s05",
-   "location": "apartment",
-   "time": "night",
-   "weather": "clear",
-   "mood": "tense",
-   "cast": {
-    "mom": {
-     "x": 760,
-     "act": "stand",
-     "face": -1
-    },
-    "hero": {
-     "x": 380,
-     "act": "stand",
-     "face": 1,
-     "prop": "box"
-    }
-   },
-   "beats": [
-    {
-     "id": "b19",
-     "actors": {
-      "mom": {
-       "act": "talk",
-       "expr": "sad"
-      }
-     },
-     "speaker": "mom",
-     "key": "wind",
-     "text": "Do you know what Theo did today? He sat in the garden for an hour and watched the wind."
-    },
-    {
-     "id": "b20",
-     "actors": {
-      "hero": {
-       "act": "talk",
-       "expr": "normal"
-      }
-     },
-     "speaker": "hero",
-     "key": "schedule",
-     "text": "That's nice. I'm close on the arm motor. If I get it tonight, we're on schedule."
-    },
-    {
-     "id": "b21",
-     "actors": {
-      "mom": {
-       "act": "talk",
-       "expr": "angry"
-      }
-     },
-     "speaker": "mom",
-     "key": "months yours",
-     "text": "Whose schedule? He hasn't touched that robot in four months. This isn't his project. It's yours."
-    },
-    {
-     "id": "b22",
-     "actors": {
-      "hero": {
-       "act": "stand",
-       "expr": "wide"
-      }
-     },
-     "sfx": [
-      "thud"
-     ],
-     "key": "decision",
-     "text": "He wanted to argue. He looked at the robot. Every screw was his. Every wire was his. Every decision."
-    },
-    {
-     "id": "b22a",
-     "actors": {
-      "hero": {
-       "act": "slump",
-       "expr": "sad"
-      }
-     },
-     "key": "instead",
-     "text": "He had wanted to give his son the win he never had. Somewhere along the way, he had taken the project instead."
-    }
-   ]
-  },
-  {
-   "id": "s06",
+   "id": "s04",
    "location": "studio",
    "time": "day",
    "weather": "clear",
@@ -416,12 +212,12 @@
      "x": 760,
      "act": "stand",
      "face": -1,
-     "prop": "paper"
+     "prop": "kite"
     }
    },
    "beats": [
     {
-     "id": "b23",
+     "id": "b11",
      "actors": {
       "hero": {
        "act": "talk",
@@ -430,10 +226,10 @@
      },
      "speaker": "hero",
      "key": "win",
-     "text": "A kite? Theo, anyone can make a kite. This robot could win."
+     "text": "A kite? Anyone can make a kite. This robot could win."
     },
     {
-     "id": "b24",
+     "id": "b12",
      "actors": {
       "theo": {
        "act": "talk",
@@ -442,10 +238,10 @@
      },
      "speaker": "theo",
      "key": "screws",
-     "text": "I don't care about winning. I wanted to make something with you. But you make everything and I hold the screws."
+     "text": "I wanted to make something with you. But you make everything, and I hold the screws."
     },
     {
-     "id": "b25",
+     "id": "b13",
      "actors": {
       "hero": {
        "act": "stand",
@@ -453,11 +249,14 @@
       }
      },
      "pause": 1.2,
-     "key": "son",
-     "text": "He looked down at the screwdriver in his hand. The boy with the exploding volcano was holding it. Not his son."
+     "labels": {
+      "hero": "EVERY WIRE: HIS"
+     },
+     "key": "his",
+     "text": "He looked at the robot. Every wire, every screw, every decision was his."
     },
     {
-     "id": "b26",
+     "id": "b14",
      "actors": {
       "theo": {
        "act": "hold",
@@ -466,12 +265,95 @@
      },
      "speaker": "theo",
      "key": "made",
-     "text": "I made this one by myself. It's not very good. But I made it."
+     "text": "I made this by myself. It's not very good. But I made it."
     }
-   ]
+   ],
+   "when": "now"
   },
   {
-   "id": "s07",
+   "id": "s05",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "SCIENCE FAIR ENTRY",
+        "PROJECT: ROBOT",
+        "BY: THEO"
+       ]
+      }
+     ],
+     "key": "work",
+     "text": "That night the entry form sat beside the robot. One more hour on the arm motor and it would work."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "PROJECT: XXXXX KITE",
+        "BY: THEO"
+       ]
+      }
+     ],
+     "key": "kite",
+     "text": "He crossed out the word robot. He wrote kite."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "push",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "key": "corner",
+     "text": "Then he unplugged fifty-two weekends, and pushed them into the corner."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s06",
    "location": "hilltop",
    "time": "day",
    "weather": "clear",
@@ -481,7 +363,7 @@
      "x": 420,
      "act": "run",
      "face": 1,
-     "prop": "paper"
+     "prop": "kite"
     },
     "hero": {
      "x": 700,
@@ -491,7 +373,7 @@
    },
    "beats": [
     {
-     "id": "b27",
+     "id": "b18",
      "actors": {
       "theo": {
        "act": "run",
@@ -501,86 +383,76 @@
      "sfx": [
       "whoosh"
      ],
-     "key": "school",
-     "text": "That afternoon, they took the kite up the hill behind the school."
+     "card": "CRASHES: 4",
+     "key": "times",
+     "text": "Before the fair, they took the kite up the hill. It crashed four times."
     },
     {
-     "id": "b28",
+     "id": "b19",
      "actors": {
       "theo": {
        "act": "run",
        "expr": "happy"
       }
      },
+     "sfx": [
+      "whoosh"
+     ],
      "key": "flew",
-     "text": "It crashed four times. On the fifth, the wind caught it and it flew."
+     "text": "On the fifth, the wind caught it, and it flew."
     },
     {
-     "id": "b29",
-     "actors": {
-      "hero": {
-       "act": "cheer",
-       "expr": "happy"
-      }
-     },
-     "key": "built",
-     "text": "Mr Stickman found himself cheering louder than he ever had for anything he'd built."
-    },
-    {
-     "id": "b30",
-     "actors": {
-      "theo": {
-       "act": "talk",
-       "expr": "happy"
-      }
-     },
-     "speaker": "theo",
-     "key": "string",
-     "text": "Dad! Hold the string! It's pulling so hard!"
-    },
-    {
-     "id": "b31",
+     "id": "b20",
      "actors": {
       "hero": {
        "act": "hold",
-       "expr": "happy"
-      }
-     },
-     "key": "him",
-     "text": "He held the string. For the first time all year, his son was showing him how something worked."
-    },
-    {
-     "id": "b31a",
-     "actors": {
+       "prop": "kite",
+       "expr": "wide"
+      },
       "theo": {
        "act": "talk",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "speaker": "theo",
+     "key": "hard",
+     "text": "Dad, take it! It's pulling so hard!"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "theo": {
+       "act": "point",
        "expr": "happy"
       }
      },
      "speaker": "theo",
      "key": "falls",
-     "text": "You have to let it go a little, Dad. If you hold too tight, it falls."
+     "text": "Let it out a little! If you hold too tight, it falls."
     },
     {
-     "id": "b31b",
+     "id": "b22",
      "actors": {
       "hero": {
        "act": "hold",
+       "prop": "kite",
        "expr": "happy"
       }
      },
      "pause": 0.8,
-     "key": "year",
-     "text": "He let the string out. The kite went higher. He thought that might be the smartest thing anyone had said to him all year."
+     "key": "worked",
+     "text": "He let the string out. The kite climbed. His son was showing him how something worked."
     }
    ],
+   "when": "now",
    "rays_at": [
     760,
     900
    ]
   },
   {
-   "id": "s08",
+   "id": "s07",
    "location": "classroom",
    "time": "day",
    "weather": "clear",
@@ -590,37 +462,44 @@
      "x": 420,
      "act": "stand",
      "face": 1,
-     "prop": "paper"
+     "prop": "kite"
     },
     "judge": {
      "x": 760,
      "act": "stand",
      "face": -1
-    },
-    "hero": {
-     "x": -60,
-     "act": "stand",
-     "face": 1
     }
    },
    "beats": [
     {
-     "id": "b32",
+     "id": "b23",
      "actors": {
       "theo": {
        "act": "hold",
        "expr": "happy"
       }
      },
-     "key": "words right",
-     "text": "At the science fair, Theo entered the kite. He explained lift and drag in his own words. He got most of them right."
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "LIFT + DRAG",
+        "by Theo, age 10"
+       ]
+      }
+     ],
+     "key": "right",
+     "text": "At the fair, Theo explained lift and drag in his own words. He got most of them right."
     },
     {
-     "id": "b33",
+     "id": "b24",
      "actors": {
       "judge": {
        "act": "talk",
-       "expr": "happy"
+       "expr": "normal"
       }
      },
      "speaker": "judge",
@@ -628,7 +507,7 @@
      "text": "Did your parents help you build this?"
     },
     {
-     "id": "b34",
+     "id": "b25",
      "actors": {
       "theo": {
        "act": "talk",
@@ -638,24 +517,12 @@
      "speaker": "theo",
      "key": "part",
      "text": "My dad helped me fly it. That's the hard part."
-    },
-    {
-     "id": "b35",
-     "actors": {
-      "hero": {
-       "to": 240
-      }
-     },
-     "sfx": [
-      "applause"
-     ],
-     "key": "Olympics father",
-     "text": "It got an honorable mention. Theo acted like he had won the Olympics. So did his father."
     }
-   ]
+   ],
+   "when": "now"
   },
   {
-   "id": "s09",
+   "id": "s08",
    "location": "studio",
    "time": "day",
    "weather": "clear",
@@ -664,7 +531,8 @@
     "hero": {
      "x": 380,
      "act": "sit_floor",
-     "face": 1
+     "face": 1,
+     "prop": "box"
     },
     "theo": {
      "x": 640,
@@ -674,38 +542,39 @@
    },
    "beats": [
     {
-     "id": "b36",
+     "id": "b26",
      "actors": {
       "theo": {
        "act": "sit_floor",
        "expr": "happy"
-      },
-      "hero": {
-       "act": "sit_floor",
-       "expr": "happy"
       }
      },
-     "key": "Happily",
-     "text": "The robot still stands in the garage. It's not finished. Theo is doing the wires now. Slowly. Badly. Happily."
+     "show": [
+      {
+       "kind": "text",
+       "size": 72,
+       "y": 320,
+       "hot": true,
+       "text": "KITE STRING, TIED TO THE ROBOT'S HAND"
+      }
+     ],
+     "key": "Badly",
+     "text": "The robot stands in the corner, unfinished, holding the kite. Theo is doing the wires. Slowly. Badly."
     },
     {
-     "id": "b37",
+     "id": "b27",
      "actors": {
       "hero": {
        "act": "hold",
        "expr": "happy"
       }
      },
+     "pause": 1.0,
      "key": "screws",
      "text": "Mr Stickman hands him the screws."
-    },
-    {
-     "id": "b38",
-     "pause": 1.0,
-     "key": "string",
-     "text": "He spent a year trying to win the science fair he lost at ten. His son just wanted a Saturday with his dad. It turns out the best projects are the ones where you let go of the string."
     }
    ],
+   "when": "now",
    "seed": 27
   }
  ],
@@ -731,23 +600,6 @@
    "scale": "1.0",
    "voice": "am_puck"
   },
-  "mom": {
-   "name": "Ada",
-   "acc": [
-    "ponytail"
-   ],
-   "hair": [
-    40,
-    30,
-    30
-   ],
-   "tint": [
-    255,
-    200,
-    150
-   ],
-   "voice": "af_nicole"
-  },
   "judge": {
    "name": "Judge",
    "acc": [
@@ -763,14 +615,16 @@
   }
  },
  "episode_id": "TMS-0019",
- "title": "He Spent a Year Building a Robot. His Son Built a Kite in an Hour.",
+ "title": "He Spent a Year Building His Son a Robot. The Night Before the Fair, He Unplugged It.",
  "design": "RETRO",
  "theme": "Obsession vs Motivation",
  "ending_type": "reconciliation",
- "premise": "Mr Stickman spends every weekend for a year building a perfect robot for the science fair with his son, who quietly gives up and builds a paper kite instead.",
- "hook_question": "Why would a boy abandon a prize-winning robot for a kite made of newspaper?",
- "final_image": "A half-finished robot standing in a garage, holding the string of a newspaper kite.",
- "synopsis": "Mr Stickman wants his son Theo to win the science fair the way he never could. Every weekend becomes robot weekend. But Theo is ten, and what he wanted was not a trophy. A kite, a windy hill, and a broken robot help them both find out what the project was really for.",
+ "premise": "Mr Stickman spends every weekend for a year building a science-fair robot with his son, until the boy turns up with a newspaper kite he made alone, and the night before the fair Mr Stickman has to decide which project goes on the entry form.",
+ "hook_question": "Why would a boy walk away from a nearly finished robot for a kite made of newspaper?",
+ "final_image": "A half-finished robot in the garage with a newspaper kite's string tied to its hand, Theo doing the wires while his father passes him the screws.",
+ "synopsis": "Mr Stickman's volcano blew up at his own science fair when he was ten. When his son Theo asks to build something together, he builds a robot, and Theo ends up handing him screws for a year. The day before the fair Theo brings home a kite he made by himself, and his father has a pen, an entry form and one night to choose.",
+ "closing_question": "Parents: have you ever built a \"robot\" for your kid that was really for you?",
+ "hero_object": "Theo's newspaper kite",
  "tags": [
   "stickman",
   "animated story",
@@ -778,12 +632,13 @@
   "motivation",
   "father and son",
   "science fair",
+  "kite",
   "short film"
  ],
  "thumbnail": {
   "beat": "b02",
-  "text": "1 YEAR. 1 ROBOT.|1 KITE."
+  "text": "52 WEEKENDS. 1 ROBOT.|HE WANTED A KITE."
  },
  "narrator_voice": "bm_george",
- "speed": 0.95
+ "speed": 1.08
 }

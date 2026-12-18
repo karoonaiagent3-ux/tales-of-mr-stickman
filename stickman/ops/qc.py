@@ -116,7 +116,7 @@ def run_qc(pkg_dir, history, settings):
     c["video"] = f"{v['codec_name']} {v['width']}x{v['height']} {fps:.2f}fps {v.get('pix_fmt')}"
     c["audio"] = f"{a['codec_name']} {a.get('sample_rate')}Hz {a.get('channels')}ch" if a else None
     if not (vs["min_seconds"] <= dur <= vs["max_seconds"]):
-        res["fail"].append(f"runtime {dur:.1f}s not within 4:00-7:00")
+        res["fail"].append(f"runtime {dur:.1f}s not within 2:00-2:59")
     if v["codec_name"] != "h264" or v["width"] != 1080 or v["height"] != 1920 or abs(fps - 30) > 0.01:
         res["fail"].append("video format must be H.264 1080x1920 30fps")
     if not a or a["codec_name"] != "aac":
@@ -150,9 +150,14 @@ def run_qc(pkg_dir, history, settings):
     hook_window = [b for b in m["scenes"][0]["beats"] if b["t0"] < 8.0]
     if not any(b.get("show") or b.get("fx") or b.get("sfx") for b in hook_window) and len(hook_window) < 2:
         res["fail"].append("opening has no visual event in the first 8 s")
-    for k in ("hook_question", "ending_type", "final_image"):
+    for k in ("hook_question", "ending_type", "final_image", "closing_question"):
         if not m.get(k):
             res["fail"].append(f"manifest missing {k}")
+    # editorial rules from the 2026-12-18 story review (no moral narration, backstory share, sound-off items, ...)
+    from ..story.lint import lint
+    story_errs, _ = lint(m)
+    c["story_lint"] = story_errs
+    res["fail"] += [f"story: {e}" for e in story_errs if not e.startswith("estimated runtime")]
     if m.get("design") not in settings["designs"]:
         res["fail"].append("design is not one of the 3 locked designs")
     res["fail"] += caption_safety(m)

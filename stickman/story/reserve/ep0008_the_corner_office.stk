@@ -1,68 +1,47 @@
-@ep TMS-0008 | He Got the Promotion. His First Job Was to Fire His Best Friend. | NIGHT | Work | bittersweet realization
-premise: After five years of chasing a manager title, Mr Stickman finally gets it, and learns his first task is to cut the friend who trained him.
+@ep TMS-0008 | He Got the Promotion. His First Job Was to Fire His Best Friend. | NIGHT | Work | open choice
+premise: After five years of chasing a manager title, Mr Stickman finally gets it, and his first task is to cut one person by Monday. The suggested name is the friend who trained him.
 hook: Why is he staring at a name on a list instead of celebrating?
-final: An empty desk with a single sticky note that says Proud of you anyway.
-synopsis: Mr Stickman worked late every night for the corner office. Theo, the funny, careless coworker who taught him everything, never wanted anything but Friday. When the promotion comes with a layoff list, Mr Stickman learns what the title actually costs.
-tags: stickman, animated story, work, office, friendship, promotion, short film
-thumb: b02 | HIS FIRST JOB:|FIRE HIS FRIEND
+final: A pen over an unsigned layoff form in the corner office, next to an empty noodle cup that says Same time Friday?
+synopsis: Felix taught Mr Stickman everything and never wanted anything but Friday noodles. Five years and nine hundred late nights later, the promotion arrives with a list: reduce the team by one, by Monday. Everyone else has a mortgage, kids or a sick parent. Felix has nobody waiting on his paycheck. Mr Stickman breaks the rules to tell him, and then he has to choose.
+closing: You're the new manager. One name has to go by Monday. Do you sign it, or hand back the title?
+object: the Friday noodle cup
+tags: stickman, animated story, work, office, friendship, promotion, layoffs, moral dilemma, short film
+thumb: b27 | ONE NAME.|BY MONDAY.
 cast hero: Mr Stickman; acc=scarf,tie; voice=am_michael
-cast theo: Theo; acc=hair,glasses; hair=200,150,60; tint=255,210,170; voice=am_eric
+cast felix: Felix; acc=hair,glasses; hair=200,150,60; tint=255,210,170; voice=am_eric
 cast boss: Ms Hart; acc=bow,glasses; tint=200,200,240; voice=af_sarah
-# s01 office night clear tense | hero x=540 act=stand f=1 p=paper
-b01 [hero act=hold e=happy] (sfx chime) The email said three words. Congratulations, ~Team Manager~.
-b02 {note x=540 y=780 hot=2: STEP 1: REDUCE TEAM BY ONE / SUGGESTED: THEO} [hero act=hold e=wide] The attachment said three more. Reduce team by ~one~.
-b03 [hero act=slump e=sad] There was already a name suggested at the bottom. Theo. The man who trained ~him~.
-b04 (pause 1.0) He had wanted this office for five years. He had never once imagined what the job ~was~.
-# s02 office day clear warm | card=FIVE_YEARS_EARLIER | theo x=720 act=sit_chair f=-1; hero x=-60 act=stand f=1 p=box
-b05 [hero to=360] Five years earlier, Mr Stickman showed up on his first day carrying a box and a terrible ~tie~.
-b06 [theo act=talk e=happy] @theo First lesson. Nobody reads the long emails. Second lesson. Never, ever microwave ~fish~.
-b07 [hero act=stand e=happy] Theo taught him every shortcut, every password reset trick, and the name of every security ~guard~.
-b08 [theo act=cheer e=happy] He was the best at the job and the worst at caring about it. He left at five every day, ~exactly~.
-b09 [theo act=point] @theo Work is where I go to pay for my real life. Don't let it become your real ~life~.
-b09a [hero act=talk e=happy] @hero Don't you want to be a manager ~someday~?
-b09b [theo act=shrug e=happy] @theo I want to be a man who eats noodles on Friday. I'm already ~killing it~.
-# s03 office night clear neutral | hero x=540 act=type f=1
-b10 [hero act=type e=normal] {card LATE NIGHTS 900|bar=0.7} Mr Stickman did not take the advice. He stayed late. He volunteered for ~everything~.
-b11 He fixed other people's reports. He answered emails at two in the ~morning~.
-b12 [hero act=think e=normal] He missed birthdays and called it ~investing~. He skipped holidays and called it ~ambition~.
-b13 [theo x=1150 to=820 e=normal] @theo It's Friday. We're getting noodles. You're ~coming~.
-b14 [hero act=type e=normal] @hero Next Friday. I ~promise~.
-b15 (pause 0.6) He said that about two hundred ~times~.
-b15a [theo act=shrug e=normal] Theo never got angry about it. He just kept asking, every Friday, like the answer might be ~different~.
-# s04 office day clear tense | boss x=760 act=stand f=-1; hero x=360 act=stand f=1
-b16 [boss act=talk e=normal] @boss Budgets are tight. Every new manager trims one role. Theo is expensive and his reviews say low ~commitment~.
-b17 [hero act=talk e=wide] @hero His work is the best on the team. Half my projects run on his ~templates~.
-b18 [boss act=shrug] @boss Then choose someone else. But you have until ~Monday~. That's what managers do.
-b19 [hero act=slump e=sad] (sfx thud) Every name on the team had a mortgage, a kid, or a sick parent. Everyone except ~Theo~.
-b19a [boss act=talk e=normal] @boss This is the part of the job nobody puts in the posting. Welcome to the corner ~office~.
-# s05 rooftop night clear sad | hero x=480 act=stand f=1
-b20 [hero act=stand e=sad] (sfx wind) That night he went up to the roof where Theo used to eat ~lunch~.
-b21 [hero act=think e=sad] He tried to think like a manager. Numbers. Budgets. Performance ~scores~.
-b22 [hero act=hug_knees e=closed] All he could think about was a man showing a scared new hire where the good coffee ~was~.
-b23 (pause 1.0) He had climbed for five years. Nobody told him the top was this ~cold~.
-b23a [hero act=phone p=phone e=sad] He opened his messages to find the last thing he'd sent Theo that wasn't about work. It was from three years ~ago~.
-b23b It said, Thanks for covering for me. I owe you ~one~. He had never paid it back.
-# s06 cafe night clear warm | theo x=640 act=sit_chair f=-1 p=cup; hero x=380 act=sit_chair f=1
-b24 [hero act=sit_chair e=sad] On Friday, for the first time, he went for ~noodles~.
-b25 [theo act=talk e=happy] @theo Finally. It only took a promotion. Was it worth ~it~?
-b26 [hero act=talk e=sad] @hero They gave me a list, ~Theo~.
-b27 [theo act=sit_chair e=normal] (pause 1.2) Theo put down his chopsticks. He already knew. He had seen the budget ~meeting~ on the calendar.
-b28 [theo act=shrug e=happy] @theo My name's on it. Right? Good. That's the right ~call~.
-b29 [hero act=stand e=wide] @hero How is that the right ~call~?
-b30 [theo act=talk e=happy] @theo Because I've had an offer from a tiny design studio for a year. Three days a week. I was too lazy to leave. Now I ~have~ to.
-b30a [hero act=sit_chair e=sad] @hero You're making this easy for me on ~purpose~.
-b30b [theo act=point e=happy] @theo I'm making it easy for both of us. That's what friends do. Managers just ~sign~ things.
-b30c (pause 0.8) Mr Stickman laughed, and it turned into something closer to ~crying~. Theo pushed the noodles toward him anyway.
-# s07 office day clear quiet | hero x=380 act=stand f=1; theo x=760 act=stand f=-1 p=box
-b31 [theo act=hold e=happy] {card LAST DAY} Theo's last day was quiet. He cleaned his desk in eleven ~minutes~.
-b32 [theo act=talk] @theo Last lesson. You got the job because you're good. Don't keep it by forgetting why you ~wanted~ it.
-b33 [hero act=hug e=sad; theo act=hug] They hugged by the printer. Someone was microwaving ~fish~.
-b34 [theo x=760 to=1150] (sfx door) And then he was ~gone~.
-# s08 office night clear quiet | hero x=540 act=stand f=1
-b35 {note x=540 y=780 hot=1: PROUD OF YOU / ANYWAY} [hero act=stand e=sad] On Theo's empty desk was a sticky note. The handwriting was ~terrible~.
-b36 [hero act=think e=sad] Mr Stickman sat in the corner office until nine. Then he did something he hadn't done in five ~years~.
-b37 [hero x=540 to=1150] (sfx door) He went home on ~time~.
-# s09 street night clear bittersweet | seed=41 | hero x=-60 act=stand f=1 p=phone
-b38 [hero to=540] He still has the title. He's good at it. He fights for his team's budget like a ~bulldog~.
-b39 [hero act=phone e=happy] He leaves at six now. Every Friday, he texts a tiny design studio across ~town~.
-b40 (pause 1.2) He got everything he wanted. It just cost one thing he didn't know he had. Somebody to eat noodles ~with~ on Fridays.
+# s01 office night clear tense | when=now | hero x=540 act=stand f=1 p=phone
+b01 [hero act=phone] (sfx chime) {popup hot=2: NEW ROLE / CONGRATULATIONS / TEAM MANAGER} The email said three words. Congratulations, Team ~Manager~.
+b02 [hero act=hold p=paper] {note x=540 y=760 hot=2: STEP 1: REDUCE TEAM BY ONE / DEADLINE: MONDAY 9:00 / SUGGESTED: FELIX} The attachment said four more. Reduce team by ~one~.
+b03 [hero act=slump] (pause 1.0) The suggested name was Felix. The man who taught him ~everything~.
+b04 [hero act=think] He had chased this title for five years. Felix had been there for every one of ~them~.
+# s02 office day clear warm | when=past card=FIVE_YEARS_EARLIER | felix x=720 act=sit_chair f=-1 p=cup; hero x=-60 act=stand f=1 p=box
+b05 [hero to=360] Five years earlier, Mr Stickman arrived with a box and a terrible ~tie~.
+b06 [felix act=talk] @felix First lesson. Nobody reads the long emails. Second lesson. Never microwave ~fish~.
+b07 [felix act=hold p=cup] {text y=420 hot: FRIDAY = NOODLES} Every Friday at five, Felix put a cup of noodles on his ~desk~.
+b08 [felix act=shrug] @felix Manager? No. I want to be a man who eats noodles on Friday. I'm already ~killing it~.
+# s03 office night clear neutral | when=past | hero x=540 act=type f=1 p=cup
+b09 [hero act=type] {card LATE NIGHTS: 900|bar=0.6} Mr Stickman stayed late. He volunteered for everything. He answered emails at two in the ~morning~.
+b10 [felix x=1150 to=820] @felix It's Friday. Noodles. You're ~coming~.
+b11 [hero act=hold p=cup] (pause 0.6) {lab hero=COLD} Most Fridays, the cup went cold on his desk. Felix kept bringing it ~anyway~.
+# s04 office day clear tense | when=now | boss x=760 act=stand f=-1; hero x=360 act=stand f=1 p=paper
+b12 [boss act=talk] @boss Every new manager trims one role. Felix is expensive, and his reviews say low ~commitment~.
+b13 [hero act=talk] @hero Half my projects run on his ~templates~.
+b14 [boss act=shrug] @boss Then pick someone else. It stays confidential until Monday. That's the ~job~.
+b15 [hero act=hold p=paper] {note x=540 y=740 hot=2: MARISOL - TWO KIDS / KENJI - MORTGAGE, SICK MOTHER / FELIX -} He went down the team. Two kids. A mortgage and a sick mother. And ~Felix~.
+b16 [hero act=slump] (sfx thud) Felix, who went home at five. Felix, who had nobody waiting on his ~paycheck~.
+# s05 cafe night clear warm | when=now | felix x=640 act=sit_chair f=-1 p=cup; hero x=380 act=sit_chair f=1 p=cup
+b17 [hero act=sit_chair] {text y=420 hot: FRIDAY} That Friday, for the first time in a year, he went for ~noodles~.
+b18 [felix act=talk] @felix Look at you. A whole manager, eating with the ~staff~.
+b19 [hero act=sit_chair] (pause 0.8) It was confidential until Monday. He could eat, and smile, and say ~nothing~.
+b20 [hero act=talk] {bubble x=380 y=420: THEY GAVE ME A LIST.} @hero They gave me a list, ~Felix~.
+b21 [felix act=sit_chair] (pause 1.2) Felix put down his ~chopsticks~.
+b22 [felix act=talk] @felix My name's on it. Right? Good. That's the right ~call~.
+b23 [hero act=talk] @hero How is that the right ~call~?
+b24 [felix act=shrug] {lab felix=THE NAME} @felix Don't ask me. I'm the ~name~.
+b25 [felix act=push] He pushed the noodles across the table ~anyway~.
+# s06 office night clear tense | when=now | hero x=540 act=sit_chair f=1 p=pen
+b26 [hero act=sit_chair] {card MONDAY 8:59} Monday. The corner office. The form was open on the ~screen~.
+b27 {note x=540 y=700 hot=1: REDUCE TEAM BY ONE / NAME: ____________ / SIGN AND SUBMIT} [hero act=hold p=pen] One empty box. One name to put in it, or his own title to hand ~back~.
+b28 [hero act=hold p=cup] {note x=540 y=900 hot=0: SAME TIME FRIDAY? - F} Beside the keyboard sat an empty noodle cup. On the lid, in terrible handwriting, three ~words~.
+b29 [hero act=hold p=pen] (pause 1.5) (sfx chime) He picked up the ~pen~.

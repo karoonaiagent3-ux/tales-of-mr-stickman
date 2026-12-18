@@ -89,6 +89,35 @@ def draw_prop(dr, design, kind, info, face, s=1.0, text=None, t=0.0):
         a = t * 2 * math.pi / 3
         dr.line([(hx, hy - 18 * s), (hx + 11 * s * math.sin(a), hy - 18 * s - 11 * s * math.cos(a))], fill=(220, 50, 50, 255), width=2)
         return (hx, hy - 18)
+    if kind == "kite":  # string from the hand up to a diamond kite that sways
+        sway = 14 * math.sin(t * 1.7)
+        kx, ky = hx + 150 * face * s + sway, hy - 300 * s
+        dr.line([(hx, hy), (kx, ky + 46 * s)], fill=(200, 200, 205, 255), width=2)
+        dr.polygon([(kx, ky - 46 * s), (kx + 34 * s, ky), (kx, ky + 46 * s), (kx - 34 * s, ky)], fill=mono((245, 242, 232, 255)), outline=OUT)
+        dr.line([(kx, ky - 46 * s), (kx, ky + 46 * s)], fill=(150, 150, 160, 255), width=2)
+        dr.line([(kx - 34 * s, ky), (kx + 34 * s, ky)], fill=(150, 150, 160, 255), width=2)
+        for k in range(3):  # paper tail
+            tx, ty = kx - (8 + 14 * k) * face + 6 * math.sin(t * 3 + k), ky + 56 * s + 18 * k * s
+            dr.line([(tx - 6, ty), (tx + 6, ty + 6)], fill=mono((255, 132, 32, 255)), width=3)
+        return None
+    if kind == "notebook":
+        mx, my = (h1[0] + h2[0]) / 2, (h1[1] + h2[1]) / 2
+        dr.rectangle([mx - 34 * s, my - 46 * s, mx + 34 * s, my + 4 * s], fill=mono((70, 110, 190, 255)), outline=OUT, width=3)
+        dr.rectangle([mx - 30 * s, my - 42 * s, mx - 24 * s, my], fill=(235, 235, 240, 255))
+        return None
+    if kind == "watch":
+        nx = hx
+        dr.rectangle([nx - 9 * s, hy - 6 * s, nx + 9 * s, hy + 6 * s], fill=(60, 60, 70, 255))
+        dr.ellipse([nx - 8 * s, hy - 8 * s, nx + 8 * s, hy + 8 * s], fill=mono((150, 215, 255, 255)), outline=OUT, width=2)
+        return (nx, hy)
+    if kind == "cake":
+        mx, my = (h1[0] + h2[0]) / 2, (h1[1] + h2[1]) / 2
+        dr.ellipse([mx - 50 * s, my - 6 * s, mx + 50 * s, my + 12 * s], fill=(235, 235, 240, 255), outline=ol)  # plate
+        dr.rectangle([mx - 36 * s, my - 44 * s, mx + 36 * s, my + 2 * s], fill=mono((240, 200, 150, 255)), outline=OUT, width=2)
+        dr.rectangle([mx - 36 * s, my - 50 * s, mx + 36 * s, my - 38 * s], fill=mono((255, 240, 245, 255)), outline=OUT, width=2)
+        dr.line([(mx, my - 50 * s), (mx, my - 66 * s)], fill=(250, 250, 250, 255), width=3)
+        dr.ellipse([mx - 4, my - 74 * s, mx + 4, my - 64 * s], fill=(255, 190, 60, 255))
+        return (mx, my - 70 * s)
     if kind == "brush":
         dr.line([(hx, hy), (hx + 30 * face, hy - 30)], fill=(150, 105, 70, 255), width=5)
         dr.ellipse([hx + 26 * face - 6, hy - 38, hx + 26 * face + 6, hy - 26], fill=mono((46, 92, 255, 255)))

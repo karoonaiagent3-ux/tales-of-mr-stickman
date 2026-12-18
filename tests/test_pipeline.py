@@ -354,7 +354,7 @@ def test_restock_writes_when_stock_low(env, monkeypatch):
     ctx.sec = ctx.sec.__class__(**{**ctx.sec.__dict__, "gemini_api_key": "k"})
     base = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
 
-    def fake_write(key, model, theme, ending, recent, eid, design, example):
+    def fake_write(key, model, theme, ending, recent, eid, design, example, **kw):
         m = copy.deepcopy(base)
         m.update(episode_id=eid, design=design, theme=theme, ending_type=ending, premise=f"unique premise {eid} " + "x" * 5)
         return m
