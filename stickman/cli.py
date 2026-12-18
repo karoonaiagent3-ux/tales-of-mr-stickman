@@ -298,6 +298,7 @@ def cmd_poll(ctx, day=None, now=None):
         results.append(r)
         if r["accept"]:
             A.apply_decision(st, key, r, now)
+            st["ignored_replies"] = [x for x in st.get("ignored_replies", []) if x["id"] != r["message_id"]]
             log(f"reply accepted: {r['command']} -> slots {r['slots']}")
         else:
             if r["message_id"] not in st["processed_messages"] and r["reason"] != "our own message":
@@ -347,6 +348,7 @@ def schedule_approved(ctx, day, now):
                 st = ctx.st().load()
                 st["posts"][k].update(state="scheduled", platform_id=pid, scheduled_for=sc[slot]["publish"].isoformat(), uploaded_at=C.now_utc().isoformat())
                 st = ctx.st().save(st)
+                log(f"slot {slot} {platform}: scheduled for {sc[slot]['publish'].astimezone(C.BKK):%H:%M} BKK")
             except Exception as e:
                 st = ctx.st().load()
                 st["posts"][k].update(state="uncertain", error=f"{type(e).__name__}: {str(e)[:200]}")
