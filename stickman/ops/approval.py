@@ -17,6 +17,7 @@ from datetime import datetime
 
 CMD = {
     "อนุมัติ": "ALL", "APPROVE": "ALL",
+    "อนุมัติทั้งหมด": "ALL", "อนุมัติ ทั้งหมด": "ALL", "APPROVE ALL": "ALL",
     "อนุมัติ 1": "1", "APPROVE 1": "1",
     "อนุมัติ 2": "2", "APPROVE 2": "2",
     "ไม่อนุมัติ": "REJECT", "REJECT": "REJECT",
@@ -28,6 +29,7 @@ QUOTE_START = [
     re.compile(r"^-{5,}\s*ข้อความที่ส่งต่อ", re.I),
     re.compile(r"^From:\s", re.I),
     re.compile(r"^Sent from my ", re.I),
+    re.compile(r"^ส่งจาก iPhone", re.I),
 ]
 
 

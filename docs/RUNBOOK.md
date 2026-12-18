@@ -1,7 +1,7 @@
 # Runbook
 
 ## Daily (owner)
-Reply to the 11:10 email with one command on the first line: `อนุมัติ` / `APPROVE`, `อนุมัติ 1` / `APPROVE 1`,
+Reply to the 11:10 email with one command on the first line: `อนุมัติทั้งหมด` or `อนุมัติ` / `APPROVE`, `อนุมัติ 1` / `APPROVE 1`,
 `อนุมัติ 2` / `APPROVE 2`, or `ไม่อนุมัติ` / `REJECT`. Reply from karoonaiagent@gmail.com, in the same thread. Do not forward it.
 
 ## What is ignored on purpose

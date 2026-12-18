@@ -53,7 +53,7 @@ def build_approval_email(sender, to, subject, batch, slots_info, cutoffs_text, t
 <div style="font:600 13px Arial;color:#c33">EPISODE {s['slot']} &middot; {html.escape(s['publish_bkk'])} &middot; HELD</div>
 <div style="font:14px Arial;color:#333">{html.escape(s.get('hold_reason', 'production failed'))}</div></td></tr>""")
     howto = ("Reply to THIS email with one command on the first line:\n"
-             "  อนุมัติ  or  APPROVE      = approve both ready episodes\n"
+             "  อนุมัติทั้งหมด / อนุมัติ  or  APPROVE = approve both ready episodes\n"
              "  อนุมัติ 1  or  APPROVE 1  = approve Episode 1 only\n"
              "  อนุมัติ 2  or  APPROVE 2  = approve Episode 2 only\n"
              "  ไม่อนุมัติ  or  REJECT    = reject the batch\n"

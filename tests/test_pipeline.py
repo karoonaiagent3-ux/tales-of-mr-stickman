@@ -275,3 +275,13 @@ def test_command_parser():
     assert A.parse_command("REJECT.") == "REJECT"
     assert A.parse_command("APPROVE 1 2") is None
     assert A.parse_command("ok") is None
+    assert A.parse_command("อนุมัติทั้งหมด") == "ALL"
+    assert A.parse_command("APPROVE ALL") == "ALL"
+
+
+def test_iphone_mail_reply_body():
+    body = ("อนุมัติทั้งหมด\n\nส่งจาก iPhone ของฉัน\n\n"
+            "> เมื่อ 18 ธ.ค. 2569 เวลา 11:10 Tales of Mr Stickman <x@example.com> เขียนว่า:\n"
+            "> \n> APPROVE 1\n")
+    assert A.parse_command(A.first_command_line(body)) == "ALL"
+    assert A.first_command_line("\nส่งจาก iPhone ของฉัน\n\nอนุมัติ\n") is None
