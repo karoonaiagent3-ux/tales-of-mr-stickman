@@ -17,6 +17,7 @@ env:
   KOKORO_DIR: ${{ github.workspace }}/.models
 jobs:
   plan:
+    if: ${{ vars.STICKMAN_ENABLED == 'true' || github.event_name == 'workflow_dispatch' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency: {group: stickman-state, cancel-in-progress: false}
@@ -27,6 +28,7 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m stickman.cli plan
   render:
+    if: ${{ vars.STICKMAN_ENABLED == 'true' || github.event_name == 'workflow_dispatch' }}
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 120
@@ -44,8 +46,8 @@ jobs:
       - if: always()
         run: rm -rf /tmp/stickman   # no media is ever left on the runner or uploaded as an artifact
   register:
-    needs: render
-    if: always()
+    needs: [plan, render]
+    if: ${{ always() && needs.plan.result != 'skipped' && needs.render.result != 'skipped' }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     concurrency: {group: stickman-state, cancel-in-progress: false}
