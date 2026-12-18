@@ -4,7 +4,11 @@ name: restock
 on:
   schedule:
     - cron: "30 14 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Write this many stories now even if the stock is fine (0 = only when low)"
+        default: "0"
 permissions: {contents: read}
 concurrency: {group: stickman-state, cancel-in-progress: false}
 env:
@@ -14,6 +18,7 @@ env:
   SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
   APPROVER_EMAIL: ${{ secrets.APPROVER_EMAIL }}
   GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  STICKMAN_RESTOCK_FORCE: ${{ github.event.inputs.force || '0' }}
 jobs:
   run:
     if: ${{ vars.STICKMAN_ENABLED == 'true' || github.event_name == 'workflow_dispatch' }}

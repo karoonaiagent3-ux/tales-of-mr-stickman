@@ -571,7 +571,8 @@ def cmd_restock(ctx, day=None):
     stock = SR.unused_stock(cands, hist_all, W["similarity_threshold"])
     min_stock, batch = int(W.get("min_stock", 8)), int(W.get("restock_batch", 4))
     log(f"story stock: {len(stock)} unused (minimum {min_stock}; about {len(stock) // 2} days)")
-    if len(stock) >= min_stock:
+    force = int(os.environ.get("STICKMAN_RESTOCK_FORCE") or 0)  # manual test: write this many regardless of stock
+    if len(stock) >= min_stock and not force:
         return 0
     if not ctx.sec.gemini_api_key:
         if len(stock) < 4:
@@ -581,7 +582,7 @@ def cmd_restock(ctx, day=None):
     if qid is None:
         log("private queue unavailable; not writing stories that could not be stored"); return 0
     example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
-    want = min(batch, min_stock - len(stock))
+    want = force or min(batch, min_stock - len(stock))
     n = SR.next_episode_number(cands, hist_all)
     recent = [h.get("premise", "") for h in hist_all] + [m["premise"] for m in stock]
     made, fails = 0, []
