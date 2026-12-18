@@ -504,6 +504,8 @@ def cmd_health(ctx):
         rep["google_scopes"] = sorted(getattr(ctx.g, "granted_scopes", "").split())
         prof = ctx.g.gmail_profile()
         rep["sender_ok"] = prof.get("emailAddress", "").lower() == (ctx.sec.sender_email or "").lower()
+        rep["youtube_separate_token"] = bool(getattr(ctx.sec, "google_yt_refresh_token", None))
+        ctx.g.token(yt=True)
         ch = ctx.g.yt_channel()
         rep["youtube_channel_match"] = bool(ch) and (not ctx.sec.yt_channel_id or ch["id"] == ctx.sec.yt_channel_id)
         rep["youtube_handle"] = (ch or {}).get("snippet", {}).get("customUrl")
