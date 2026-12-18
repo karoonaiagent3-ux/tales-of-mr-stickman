@@ -125,21 +125,89 @@ EXAMPLE:
 """
 
 
-def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=120):
-    prompt = WRITER_PROMPT.format(theme=theme, ending=ending, recent="; ".join(recent[-12:]) or "none", locations=", ".join(sorted(LOCATIONS)),
-                                  actions=", ".join(sorted(ACTIONS)), episode_id=episode_id, design=design, example=json.dumps(example)[:24000])
+def _gemini_call(api_key, model, prompt, timeout):
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                       headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
                       json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 1.0}},
                       timeout=timeout)
     if r.status_code == 429:
-        raise RuntimeError("free-tier quota exhausted")
+        raise QuotaError(f"{model}: free-tier quota exhausted")
+    if r.status_code == 404:
+        raise ModelMissing(model)
     r.raise_for_status()
     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-    txt = re.sub(r"^```(json)?|```$", "", txt.strip())
-    m = json.loads(txt)
-    m["episode_id"], m["design"] = episode_id, design
-    errs = validate_manifest(m)
-    if errs:
-        raise ValueError("; ".join(errs[:6]))
-    return m
+    return json.loads(re.sub(r"^```(json)?|```$", "", txt.strip()))
+
+
+class QuotaError(RuntimeError):
+    pass
+
+
+class ModelMissing(RuntimeError):
+    pass
+
+
+def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=180):
+    """one episode from the free Gemini tier. model may be a list (tried in order when a model is missing or
+    out of quota). One repair round feeds validation errors back. Raises if nothing valid comes back."""
+    models = [model] if isinstance(model, str) else list(model)
+    prompt = WRITER_PROMPT.format(theme=theme, ending=ending, recent="; ".join(recent[-12:]) or "none", locations=", ".join(sorted(LOCATIONS)),
+                                  actions=", ".join(sorted(ACTIONS)), episode_id=episode_id, design=design, example=json.dumps(example)[:24000])
+    last = None
+    for mdl in models:
+        try:
+            m = _gemini_call(api_key, mdl, prompt, timeout)
+            m["episode_id"], m["design"] = episode_id, design
+            errs = validate_manifest(m)
+            if errs:
+                fix = prompt + "\n\nYOUR PREVIOUS ANSWER HAD THESE PROBLEMS, FIX THEM AND RETURN THE FULL JSON AGAIN:\n- " + "\n- ".join(errs[:8]) + \
+                    "\nPREVIOUS ANSWER:\n" + json.dumps(m)[:20000]
+                m = _gemini_call(api_key, mdl, fix, timeout)
+                m["episode_id"], m["design"] = episode_id, design
+                errs = validate_manifest(m)
+            if errs:
+                raise ValueError("; ".join(errs[:6]))
+            m.setdefault("narrator_voice", "bm_george")
+            m.setdefault("speed", 0.95)
+            m["writer"] = {"provider": "gemini", "model": mdl}
+            return m
+        except (QuotaError, ModelMissing) as e:
+            last = e
+            continue
+    raise last or RuntimeError("no Gemini model available")
+
+
+def unused_stock(candidates, history, threshold=0.35):
+    """stories that pick_two could still use: not aired, valid, and original against the history window."""
+    used = {h["episode_id"] for h in history}
+    out = []
+    for m in candidates:
+        if m["episode_id"] in used or validate_manifest(m):
+            continue
+        if max([similarity(m["premise"], h.get("premise", "")) for h in history] + [0]) > threshold:
+            continue
+        out.append(m)
+    return out
+
+
+def next_episode_number(candidates, history):
+    nums = []
+    for e in [m["episode_id"] for m in candidates] + [h.get("episode_id", "") for h in history]:
+        mm = re.match(r"^TMS-(\d{4})$", e or "")
+        if mm:
+            nums.append(int(mm.group(1)))
+    return max(nums + [0]) + 1
+
+
+def restock_targets(stock, n):
+    """(theme, ending) pairs for n new stories, favouring themes and endings that are scarce in the stock."""
+    from collections import Counter
+    tc = Counter(m["theme"] for m in stock)
+    ec = Counter(m["ending_type"] for m in stock)
+    out = []
+    for _ in range(n):
+        t = min(THEMES, key=lambda x: (tc[x], THEMES.index(x)))
+        e = min(ENDINGS, key=lambda x: (ec[x], ENDINGS.index(x)))
+        tc[t] += 1; ec[e] += 1
+        out.append((t, e))
+    return out

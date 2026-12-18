@@ -10,6 +10,8 @@
   analytics       collect available metrics (unavailable ones are recorded as unavailable)
   watchdog        alert on missed schedule runs, revoked access or quota exhaustion
   health          check credentials, channel/page identity and token lifetimes
+  restock         write new stories with the free Gemini tier when fewer than writer.min_stock remain
+  kit             share today's approved upload files privately with the approver
 """
 import argparse
 import json
@@ -96,19 +98,10 @@ def cmd_plan(ctx, day=None):
     if key in st["batches"] and st["batches"][key].get("plan"):
         log("plan exists; nothing to do"); return st["batches"][key]["plan"]
     hist = history_window(st, day, ctx.S["retention"]["history_days"])
-    queue_dir = ctx.work / "queue"
-    queue_dir.mkdir(exist_ok=True)
-    try:  # private story queue in Drive (unpublished scripts never live in the public repo)
-        qid = ctx.folder("stories")
-        for f in ctx.g.drive_list(qid):
-            if f["name"].endswith(".json"):
-                ctx.g.drive_download(f["id"], queue_dir / f["name"])
-    except Exception as e:
-        log(f"private queue unavailable ({type(e).__name__}); using bank")
-    cands = SR.load_bank([queue_dir])
+    cands, _ = _story_pool(ctx)  # bank + reserve + private Drive queue (unpublished scripts never live in the public repo)
     chosen = SR.pick_two(cands, hist, ctx.S["writer"]["similarity_threshold"])
     d1, d2 = SR.designs_for(day)
-    if len(chosen) < 2 and ctx.S["writer"]["provider"] == "gemini" and ctx.sec.gemini_api_key:
+    if len(chosen) < 2 and ctx.sec.gemini_api_key:  # last resort: write today's story now
         example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
         recent = [h["premise"] for h in hist]
         for attempt in range(3):
@@ -118,7 +111,7 @@ def cmd_plan(ctx, day=None):
             theme = SR.THEMES[(day.toordinal() + len(chosen)) % len(SR.THEMES)]
             ending = SR.ENDINGS[(day.toordinal() * 2 + len(chosen)) % len(SR.ENDINGS)]
             try:
-                m = SR.gemini_write(ctx.sec.gemini_api_key, ctx.S["writer"]["gemini_model"], theme, ending, recent, f"TMS-{day:%y%m%d}-{n}", d1, example)
+                m = SR.gemini_write(ctx.sec.gemini_api_key, ctx.S["writer"].get("gemini_models") or ctx.S["writer"]["gemini_model"], theme, ending, recent, f"TMS-{day:%y%m%d}-{n}", d1, example)
                 chosen.append(m)
             except Exception as e:
                 log(f"writer attempt failed: {str(e)[:200]}")
@@ -548,6 +541,80 @@ def cmd_health(ctx):
     return rep
 
 
+def _story_pool(ctx):
+    """bank + reserve + private Drive queue. Returns (candidates, queue_folder_id or None)."""
+    from .story import showrunner as SR
+    queue_dir = ctx.work / "queue"
+    queue_dir.mkdir(exist_ok=True)
+    qid = None
+    try:
+        qid = ctx.folder("stories")
+        for f in ctx.g.drive_list(qid):
+            if f["name"].endswith(".json") and not (queue_dir / f["name"]).exists():
+                ctx.g.drive_download(f["id"], queue_dir / f["name"])
+    except Exception as e:
+        log(f"private queue unavailable ({type(e).__name__})")
+    return SR.load_bank([queue_dir]), qid
+
+
+def cmd_restock(ctx, day=None):
+    """keep enough unused stories: when the stock drops below writer.min_stock, write new ones with the free
+    Gemini tier, validate and originality-check them, and keep them in the private Drive queue (never the public repo)."""
+    from .story import showrunner as SR
+    W = ctx.S["writer"]
+    day = day or C.bkk_today()
+    st = ctx.st().load()
+    hist = history_window(st, day, ctx.S["retention"]["history_days"])
+    planned = [p.get("manifest") for b in st["batches"].values() for p in (b.get("plan") or {}).values() if p.get("manifest")]
+    hist_all = hist + [{"episode_id": m["episode_id"], "premise": m["premise"]} for m in planned]
+    cands, qid = _story_pool(ctx)
+    stock = SR.unused_stock(cands, hist_all, W["similarity_threshold"])
+    min_stock, batch = int(W.get("min_stock", 8)), int(W.get("restock_batch", 4))
+    log(f"story stock: {len(stock)} unused (minimum {min_stock}; about {len(stock) // 2} days)")
+    if len(stock) >= min_stock:
+        return 0
+    if not ctx.sec.gemini_api_key:
+        if len(stock) < 4:
+            alert(ctx, "story stock is low", [f"Only {len(stock)} unused stories left (about {len(stock) // 2} days).",
+                                              "Add the GEMINI_API_KEY secret so the system can write more, or add stories to the reserve."])
+        log("no GEMINI_API_KEY; cannot restock"); return 0
+    if qid is None:
+        log("private queue unavailable; not writing stories that could not be stored"); return 0
+    example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
+    want = min(batch, min_stock - len(stock))
+    n = SR.next_episode_number(cands, hist_all)
+    recent = [h.get("premise", "") for h in hist_all] + [m["premise"] for m in stock]
+    made, fails = 0, []
+    for theme, ending in SR.restock_targets(stock, want):
+        eid = f"TMS-{n:04d}"
+        try:
+            m = SR.gemini_write(ctx.sec.gemini_api_key, W.get("gemini_models") or W["gemini_model"], theme, ending, recent, eid,
+                                SR.DESIGNS[n % 3], example)
+        except Exception as e:
+            fails.append(f"{theme}/{ending}: {type(e).__name__}: {str(e)[:120]}")
+            log(f"writer failed for {theme} / {ending}: {type(e).__name__}")
+            if isinstance(e, SR.QuotaError):
+                break
+            continue
+        sim = max([similarity_premise(m, r) for r in recent] + [0])
+        if sim > W["similarity_threshold"]:
+            fails.append(f"{eid}: too similar to an existing story ({sim:.2f})"); continue
+        path = ctx.work / f"{eid}.json"
+        path.write_text(json.dumps(m, ensure_ascii=False, indent=1))
+        ctx.g.drive_upload(path, qid, mime="application/json")
+        recent.append(m["premise"]); stock.append(m); made += 1; n += 1
+        log(f"wrote {eid}: {theme} / {ending}")
+    log(f"restock: {made} new, stock now {len(stock)}")
+    if made == 0 and len(stock) < 4:
+        alert(ctx, "story writer could not restock", [f"Only {len(stock)} unused stories left."] + fails[:5])
+    return made
+
+
+def similarity_premise(m, premise):
+    from .ops.qc import similarity
+    return similarity(m.get("premise", ""), premise)
+
+
 def cmd_kit(ctx, day=None):
     """share today's approved upload files (thumbnail, captions, metadata) privately with the approver,
     for a manual YouTube Studio upload. Logs no ids or links."""
@@ -577,7 +644,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
-          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit}
+          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)

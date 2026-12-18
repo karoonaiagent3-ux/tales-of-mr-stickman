@@ -338,3 +338,37 @@ def test_dry_run_then_live_and_manual_youtube(env, monkeypatch):
     ctx.S["publishing"]["youtube"]["api_upload"] = False
     poll(ctx, "14:30")
     assert len(fb.uploads) == 2 and not g.yt_uploads
+
+
+def test_restock_writes_when_stock_low(env, monkeypatch):
+    from stickman.story import showrunner as SR
+    ctx, g, fb, store = env
+    uploads = []
+    g.drive_folder = lambda name, parent=None: f"F-{name}"
+    g.drive_list = lambda parent: []
+    g.drive_upload = lambda path, parent, mime=None, name=None: uploads.append(json.loads(open(path).read())) or {"id": "x"}
+    ctx.S["writer"]["min_stock"] = 100          # force a restock
+    ctx.S["writer"]["restock_batch"] = 3
+    # no key -> no writing
+    assert cli.cmd_restock(ctx, DAY) == 0 and not uploads
+    ctx.sec = ctx.sec.__class__(**{**ctx.sec.__dict__, "gemini_api_key": "k"})
+    base = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
+
+    def fake_write(key, model, theme, ending, recent, eid, design, example):
+        m = copy.deepcopy(base)
+        m.update(episode_id=eid, design=design, theme=theme, ending_type=ending, premise=f"unique premise {eid} " + "x" * 5)
+        return m
+    monkeypatch.setattr(SR, "gemini_write", fake_write)
+    made = cli.cmd_restock(ctx, DAY)
+    assert made == len(uploads) >= 1
+    ids = [u["episode_id"] for u in uploads]
+    assert len(set(ids)) == len(ids) and all(i.startswith("TMS-") for i in ids)
+    assert len({u["theme"] for u in uploads}) == len(uploads)   # spreads themes
+
+
+def test_restock_skips_when_stock_ok(env):
+    ctx, g, fb, store = env
+    g.drive_folder = lambda name, parent=None: "F"
+    g.drive_list = lambda parent: []
+    ctx.S["writer"]["min_stock"] = 2
+    assert cli.cmd_restock(ctx, DAY) == 0

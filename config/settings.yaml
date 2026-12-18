@@ -36,6 +36,9 @@ storage:
   provider: google_drive         # private, within the sender account's free 15 GB
   root_folder_name: tales-of-mr-stickman-private
 writer:
-  provider: bank                 # bank | gemini  (gemini uses the free tier only; falls back to bank)
-  gemini_model: gemini-2.5-flash
+  provider: gemini               # bank + reserve + private Drive queue first; Gemini (free tier) restocks the queue
+  gemini_model: gemini-3.8-flash
+  gemini_models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-2.5-flash]  # tried in order
   similarity_threshold: 0.35
+  min_stock: 8                   # restock when fewer unused stories remain (8 = about 4 days)
+  restock_batch: 4               # stories written per restock run (free-tier friendly)
