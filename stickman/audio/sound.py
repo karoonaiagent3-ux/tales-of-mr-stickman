@@ -24,37 +24,9 @@ def _tone(f, n, kind="sine"):
 
 
 def score(scenes, duration, design):
-    n = int(duration * SR)
-    out = np.zeros(n, np.float32)
-    kind = "tri" if design == "RETRO" else "sine"
-    bar = 3.6
-    for sc in scenes:
-        mood = MOOD_MAP.get(sc.get("mood", "neutral"), sc.get("mood", "neutral"))
-        prog = CHORDS.get(mood, CHORDS["neutral"])
-        t = sc["t0"]
-        ci = 0
-        while t < sc["t1"]:
-            ln = min(bar, sc["t1"] - t) + 0.9
-            i0, m = int(t * SR), int(ln * SR)
-            m = min(m, n - i0)
-            if m <= 0:
-                break
-            k = np.arange(m) / SR
-            env = np.clip(k / 0.9, 0, 1) * np.clip((ln - k) / 0.9, 0, 1)
-            sig = sum(_tone(f, m, kind) for f in prog[ci % len(prog)]) * 0.04
-            sig += _tone(prog[ci % len(prog)][0] / 2, m) * 0.03  # sub
-            out[i0:i0 + m] += (sig * env).astype(np.float32)
-            if mood in ("hopeful", "warm", "triumph"):  # soft plucks
-                for j in range(int(ln / 0.45)):
-                    f = prog[ci % len(prog)][j % 4] * 4
-                    s0 = i0 + int(j * 0.45 * SR)
-                    L = min(int(0.8 * SR), n - s0)
-                    if L > 0:
-                        kk = np.arange(L) / SR
-                        out[s0:s0 + L] += (0.035 * np.sin(2 * np.pi * f * kk) * np.exp(-kk * 5)).astype(np.float32)
-            t += bar
-            ci += 1
-    return out
+    """film score: see music.py (felt piano / strings / hall, written per mood, humanised)."""
+    from .music import score as _score
+    return _score(scenes, duration, design)
 
 
 def ambience(scenes, duration, design):
