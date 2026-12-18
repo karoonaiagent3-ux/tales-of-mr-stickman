@@ -1,0 +1,801 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "chime"
+     ],
+     "key": "Team Manager",
+     "text": "The email said three words. Congratulations, Team Manager."
+    },
+    {
+     "id": "b02",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 2,
+       "lines": [
+        "STEP 1: REDUCE TEAM BY ONE",
+        "SUGGESTED: THEO"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "key": "one",
+     "text": "The attachment said three more. Reduce team by one."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "key": "him",
+     "text": "There was already a name suggested at the bottom. Theo. The man who trained him."
+    },
+    {
+     "id": "b04",
+     "pause": 1.0,
+     "key": "was",
+     "text": "He had wanted this office for five years. He had never once imagined what the job was."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "theo": {
+     "x": 720,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "to": 360
+      }
+     },
+     "key": "tie",
+     "text": "Five years earlier, Mr Stickman showed up on his first day carrying a box and a terrible tie."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "fish",
+     "text": "First lesson. Nobody reads the long emails. Second lesson. Never, ever microwave fish."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "key": "guard",
+     "text": "Theo taught him every shortcut, every password reset trick, and the name of every security guard."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "theo": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "key": "exactly",
+     "text": "He was the best at the job and the worst at caring about it. He left at five every day, exactly."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "theo": {
+       "act": "point"
+      }
+     },
+     "speaker": "theo",
+     "key": "life",
+     "text": "Work is where I go to pay for my real life. Don't let it become your real life."
+    },
+    {
+     "id": "b09a",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "someday",
+     "text": "Don't you want to be a manager someday?"
+    },
+    {
+     "id": "b09b",
+     "actors": {
+      "theo": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "killing it",
+     "text": "I want to be a man who eats noodles on Friday. I'm already killing it."
+    }
+   ],
+   "card": "FIVE YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "normal"
+      }
+     },
+     "card": "LATE NIGHTS 900",
+     "bar": 0.7,
+     "key": "everything",
+     "text": "Mr Stickman did not take the advice. He stayed late. He volunteered for everything."
+    },
+    {
+     "id": "b11",
+     "key": "morning",
+     "text": "He fixed other people's reports. He answered emails at two in the morning."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "key": "investing ambition",
+     "text": "He missed birthdays and called it investing. He skipped holidays and called it ambition."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "theo": {
+       "x": 1150,
+       "to": 820,
+       "expr": "normal"
+      }
+     },
+     "speaker": "theo",
+     "key": "coming",
+     "text": "It's Friday. We're getting noodles. You're coming."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "promise",
+     "text": "Next Friday. I promise."
+    },
+    {
+     "id": "b15",
+     "pause": 0.6,
+     "key": "times",
+     "text": "He said that about two hundred times."
+    },
+    {
+     "id": "b15a",
+     "actors": {
+      "theo": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "key": "different",
+     "text": "Theo never got angry about it. He just kept asking, every Friday, like the answer might be different."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "boss": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 360,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "boss": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "boss",
+     "key": "commitment",
+     "text": "Budgets are tight. Every new manager trims one role. Theo is expensive and his reviews say low commitment."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "templates",
+     "text": "His work is the best on the team. Half my projects run on his templates."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "boss": {
+       "act": "shrug"
+      }
+     },
+     "speaker": "boss",
+     "key": "Monday",
+     "text": "Then choose someone else. But you have until Monday. That's what managers do."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "key": "Theo",
+     "text": "Every name on the team had a mortgage, a kid, or a sick parent. Everyone except Theo."
+    },
+    {
+     "id": "b19a",
+     "actors": {
+      "boss": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "boss",
+     "key": "office",
+     "text": "This is the part of the job nobody puts in the posting. Welcome to the corner office."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 480,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "wind"
+     ],
+     "key": "lunch",
+     "text": "That night he went up to the roof where Theo used to eat lunch."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "scores",
+     "text": "He tried to think like a manager. Numbers. Budgets. Performance scores."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "expr": "closed"
+      }
+     },
+     "key": "was",
+     "text": "All he could think about was a man showing a scared new hire where the good coffee was."
+    },
+    {
+     "id": "b23",
+     "pause": 1.0,
+     "key": "cold",
+     "text": "He had climbed for five years. Nobody told him the top was this cold."
+    },
+    {
+     "id": "b23a",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "key": "ago",
+     "text": "He opened his messages to find the last thing he'd sent Theo that wasn't about work. It was from three years ago."
+    },
+    {
+     "id": "b23b",
+     "key": "one",
+     "text": "It said, Thanks for covering for me. I owe you one. He had never paid it back."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "theo": {
+     "x": 640,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "cup"
+    },
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "key": "noodles",
+     "text": "On Friday, for the first time, he went for noodles."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "it",
+     "text": "Finally. It only took a promotion. Was it worth it?"
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "Theo",
+     "text": "They gave me a list, Theo."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "theo": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.2,
+     "key": "meeting",
+     "text": "Theo put down his chopsticks. He already knew. He had seen the budget meeting on the calendar."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "theo": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "call",
+     "text": "My name's on it. Right? Good. That's the right call."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "call",
+     "text": "How is that the right call?"
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "have",
+     "text": "Because I've had an offer from a tiny design studio for a year. Three days a week. I was too lazy to leave. Now I have to."
+    },
+    {
+     "id": "b30a",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "purpose",
+     "text": "You're making this easy for me on purpose."
+    },
+    {
+     "id": "b30b",
+     "actors": {
+      "theo": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "sign",
+     "text": "I'm making it easy for both of us. That's what friends do. Managers just sign things."
+    },
+    {
+     "id": "b30c",
+     "pause": 0.8,
+     "key": "crying",
+     "text": "Mr Stickman laughed, and it turned into something closer to crying. Theo pushed the noodles toward him anyway."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1
+    },
+    "theo": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b31",
+     "actors": {
+      "theo": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "card": "LAST DAY",
+     "key": "minutes",
+     "text": "Theo's last day was quiet. He cleaned his desk in eleven minutes."
+    },
+    {
+     "id": "b32",
+     "actors": {
+      "theo": {
+       "act": "talk"
+      }
+     },
+     "speaker": "theo",
+     "key": "wanted",
+     "text": "Last lesson. You got the job because you're good. Don't keep it by forgetting why you wanted it."
+    },
+    {
+     "id": "b33",
+     "actors": {
+      "hero": {
+       "act": "hug",
+       "expr": "sad;",
+       "theo": true
+      }
+     },
+     "key": "fish",
+     "text": "They hugged by the printer. Someone was microwaving fish."
+    },
+    {
+     "id": "b34",
+     "actors": {
+      "theo": {
+       "x": 760,
+       "to": 1150
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "gone",
+     "text": "And then he was gone."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b35",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 1,
+       "lines": [
+        "PROUD OF YOU",
+        "ANYWAY"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "key": "terrible",
+     "text": "On Theo's empty desk was a sticky note. The handwriting was terrible."
+    },
+    {
+     "id": "b36",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "years",
+     "text": "Mr Stickman sat in the corner office until nine. Then he did something he hadn't done in five years."
+    },
+    {
+     "id": "b37",
+     "actors": {
+      "hero": {
+       "x": 540,
+       "to": 1150
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "time",
+     "text": "He went home on time."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "bittersweet",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b38",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "key": "bulldog",
+     "text": "He still has the title. He's good at it. He fights for his team's budget like a bulldog."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "happy"
+      }
+     },
+     "key": "town",
+     "text": "He leaves at six now. Every Friday, he texts a tiny design studio across town."
+    },
+    {
+     "id": "b40",
+     "pause": 1.2,
+     "key": "with",
+     "text": "He got everything he wanted. It just cost one thing he didn't know he had. Somebody to eat noodles with on Fridays."
+    }
+   ],
+   "seed": 41
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "tie"
+   ],
+   "voice": "am_michael"
+  },
+  "theo": {
+   "name": "Theo",
+   "acc": [
+    "hair",
+    "glasses"
+   ],
+   "hair": [
+    200,
+    150,
+    60
+   ],
+   "tint": [
+    255,
+    210,
+    170
+   ],
+   "voice": "am_eric"
+  },
+  "boss": {
+   "name": "Ms Hart",
+   "acc": [
+    "bow",
+    "glasses"
+   ],
+   "tint": [
+    200,
+    200,
+    240
+   ],
+   "voice": "af_sarah"
+  }
+ },
+ "episode_id": "TMS-0008",
+ "title": "He Got the Promotion. His First Job Was to Fire His Best Friend.",
+ "design": "NIGHT",
+ "theme": "Work",
+ "ending_type": "bittersweet realization",
+ "premise": "After five years of chasing a manager title, Mr Stickman finally gets it, and learns his first task is to cut the friend who trained him.",
+ "hook_question": "Why is he staring at a name on a list instead of celebrating?",
+ "final_image": "An empty desk with a single sticky note that says Proud of you anyway.",
+ "synopsis": "Mr Stickman worked late every night for the corner office. Theo, the funny, careless coworker who taught him everything, never wanted anything but Friday. When the promotion comes with a layoff list, Mr Stickman learns what the title actually costs.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "work",
+  "office",
+  "friendship",
+  "promotion",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "HIS FIRST JOB:|FIRE HIS FRIEND"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}
