@@ -30,32 +30,50 @@ class AuthError(RuntimeError):
 
 
 class Google:
-    def __init__(self, client_id, client_secret, refresh_token, session=None):
+    def __init__(self, client_id, client_secret, refresh_token, session=None, yt_refresh_token=None):
+        """yt_refresh_token: optional separate grant for a YouTube Brand Account channel; Gmail/Drive keep the main one."""
         self.cid, self.csec, self.rt = client_id, client_secret, refresh_token
+        self.yt_rt = yt_refresh_token or refresh_token
         self.s = session or requests.Session()
-        self._tok, self._exp = None, 0
+        self._cache = {}  # refresh token -> (access token, expiry)
 
-    def token(self):
-        if self._tok and time.time() < self._exp - 120:
-            return self._tok
-        r = self.s.post(TOKEN_URL, data=dict(client_id=self.cid, client_secret=self.csec, refresh_token=self.rt, grant_type="refresh_token"), timeout=30)
+    @property
+    def _tok(self):
+        return self._cache.get(self.rt, (None, 0))[0]
+
+    @_tok.setter
+    def _tok(self, v):
+        if v is None:
+            self._cache.clear()
+
+    def token(self, yt=False):
+        rt = self.yt_rt if yt else self.rt
+        tok, exp = self._cache.get(rt, (None, 0))
+        if tok and time.time() < exp - 120:
+            return tok
+        r = self.s.post(TOKEN_URL, data=dict(client_id=self.cid, client_secret=self.csec, refresh_token=rt, grant_type="refresh_token"), timeout=30)
         if r.status_code in (400, 401):
             err = r.json().get("error", "")
-            raise AuthError(f"Google authorization failed ({err}); reconnect required")
+            raise AuthError(f"Google authorization failed ({err}){' for YouTube' if yt and self.yt_rt != self.rt else ''}; reconnect required")
         r.raise_for_status()
         j = r.json()
-        self._tok, self._exp = j["access_token"], time.time() + j.get("expires_in", 3600)
-        self.granted_scopes = j.get("scope", "")
-        return self._tok
+        self._cache[rt] = (j["access_token"], time.time() + j.get("expires_in", 3600))
+        if not yt:
+            self.granted_scopes = j.get("scope", "")
+        return j["access_token"]
 
-    def h(self, extra=None):
-        d = {"Authorization": f"Bearer {self.token()}"}
+    def h(self, extra=None, yt=False):
+        d = {"Authorization": f"Bearer {self.token(yt)}"}
         d.update(extra or {})
         return d
 
+    @staticmethod
+    def _is_yt(url):
+        return "youtube" in url
+
     def req(self, method, url, **kw):
         for attempt in range(4):
-            r = self.s.request(method, url, headers=self.h(kw.pop("headers", None)), timeout=kw.pop("timeout", 60), **kw)
+            r = self.s.request(method, url, headers=self.h(kw.pop("headers", None), yt=self._is_yt(url)), timeout=kw.pop("timeout", 60), **kw)
             if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(2 ** attempt * 3)
                 continue
@@ -207,7 +225,7 @@ class Google:
                 fh.seek(off)
                 data = fh.read(chunk)
                 end = off + len(data) - 1
-                rr = self.s.put(loc, data=data, headers={"Content-Range": f"bytes {off}-{end}/{size}", **self.h()}, timeout=600)
+                rr = self.s.put(loc, data=data, headers={"Content-Range": f"bytes {off}-{end}/{size}", **self.h(yt=True)}, timeout=600)
                 if rr.status_code in (200, 201):
                     return rr.json()
                 if rr.status_code == 308:

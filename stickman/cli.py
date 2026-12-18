@@ -48,7 +48,8 @@ class Ctx:
     def g(self):
         if self._g is None:
             from .ops.google import Google
-            self._g = Google(self.sec.google_client_id, self.sec.google_client_secret, self.sec.google_refresh_token)
+            self._g = Google(self.sec.google_client_id, self.sec.google_client_secret, self.sec.google_refresh_token,
+                             yt_refresh_token=getattr(self.sec, "google_yt_refresh_token", None))
         return self._g
 
     @property

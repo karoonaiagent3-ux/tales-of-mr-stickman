@@ -52,10 +52,12 @@ class Secrets:
     approver_email: str | None
     sender_email: str | None
     gemini_api_key: str | None
+    google_yt_refresh_token: str | None = None
 
     @classmethod
     def from_env(cls):
         g = os.environ.get
         return cls(g("GOOGLE_CLIENT_ID"), g("GOOGLE_CLIENT_SECRET"), g("GOOGLE_REFRESH_TOKEN"),
                    g("FB_PAGE_ID"), g("FB_PAGE_TOKEN"), g("FB_APP_ID"), g("FB_APP_SECRET"),
-                   g("YT_CHANNEL_ID"), g("APPROVER_EMAIL"), g("SENDER_EMAIL"), g("GEMINI_API_KEY"))
+                   g("YT_CHANNEL_ID"), g("APPROVER_EMAIL"), g("SENDER_EMAIL"), g("GEMINI_API_KEY"),
+                   g("GOOGLE_YT_REFRESH_TOKEN"))
