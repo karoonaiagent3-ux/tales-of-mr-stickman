@@ -418,6 +418,8 @@ def cmd_verify(ctx, day=None):
                         p.update(state="failed", error="facebook processing error")
             except Exception as e:
                 p["verify_error"] = f"{type(e).__name__}"
+            if p:
+                log(f"verify slot {slot} {platform}: {p.get('state')}")
         both = all(st["posts"].get(post_key(eid, pl), {}).get("state") == "public" for pl in ("youtube", "facebook")) if eid else False
         if both:
             st["episodes"][eid]["status"] = "public"
