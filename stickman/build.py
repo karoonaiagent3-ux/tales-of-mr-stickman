@@ -156,8 +156,11 @@ def thumbnails(m, out_dir):
     d = ImageDraw.Draw(im)
     words = tb.get("text", m["title"]).upper().split("|")
     y = 330
+    vsize = 108 if D.name != "RETRO" else 80
+    while vsize > 48 and max(font(D.cap_font, vsize).getlength(ln.strip()) for ln in words) > 960:
+        vsize -= 4
     for j, ln in enumerate(words):
-        f = font(D.cap_font, 108 if D.name != "RETRO" else 80)
+        f = font(D.cap_font, vsize)
         d.text((W / 2, y + j * 130), ln.strip(), font=f, fill=(D.key if j == len(words) - 1 else D.txt) + (255,), anchor="mm", stroke_width=6, stroke_fill=(4, 6, 14))
     d.rounded_rectangle([300, 1520, 780, 1590], radius=14, fill=(8, 10, 18), outline=(255, 132, 32), width=3)
     d.text((540, 1555), "TALES OF MR STICKMAN", font=font("Poppins-700.ttf", 30), fill=(255, 214, 64), anchor="mm")
@@ -169,8 +172,11 @@ def thumbnails(m, out_dir):
     fg = im.resize((405, 720))
     wide.paste(fg, (60, 0))
     d = ImageDraw.Draw(wide)
+    size = 88 if D.name != "RETRO" else 66
+    while size > 40 and max(font(D.cap_font, size).getlength(ln.strip()) for ln in words) > 740:
+        size -= 4
     for j, ln in enumerate(words):
-        d.text((500, 250 + j * 110), ln.strip(), font=font(D.cap_font, 88 if D.name != "RETRO" else 66), fill=(D.key if j == len(words) - 1 else D.txt) + (255,), anchor="lm", stroke_width=5, stroke_fill=(4, 6, 14))
+        d.text((500, 250 + j * (size + 22)), ln.strip(), font=font(D.cap_font, size), fill=(D.key if j == len(words) - 1 else D.txt) + (255,), anchor="lm", stroke_width=5, stroke_fill=(4, 6, 14))
     d.text((500, 600), "TALES OF MR STICKMAN", font=font("Poppins-700.ttf", 34), fill=(255, 132, 32), anchor="lm")
     w = out_dir / "thumb_16x9.jpg"
     wide.save(w, quality=90)
