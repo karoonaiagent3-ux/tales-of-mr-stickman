@@ -593,7 +593,7 @@ def cmd_restock(ctx, day=None):
                                 SR.DESIGNS[n % 3], example)
         except Exception as e:
             fails.append(f"{theme}/{ending}: {type(e).__name__}: {str(e)[:120]}")
-            log(f"writer failed for {theme} / {ending}: {type(e).__name__}")
+            log(f"writer failed for {theme} / {ending}: {type(e).__name__}: {str(e)[:300]}")
             if isinstance(e, SR.QuotaError):
                 break
             continue

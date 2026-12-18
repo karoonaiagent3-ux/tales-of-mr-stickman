@@ -142,7 +142,12 @@ def _gemini_call(api_key, model, prompt, timeout):
         raise QuotaError(f"{model}: free-tier quota exhausted")
     if r.status_code == 404:
         raise ModelMissing(model)
-    r.raise_for_status()
+    if not r.ok:
+        try:
+            msg = r.json().get("error", {}).get("message", "")
+        except ValueError:
+            msg = r.text
+        raise ModelMissing(f"{model}: HTTP {r.status_code}: {msg[:220]}")
     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
     return json.loads(re.sub(r"^```(json)?|```$", "", txt.strip()))
 
