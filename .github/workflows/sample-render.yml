@@ -1,0 +1,28 @@
+# Proof of cloud rendering: builds the two sample episodes from the in-repo bank on GitHub-hosted runners.
+# Output is attached as a 1-day artifact ONLY while the repository is private (never on the public repo).
+name: sample-render
+on: {workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {story: [ep0001_the_torn_letter, ep0002_the_empty_chair]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: .models, key: kokoro-v1.0-int8}
+      - run: bash scripts/fetch_models.sh .models
+      - name: build + QC (timed)
+        env: {KOKORO_DIR: "${{ github.workspace }}/.models"}
+        run: |
+          /usr/bin/time -v python -m stickman.build stickman/story/bank/${{ matrix.story }}.json out/${{ matrix.story }} 2> out_time.txt
+          grep -E "Elapsed|Maximum resident" out_time.txt
+          python -c "import json,sys;sys.path.insert(0,'.');from stickman.ops import qc,config;r=qc.run_qc('out/${{ matrix.story }}',[],config.load_settings());print(json.dumps(r,indent=1));sys.exit(0 if r['pass'] else 1)"
+      - if: github.event.repository.private
+        uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.story }}", path: "out/${{ matrix.story }}/*.mp4", retention-days: 1}

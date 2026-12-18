@@ -1,0 +1,277 @@
+"""Approval gate, duplicate prevention and cleanup tests (no network: fake Gmail/Drive/YouTube/Facebook)."""
+import base64
+import copy
+import json
+from datetime import datetime, timedelta, timezone, date
+
+import pytest
+
+from stickman import cli
+from stickman.ops import approval as A
+from stickman.ops.state import LocalStore
+from stickman.ops import config as C
+
+APPROVER = "approver@gmail.com"
+BKK = C.BKK
+DAY = date(2026, 12, 18)
+RFC = "<batch-mail@stickman.local>"
+GOOD_AUTH = "mx.google.com; dkim=pass header.i=@gmail.com header.s=20230601; spf=pass smtp.mailfrom=approver@gmail.com; dmarc=pass (p=NONE) header.from=gmail.com"
+
+
+def at(hhmm):
+    h, m = map(int, hhmm.split(":"))
+    return datetime(2026, 12, 18, h, m, tzinfo=BKK).astimezone(timezone.utc)
+
+
+def body(text):
+    return base64.urlsafe_b64encode(text.encode()).decode()
+
+
+def reply(mid, text, frm=APPROVER, auth=GOOD_AUTH, thread="T1", subject=None, refs=RFC, extra=None):
+    hdr = [{"name": "From", "value": f"Owner <{frm}>"}, {"name": "Subject", "value": subject or "Re: [Stickman Approval] 2026-12-18 | B20261218-ABC123"},
+           {"name": "In-Reply-To", "value": refs}, {"name": "References", "value": refs}, {"name": "Authentication-Results", "value": auth}]
+    for k, v in (extra or {}).items():
+        hdr.append({"name": k, "value": v})
+    return {"id": mid, "threadId": thread, "labelIds": ["INBOX"], "payload": {"mimeType": "multipart/alternative", "headers": hdr,
+            "parts": [{"mimeType": "text/plain", "body": {"data": body(text)}}]}}
+
+
+class FakeGoogle:
+    def __init__(self):
+        self.thread = []
+        self.sent = []
+        self.drive = {}
+        self.yt_uploads = []
+        self.n = 0
+
+    def token(self):
+        return "tok"
+
+    def gmail_send(self, raw, thread_id=None):
+        self.sent.append(raw)
+        return {"id": "M0", "threadId": "T1"}
+
+    def gmail_message(self, mid, fmt="full"):
+        return {"id": mid, "payload": {"headers": [{"name": "Message-ID", "value": RFC}]}}
+
+    def gmail_thread(self, tid):
+        return {"messages": [{"id": "M0", "threadId": "T1", "labelIds": ["SENT"], "payload": {"headers": []}}] + self.thread}
+
+    def drive_share_reader(self, fid, email):
+        return {}
+
+    def drive_download(self, fid, dest):
+        from pathlib import Path
+        Path(dest).write_bytes(self.drive.get(fid, b"x"))
+        return dest
+
+    def drive_delete(self, fid):
+        self.drive.pop(fid, None)
+        return 204
+
+    def drive_exists(self, fid):
+        return fid in self.drive
+
+    def yt_upload(self, path, snippet, status):
+        self.n += 1
+        self.yt_uploads.append((snippet["title"], status["publishAt"]))
+        return {"id": f"YT{self.n}"}
+
+    def yt_set_thumbnail(self, *a):
+        return 200, {}
+
+    def yt_add_caption(self, *a):
+        return 200, {}
+
+    def yt_video(self, vid):
+        return {"status": {"privacyStatus": "public", "uploadStatus": "processed"}}
+
+
+class FakeFB:
+    def __init__(self):
+        self.uploads = []
+
+    def upload_video(self, path, title, desc, publish_ts=None, thumb=None):
+        self.uploads.append((title, publish_ts))
+        return f"FB{len(self.uploads)}"
+
+    def video_status(self, vid):
+        return {"published": True, "status": {"video_status": "ready"}, "permalink_url": f"/TalesOfMrStickman/videos/{vid}"}
+
+
+@pytest.fixture
+def env(tmp_path, monkeypatch):
+    monkeypatch.setenv("STICKMAN_STATE_FILE", str(tmp_path / "state.json"))
+    s = copy.deepcopy(cli.S)
+    s["publishing"]["live_enabled"] = True
+    monkeypatch.setenv("STICKMAN_LIVE", "1")
+    sec = C.Secrets(None, None, None, "PAGE", "PTOK", None, None, None, APPROVER, "sender@gmail.com", None)
+    g, fb = FakeGoogle(), FakeFB()
+    store = LocalStore(tmp_path / "state.json")
+    ctx = cli.Ctx(store=store, google=g, fb=fb, secrets=sec, settings=s, workdir=tmp_path)
+    # a registered batch with two ready episodes
+    st = store.load()
+    mp4 = b"FAKEVIDEO"
+    import hashlib
+    h = hashlib.sha256(mp4).hexdigest()
+    for i, eid in ((1, "E1"), (2, "E2")):
+        drive = {n: f"{eid}-{n}" for n in ("episode.mp4", "thumb_16x9.jpg", "thumb_vertical.jpg", "captions.en.srt", "metadata.json")}
+        for n, fid in drive.items():
+            g.drive[fid] = mp4 if n == "episode.mp4" else (json.dumps({"title": f"T{i}", "description": "d", "tags": []}).encode() if n == "metadata.json" else b"x")
+        st["episodes"][eid] = {"status": "ready", "sha256": h, "meta_version": 1, "duration": 300, "title": f"T{i}", "synopsis": "s", "drive": drive}
+        st["media"][eid] = {"created": at("08:00").isoformat(), "drive": drive, "deleted": False}
+    st["batches"]["2026-12-18"] = {"date": "2026-12-18", "batch_id": "B20261218-ABC123",
+                                   "slots": {"1": {"episode_id": "E1", "status": "ready", "decision": None}, "2": {"episode_id": "E2", "status": "ready", "decision": None}}}
+    store.save(st)
+    cli.cmd_send_approval(ctx, DAY, thumbs_dir=tmp_path)
+    return ctx, g, fb, store
+
+
+def poll(ctx, hhmm):
+    return cli.cmd_poll(ctx, DAY, now=at(hhmm))
+
+
+def decisions(store):
+    b = store.load()["batches"]["2026-12-18"]["slots"]
+    return b["1"].get("decision"), b["2"].get("decision")
+
+
+def test_email_sent_once_and_idempotent(env):
+    ctx, g, fb, store = env
+    assert len(g.sent) == 1
+    raw = g.sent[0].decode("utf-8", "replace")
+    assert "[Stickman Approval] 2026-12-18 | B20261218-ABC123" in raw
+    cli.cmd_send_approval(ctx, DAY)
+    assert len(g.sent) == 1
+
+
+def test_both_slot_approval_schedules_both_platforms(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE\n\nOn Thu someone wrote:\n> REJECT")]
+    poll(ctx, "12:00")
+    assert decisions(store) == ("approved", "approved")
+    assert len(g.yt_uploads) == 2 and len(fb.uploads) == 2
+    st = store.load()
+    assert st["batches"]["2026-12-18"]["slots"]["1"]["approval"]["provider_message_id"] == "R1"
+    assert g.yt_uploads[0][1] == "2026-12-18T11:58:00.000Z" and g.yt_uploads[1][1] == "2026-12-18T12:21:00.000Z"
+
+
+def test_thai_single_slot_approval(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "อนุมัติ 2")]
+    poll(ctx, "12:00")
+    assert decisions(store) == (None, "approved")
+    assert len(g.yt_uploads) == 1
+
+
+def test_rejection(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "ไม่อนุมัติ")]
+    poll(ctx, "12:00")
+    assert decisions(store) == ("rejected", "rejected")
+    assert not g.yt_uploads and not fb.uploads
+
+
+def test_no_reply_holds(env):
+    ctx, g, fb, store = env
+    poll(ctx, "19:30")
+    assert decisions(store) == (None, None)
+    assert not g.yt_uploads
+
+
+def test_forged_reply_rejected(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE", auth="mx.google.com; dkim=fail; spf=softfail; dmarc=fail header.from=gmail.com"),
+                reply("R2", "APPROVE", frm="attacker@gmail.com")]
+    res = poll(ctx, "12:00")
+    assert decisions(store) == (None, None)
+    reasons = " ".join(r["reason"] for r in res)
+    assert "authentication" in reasons and "not allowlisted" in reasons
+
+
+def test_duplicate_reply_and_rerun_no_duplicate_posts(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE 1")]
+    poll(ctx, "12:00")
+    g.thread.append(reply("R2", "APPROVE 1"))
+    res = poll(ctx, "12:10")
+    poll(ctx, "12:20")  # rerun
+    assert len(g.yt_uploads) == 1 and len(fb.uploads) == 1
+    assert any("duplicate" in r["reason"] for r in res)
+
+
+def test_late_reply_approves_only_later_slot(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE")]
+    poll(ctx, "19:05")  # after 18:48 cutoff for slot 1, before 19:11 for slot 2; after FB buffer 18:59
+    assert decisions(store) == (None, "approved")
+    st = store.load()
+    assert st["posts"]["E2:youtube"]["state"] == "scheduled"
+    assert st["posts"]["E2:facebook"]["state"] == "held"  # Facebook needs a longer buffer (documented cutoff)
+
+
+def test_changed_hash_requires_fresh_approval(env):
+    ctx, g, fb, store = env
+    st = store.load()
+    st["episodes"]["E1"]["sha256"] = "0" * 64
+    store.save(st)
+    g.thread = [reply("R1", "APPROVE")]
+    poll(ctx, "12:00")
+    assert decisions(store) == (None, "approved")
+
+
+def test_stale_batch_and_ambiguous_and_auto_reply(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE", subject="Re: [Stickman Approval] 2026-12-17 | B20261217-OLD000"),
+                reply("R2", "approve please"),
+                reply("R3", "APPROVE", extra={"Auto-Submitted": "auto-replied"}),
+                reply("R4", "APPROVE", subject="Fwd: [Stickman Approval] 2026-12-18 | B20261218-ABC123"),
+                reply("R5", "> APPROVE\nthanks")]
+    res = poll(ctx, "12:00")
+    assert decisions(store) == (None, None)
+    assert len(res) == 5 and not any(r["accept"] for r in res)
+
+
+def test_wrong_thread_rejected(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE", thread="OTHER")]
+    poll(ctx, "12:00")
+    assert decisions(store) == (None, None)
+
+
+def test_dry_run_when_live_disabled(env, monkeypatch):
+    ctx, g, fb, store = env
+    monkeypatch.setenv("STICKMAN_LIVE", "0")
+    g.thread = [reply("R1", "APPROVE")]
+    poll(ctx, "12:00")
+    st = store.load()
+    assert st["posts"]["E1:youtube"]["state"] == "dry_run" and not g.yt_uploads
+
+
+def test_verify_and_cleanup_delete_media(env):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE")]
+    poll(ctx, "12:00")
+    cli.cmd_verify(ctx, DAY)
+    st = store.load()
+    assert st["posts"]["E1:youtube"]["state"] == "public" and st["posts"]["E1:facebook"]["url"].startswith("https://www.facebook.com/")
+    deleted = cli.cmd_cleanup(ctx, now=at("19:40"))
+    assert set(deleted) == {"E1", "E2"}
+    assert not any(k.startswith("E1-") or k.startswith("E2-") for k in g.drive)
+
+
+def test_unapproved_media_deleted_after_48h(env):
+    ctx, g, fb, store = env
+    assert cli.cmd_cleanup(ctx, now=at("20:00")) == []
+    deleted = cli.cmd_cleanup(ctx, now=at("08:00") + timedelta(hours=48, minutes=1))
+    assert set(deleted) == {"E1", "E2"}
+
+
+def test_command_parser():
+    assert A.parse_command("APPROVE") == "ALL"
+    assert A.parse_command("  approve 1 ") == "1"
+    assert A.parse_command("อนุมัติ") == "ALL"
+    assert A.parse_command("อนุมัติ  2") == "2"
+    assert A.parse_command("REJECT.") == "REJECT"
+    assert A.parse_command("APPROVE 1 2") is None
+    assert A.parse_command("ok") is None

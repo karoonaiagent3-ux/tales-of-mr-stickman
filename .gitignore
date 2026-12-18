@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.models/
+out/
+*.mp4
+*.wav
+.voice_cache/
+.env
+state.json

@@ -1,0 +1,7 @@
+numpy>=2.0
+pillow>=10.4
+pyyaml>=6.0
+requests>=2.32
+kokoro-onnx==0.6.1
+soundfile>=0.12
+pyspellchecker>=0.8

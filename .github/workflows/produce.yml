@@ -1,0 +1,56 @@
+# Daily production: plan -> render both slots in parallel (one 4-vCPU runner each) -> register.
+# 00:40 UTC = 07:40 Bangkok, leaving ~3 h of buffer before the 11:00 ready target even if GitHub delays the cron.
+name: produce
+on:
+  schedule: [{cron: "40 0 * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: read}
+concurrency: {group: stickman-produce, cancel-in-progress: false}
+env:
+  GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+  GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+  GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+  SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+  APPROVER_EMAIL: ${{ secrets.APPROVER_EMAIL }}
+  GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+  KOKORO_DIR: ${{ github.workspace }}/.models
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: {group: stickman-state, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m stickman.cli plan
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {slot: ["1", "2"]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with: {path: .models, key: kokoro-v1.0-int8}
+      - run: bash scripts/fetch_models.sh .models
+      - run: python -m stickman.cli render --slot ${{ matrix.slot }}
+      - if: always()
+        run: rm -rf /tmp/stickman   # no media is ever left on the runner or uploaded as an artifact
+  register:
+    needs: render
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency: {group: stickman-state, cancel-in-progress: false}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m stickman.cli register

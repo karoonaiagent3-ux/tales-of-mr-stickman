@@ -1,0 +1,39 @@
+# Public, non-secret settings. Account IDs, emails and tokens live in GitHub Actions secrets only.
+channel:
+  name: Tales of Mr Stickman
+  tagline: Simple lines. Complicated lives.
+  language: en
+timezone: Asia/Bangkok          # UTC+7, no DST
+episodes_per_day: 2
+video: {width: 1080, height: 1920, fps: 30, min_seconds: 240, max_seconds: 420}
+designs: [SPOT, NIGHT, RETRO]   # the 3 locked designs; rotated daily
+schedule:                        # Bangkok times (UTC equivalents in docs/SCHEDULE.md)
+  ready_by: "11:00"
+  approval_email: "11:10"
+  slots:
+    - {slot: 1, publish: "18:58", cutoff: "18:48"}
+    - {slot: 2, publish: "19:21", cutoff: "19:11"}
+approval:
+  subject_prefix: "[Stickman Approval]"
+  commands:
+    approve_all: ["อนุมัติ", "APPROVE"]
+    approve_1: ["อนุมัติ 1", "APPROVE 1"]
+    approve_2: ["อนุมัติ 2", "APPROVE 2"]
+    reject: ["ไม่อนุมัติ", "REJECT"]
+retention:
+  max_private_media_hours: 48
+  history_days: 60
+publishing:
+  live_enabled: false            # stays false until owner-approved live tests pass (see docs/SETUP.md)
+  # Public channel handles from the owner. Setup verifies that the authorized IDs match these before go-live.
+  expected_youtube_handle: "@TalesOfMrStickman"
+  expected_facebook_page_url: "https://www.facebook.com/TalesOfMrStickman/"
+  youtube: {enabled: true, category_id: "1", made_for_kids: false, synthetic_disclosure: true}
+  facebook: {enabled: true, graph_version: "v25.0", path: page_video}
+storage:
+  provider: google_drive         # private, within the sender account's free 15 GB
+  root_folder_name: tales-of-mr-stickman-private
+writer:
+  provider: bank                 # bank | gemini  (gemini uses the free tier only; falls back to bank)
+  gemini_model: gemini-2.5-flash
+  similarity_threshold: 0.35

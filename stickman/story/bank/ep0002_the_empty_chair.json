@@ -1,0 +1,1038 @@
+{
+ "episode_id": "TMS-0002",
+ "title": "She Saved Him a Seat for 47 Days",
+ "design": "NIGHT",
+ "theme": "Obsession vs Motivation",
+ "premise": "Mr Stickman's best friend waits alone at a birthday table while he chases one more launch target.",
+ "hook_question": "Will he show up before the empty chair stops waiting?",
+ "ending_type": "bittersweet realization",
+ "final_image": "Mr Stickman on a morning train, his phone face-down, an old stopwatch ticking in his open hand.",
+ "synopsis": "Mr Stickman is one target away from success, and his best friend Juno keeps saving him a seat. When she finally leaves the city, the gift she leaves behind shows him what his goal has been costing.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "obsession vs motivation",
+  "friendship",
+  "work life balance",
+  "short film"
+ ],
+ "narrator_voice": "bm_george",
+ "speed": 0.95,
+ "thumbnail": {
+  "beat": "c02",
+  "text": "SHE WAITED|47 DAYS"
+ },
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "juno": {
+   "name": "Juno",
+   "acc": [
+    "ponytail",
+    "bow"
+   ],
+   "hair": [
+    70,
+    40,
+    30
+   ],
+   "tint": [
+    255,
+    170,
+    200
+   ],
+   "voice": "af_bella"
+  },
+  "boss": {
+   "name": "Investor",
+   "acc": [
+    "tie",
+    "glasses"
+   ],
+   "tint": [
+    180,
+    200,
+    255
+   ],
+   "voice": "am_onyx"
+  },
+  "barista": {
+   "name": "Barista",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    46,
+    92,
+    255
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "t01",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "juno": {
+     "x": 330,
+     "act": "sit_chair",
+     "face": 1,
+     "expr": "normal"
+    },
+    "barista": {
+     "x": 900,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "c01",
+     "text": "Juno had booked the table by the window. Two cups. One small cake. One candle.",
+     "key": "One candle",
+     "show": [
+      {
+       "kind": "text",
+       "text": "HAPPY BIRTHDAY",
+       "x": 330,
+       "y": 820,
+       "size": 40,
+       "hot": true
+      }
+     ]
+    },
+    {
+     "id": "c02",
+     "text": "The chair across from her was empty. It had been empty for forty minutes.",
+     "key": "empty",
+     "card": "8:40 PM",
+     "actors": {
+      "juno": {
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "id": "c03",
+     "text": "Then her phone lit up.",
+     "key": "lit up",
+     "actors": {
+      "juno": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ]
+    },
+    {
+     "id": "c04",
+     "text": "So sorry. Launch prep. Next week, I promise.",
+     "key": "Next week",
+     "speaker": "hero",
+     "no_caption": false,
+     "show": [
+      {
+       "kind": "popup",
+       "x": 600,
+       "y": 560,
+       "lines": [
+        "Stickman:",
+        "So sorry.",
+        "Launch prep.",
+        "Next week,",
+        "I promise."
+       ],
+       "hot": 4
+      }
+     ]
+    },
+    {
+     "id": "c05",
+     "text": "It was the fourth \"next week\" that month. She blew out the candle herself.",
+     "key": "fourth",
+     "actors": {
+      "juno": {
+       "act": "slump",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "pause": 1.0
+    },
+    {
+     "id": "c06",
+     "text": "Across town, Mr Stickman didn't even notice the time.",
+     "key": "didn't even notice",
+     "pause": 0.4
+    }
+   ]
+  },
+  {
+   "id": "t02",
+   "location": "office",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 250,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c07",
+     "text": "He was building an app that helped people plan their week. The irony was not lost on anyone except him.",
+     "key": "irony",
+     "labels": {
+      "hero": "LAUNCH IN 3 DAYS"
+     }
+    },
+    {
+     "id": "c08",
+     "text": "He wasn't lazy. He wasn't careless. He just believed one simple thing.",
+     "key": "one simple thing"
+    },
+    {
+     "id": "c09",
+     "text": "After launch, everything gets easier. After launch, I'll have time.",
+     "speaker": "hero",
+     "key": "After launch",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "angry"
+      }
+     }
+    },
+    {
+     "id": "c10",
+     "text": "Every great goal starts as motivation. A reason to get up early. A reason to try.",
+     "key": "motivation",
+     "show": [
+      {
+       "kind": "text",
+       "text": "MOTIVATION",
+       "x": 540,
+       "y": 640,
+       "size": 60,
+       "hot": true
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "text": "But somewhere along the way, his goal had stopped being a reason. It had become the only thing.",
+     "key": "only thing",
+     "show": [
+      {
+       "kind": "text",
+       "text": "OBSESSION",
+       "x": 540,
+       "y": 640,
+       "size": 60,
+       "hot": true
+      }
+     ],
+     "fx": "shake",
+     "sfx": [
+      "thud"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t03",
+   "location": "office",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "joy",
+   "seed": 4,
+   "cast": {
+    "hero": {
+     "x": 250,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c12",
+     "text": "Launch day. He pressed the button at six in the morning.",
+     "key": "Launch day",
+     "card": "6:00 AM",
+     "sfx": [
+      "pop"
+     ]
+    },
+    {
+     "id": "c13",
+     "text": "By noon, a thousand people had downloaded it.",
+     "key": "a thousand",
+     "card": "USERS 1,000",
+     "bar": 0.1,
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "chime"
+     ]
+    },
+    {
+     "id": "c14",
+     "text": "He texted Juno a screenshot. She sent back a row of party emojis and one question.",
+     "key": "one question",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ]
+    },
+    {
+     "id": "c15",
+     "text": "Dinner Friday? To celebrate?",
+     "speaker": "juno",
+     "key": "Friday",
+     "show": [
+      {
+       "kind": "popup",
+       "x": 600,
+       "y": 560,
+       "lines": [
+        "Juno:",
+        "Dinner Friday?",
+        "To celebrate?"
+       ],
+       "hot": 1
+      }
+     ]
+    },
+    {
+     "id": "c16",
+     "text": "Definitely.",
+     "speaker": "hero",
+     "key": "Definitely",
+     "actors": {
+      "hero": {
+       "expr": "happy"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "seed": 5,
+   "cast": {
+    "hero": {
+     "x": 250,
+     "act": "type",
+     "face": 1
+    },
+    "boss": {
+     "x": 820,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "c17",
+     "text": "Then on Thursday, an investor called.",
+     "key": "investor",
+     "sfx": [
+      "buzz"
+     ],
+     "actors": {
+      "boss": {
+       "x": 1180,
+       "to": 780
+      }
+     }
+    },
+    {
+     "id": "c18",
+     "text": "One thousand users is cute. Get me ten thousand in thirty days, and we'll talk real money.",
+     "speaker": "boss",
+     "key": "ten thousand",
+     "actors": {
+      "boss": {
+       "act": "point"
+      },
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "card": "TARGET 10,000"
+    },
+    {
+     "id": "c19",
+     "text": "Ten thousand. That was the new finish line. And just like that, Friday disappeared.",
+     "key": "Friday disappeared",
+     "actors": {
+      "boss": {
+       "to": 1200
+      },
+      "hero": {
+       "act": "type",
+       "expr": "angry"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "juno": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c20",
+     "text": "Juno cooked his favorite noodles on Friday. She waited until the noodles went cold.",
+     "key": "went cold",
+     "card": "MISSED DINNERS 5",
+     "actors": {
+      "juno": {
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "c21",
+     "text": "She didn't send an angry message. She didn't send anything at all.",
+     "key": "anything at all",
+     "pause": 1.0
+    },
+    {
+     "id": "c21b",
+     "text": "She remembered when they were broke students, splitting one bowl of noodles and planning the future on a napkin.",
+     "key": "one bowl",
+     "actors": {
+      "juno": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 760,
+       "y": 740,
+       "lines": [
+        "THE PLAN:",
+        "1. Work hard",
+        "2. Never get boring"
+       ],
+       "hot": 2
+      }
+     ]
+    },
+    {
+     "id": "c21c",
+     "text": "Back then, he used to say the plan only mattered if they did it together.",
+     "key": "together",
+     "actors": {
+      "juno": {
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "c22",
+     "text": "She just pulled out a notebook and drew another small line.",
+     "key": "another small line",
+     "actors": {
+      "juno": {
+       "act": "write",
+       "prop": "pen"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 760,
+       "y": 740,
+       "lines": [
+        "SEATS SAVED",
+        "IIII IIII IIII IIII"
+       ],
+       "hot": 1
+      }
+     ],
+     "sfx": [
+      "paper"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "seed": 6,
+   "cast": {
+    "hero": {
+     "x": 250,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c23",
+     "text": "The numbers kept climbing. Three thousand. Five thousand. Seven.",
+     "key": "climbing",
+     "card": "USERS 7,204",
+     "bar": 0.72
+    },
+    {
+     "id": "c24",
+     "text": "Every time they went up, he felt amazing for about four minutes.",
+     "key": "four minutes",
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     }
+    },
+    {
+     "id": "c25",
+     "text": "Then the feeling disappeared, and he needed the next number to get it back.",
+     "key": "next number",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "c26",
+     "text": "That's the thing about obsession. It doesn't feel like hunger. It feels like being almost there.",
+     "key": "almost there",
+     "labels": {
+      "hero": "ALMOST THERE"
+     }
+    },
+    {
+     "id": "c27",
+     "text": "He ignored three calls from Juno that week. He would call back after ten thousand.",
+     "key": "after ten thousand",
+     "card": "MISSED CALLS 3",
+     "sfx": [
+      "buzz"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "location": "station",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "board": "LAST TRAIN 23:40",
+   "cast": {
+    "juno": {
+     "x": 500,
+     "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "c28",
+     "text": "Juno had gotten a job in another city. A good one. She had wanted to tell him in person.",
+     "key": "another city"
+    },
+    {
+     "id": "c29",
+     "text": "Her train was the last one of the night. Eleven forty.",
+     "key": "Eleven forty",
+     "card": "23:40"
+    },
+    {
+     "id": "c30",
+     "text": "She sent one more message, and this time she didn't ask him to reply.",
+     "key": "didn't ask",
+     "actors": {
+      "juno": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "x": 600,
+       "y": 560,
+       "lines": [
+        "Juno:",
+        "Leaving tonight.",
+        "Left you",
+        "something on",
+        "our bench."
+       ],
+       "hot": 4
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ]
+    },
+    {
+     "id": "c31",
+     "text": "She sat on the bench at platform four for a while, and left something wrapped in blue paper.",
+     "key": "blue paper",
+     "actors": {
+      "juno": {
+       "act": "kneel",
+       "prop": "box"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "location": "street",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "seed": 21,
+   "cast": {
+    "hero": {
+     "x": 60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c32",
+     "text": "He saw the message at eleven twenty-six.",
+     "key": "eleven twenty-six",
+     "card": "23:26",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "c32b",
+     "text": "Leaving tonight. He read it three times before the words made sense.",
+     "key": "three times",
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "x": 600,
+       "y": 560,
+       "lines": [
+        "Juno:",
+        "Leaving tonight."
+       ],
+       "hot": 1
+      }
+     ]
+    },
+    {
+     "id": "c33",
+     "text": "For the first time in two months, he left his laptop open and ran.",
+     "key": "ran",
+     "actors": {
+      "hero": {
+       "to": 1150,
+       "move": "run",
+       "act": "run",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "id": "c34",
+     "text": "He ran past the cafe with the window table. Past the restaurant with the cold noodles.",
+     "key": "Past",
+     "actors": {
+      "hero": {
+       "x": -60,
+       "to": 1150,
+       "move": "run"
+      }
+     }
+    },
+    {
+     "id": "c35",
+     "text": "Fourteen minutes. That was all he needed. He had wasted more than that refreshing a number.",
+     "key": "Fourteen minutes",
+     "actors": {
+      "hero": {
+       "x": -60,
+       "to": 1150,
+       "move": "run"
+      }
+     },
+     "card": "23:34"
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "location": "station",
+   "time": "night",
+   "weather": "clear",
+   "mood": "grief",
+   "train": false,
+   "board": "DEPARTED 23:40",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c36",
+     "text": "He reached platform four at eleven forty-one.",
+     "key": "eleven forty-one",
+     "card": "23:41",
+     "actors": {
+      "hero": {
+       "to": 520,
+       "move": "run",
+       "act": "slump",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "train"
+     ]
+    },
+    {
+     "id": "c37",
+     "text": "The platform was empty. He could still hear the train, but he couldn't see it anymore.",
+     "key": "empty",
+     "pause": 1.4,
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "c38",
+     "text": "On the bench, there was a small box wrapped in blue paper.",
+     "key": "blue paper",
+     "actors": {
+      "hero": {
+       "to": 380,
+       "act": "kneel",
+       "face": -1
+      }
+     },
+     "sfx": [
+      "paper"
+     ]
+    },
+    {
+     "id": "c39",
+     "text": "Inside was an old stopwatch and a card in Juno's handwriting.",
+     "key": "stopwatch",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "face": 1
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "lines": [
+        "You always said",
+        "you'd have time later.",
+        "Here's some. 47 seats saved."
+       ],
+       "hot": 2
+      }
+     ]
+    },
+    {
+     "id": "c40",
+     "text": "Forty-seven. He counted back. Forty-seven times he had said later.",
+     "key": "Forty-seven",
+     "card": "47",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2
+    },
+    {
+     "id": "c41",
+     "text": "His phone buzzed in his pocket. Ten thousand users. He had hit the target.",
+     "key": "hit the target",
+     "card": "USERS 10,000",
+     "bar": 1.0,
+     "sfx": [
+      "chime"
+     ],
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "c42",
+     "text": "He had waited months to feel this moment. It felt like nothing at all.",
+     "key": "nothing at all",
+     "pause": 1.4,
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "prop": null,
+       "expr": "sad"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "seed": 31,
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "c43",
+     "text": "He didn't go back to the office that night. He went to the roof of his building and sat with the stopwatch.",
+     "key": "stopwatch"
+    },
+    {
+     "id": "c44",
+     "text": "Motivation had given him an app, a team, and ten thousand strangers who liked his work.",
+     "key": "given him",
+     "show": [
+      {
+       "kind": "text",
+       "text": "WHAT IT GAVE",
+       "x": 540,
+       "y": 640,
+       "size": 52,
+       "hot": true
+      }
+     ]
+    },
+    {
+     "id": "c45",
+     "text": "Obsession had quietly taken the one person who liked him before any of it existed.",
+     "key": "taken",
+     "show": [
+      {
+       "kind": "text",
+       "text": "WHAT IT TOOK",
+       "x": 540,
+       "y": 640,
+       "size": 52,
+       "hot": true
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "c45b",
+     "text": "He clicked the stopwatch once. It started counting. Not users, not downloads. Just seconds. His seconds.",
+     "key": "His seconds",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "stopwatch"
+      }
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "id": "c45c",
+     "text": "He thought about every seat Juno had saved, and every time he had told himself she would understand. She had. That was the problem.",
+     "key": "That was the problem",
+     "pause": 1.0
+    },
+    {
+     "id": "c46",
+     "text": "He didn't write a long apology. He'd written enough promises. He wrote one line.",
+     "key": "one line",
+     "actors": {
+      "hero": {
+       "act": "sit_up",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "x": 600,
+       "y": 560,
+       "lines": [
+        "Stickman:",
+        "Save one more",
+        "seat. I'll be",
+        "on the 7:10."
+       ],
+       "hot": 3
+      }
+     ],
+     "sfx": [
+      "pop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "location": "station",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hope",
+   "board": "07:10 NORTH",
+   "cast": {
+    "hero": {
+     "x": 200,
+     "act": "stand",
+     "face": 1,
+     "prop": "ticket"
+    }
+   },
+   "beats": [
+    {
+     "id": "c47",
+     "text": "He didn't know if she would answer. Some people get tired of saving seats.",
+     "key": "tired",
+     "actors": {
+      "hero": {
+       "to": 520
+      }
+     }
+    },
+    {
+     "id": "c48",
+     "text": "But at seven ten the next morning, he was on the train, with his phone face down on the seat beside him.",
+     "key": "face down",
+     "card": "07:10",
+     "actors": {
+      "hero": {
+       "act": "sit_chair"
+      }
+     },
+     "sfx": [
+      "train"
+     ]
+    },
+    {
+     "id": "c49",
+     "text": "In his open hand, the old stopwatch was ticking.",
+     "key": "ticking",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "stopwatch",
+       "expr": "closed"
+      }
+     },
+     "pause": 1.0
+    },
+    {
+     "id": "c50",
+     "text": "For the first time in months, he wasn't counting toward anything. He was just counting the time.",
+     "key": "counting the time",
+     "actors": {
+      "hero": {
+       "expr": "happy"
+      }
+     },
+     "pause": 1.6
+    }
+   ]
+  }
+ ]
+}

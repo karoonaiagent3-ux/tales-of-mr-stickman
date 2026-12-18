@@ -1,0 +1,1279 @@
+{
+ "episode_id": "TMS-0001",
+ "title": "He Tore Up His Only Chance. I Found Out Why.",
+ "design": "SPOT",
+ "theme": "Discipline vs Talent",
+ "premise": "The night before a conservatory audition, Mr Stickman finds his gifted friend's invitation torn up in a bin.",
+ "hook_question": "Why would the most talented player throw away his chance?",
+ "ending_type": "second chance",
+ "final_image": "The torn letter taped back together above Leo's piano, next to a calendar that says DAY 1.",
+ "synopsis": "Leo could play anything after hearing it once. Mr Stickman needed a thousand days for one song. When Leo finally gets the invitation everyone expected, he tears it up, and only Mr Stickman knows how to help him put it back together.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "discipline vs talent",
+  "friendship",
+  "motivation",
+  "piano",
+  "short film"
+ ],
+ "narrator_voice": "bm_george",
+ "speed": 0.95,
+ "thumbnail": {
+  "beat": "b03",
+  "text": "TORN UP|HIS ONLY CHANCE"
+ },
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "leo": {
+   "name": "Leo",
+   "acc": [
+    "hair"
+   ],
+   "hair": [
+    40,
+    30,
+    30
+   ],
+   "tint": [
+    120,
+    160,
+    255
+   ],
+   "voice": "am_puck"
+  },
+  "teacher": {
+   "name": "Mrs Okafor",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    255,
+    200,
+    150
+   ],
+   "voice": "af_heart"
+  },
+  "crowd1": {
+   "name": "Guest",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ]
+  },
+  "crowd2": {
+   "name": "Guest",
+   "acc": [
+    "ponytail"
+   ],
+   "hair": [
+    90,
+    60,
+    40
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "street",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 240,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "cones": [
+    {
+     "x": 700,
+     "color": "red",
+     "k": 0.5
+    }
+   ],
+   "beats": [
+    {
+     "id": "b01",
+     "text": "It was eleven at night, and the music school was already dark.",
+     "key": "dark",
+     "actors": {
+      "hero": {
+       "to": 560,
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "door"
+     ]
+    },
+    {
+     "id": "b02",
+     "text": "That's when I saw a letter in the bin by the door. Torn clean in half.",
+     "key": "Torn",
+     "actors": {
+      "hero": {
+       "act": "crouch",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 760,
+       "y": 880,
+       "lines": [
+        "CITY CONSERVATORY",
+        "Audition invitation",
+        "LEO ..."
+       ],
+       "hot": 2
+      }
+     ],
+     "sfx": [
+      "paper"
+     ]
+    },
+    {
+     "id": "b03",
+     "text": "It was Leo's audition invitation. The one every musician in this city dreams about.",
+     "key": "Leo's",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "wide"
+      }
+     },
+     "fx": "shake",
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b04",
+     "text": "And the audition was tomorrow morning.",
+     "key": "tomorrow",
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "b05",
+     "text": "Leo was the most talented person I had ever met. So why would he throw away his only chance?",
+     "key": "only chance",
+     "actors": {
+      "hero": {
+       "act": "think"
+      }
+     },
+     "pause": 0.9
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "board": "BEGINNER PIANO",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "scale": 1.0
+    },
+    "leo": {
+     "x": 560,
+     "act": "stand",
+     "face": -1,
+     "scale": 1.0
+    },
+    "teacher": {
+     "x": 850,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "card": "TWELVE YEARS EARLIER",
+   "beats": [
+    {
+     "id": "b06",
+     "text": "To understand, you have to go back twelve years, to a free piano class at the community center.",
+     "key": "twelve years"
+    },
+    {
+     "id": "b07",
+     "text": "Leo heard a song once, sat down, and played it. Every note.",
+     "key": "once",
+     "actors": {
+      "leo": {
+       "act": "type",
+       "y": 1290,
+       "face": 1
+      }
+     },
+     "labels": {
+      "leo": "HEARD IT ONCE"
+     },
+     "sfx": [
+      "ding"
+     ]
+    },
+    {
+     "id": "b08",
+     "text": "Wonderful! You have a gift, Leo.",
+     "speaker": "teacher",
+     "key": "gift",
+     "actors": {
+      "teacher": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "leo": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "applause"
+     ]
+    },
+    {
+     "id": "b09",
+     "text": "I took the same song home and played it wrong for three weeks.",
+     "key": "three weeks",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "labels": {
+      "hero": "WEEK 3"
+     }
+    },
+    {
+     "id": "b10",
+     "text": "Nobody ever told me I had a gift. So I decided I would just have to practice.",
+     "key": "practice",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hopeful",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "cones": [
+    {
+     "x": 300,
+     "color": "gold",
+     "k": 0.5
+    }
+   ],
+   "beats": [
+    {
+     "id": "b11",
+     "text": "One hour a day. Every day. Slow, boring, one bar at a time.",
+     "key": "Every day",
+     "card": "DAY 1",
+     "bar": 0.02
+    },
+    {
+     "id": "b12",
+     "text": "Some days, the only thing that improved was my patience.",
+     "key": "patience",
+     "card": "DAY 214",
+     "bar": 0.2,
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "b13",
+     "text": "But slowly, my fingers started to remember what my head kept forgetting.",
+     "key": "remember",
+     "card": "DAY 611",
+     "bar": 0.55,
+     "actors": {
+      "hero": {
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "b14",
+     "text": "By day one thousand, I could finally play the song Leo learned in one afternoon.",
+     "key": "one thousand",
+     "card": "DAY 1000",
+     "bar": 1.0,
+     "sfx": [
+      "chime"
+     ],
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "leo": {
+     "x": 700,
+     "act": "stand",
+     "face": -1,
+     "prop": "mic"
+    },
+    "crowd1": {
+     "x": 200,
+     "act": "stand",
+     "face": 1
+    },
+    "crowd2": {
+     "x": 340,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 470,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "cones": [
+    {
+     "x": 700,
+     "color": "red",
+     "k": 0.55
+    }
+   ],
+   "beats": [
+    {
+     "id": "b15",
+     "text": "Leo, meanwhile, was playing cafes and parties. People loved him.",
+     "key": "loved",
+     "actors": {
+      "leo": {
+       "act": "talk"
+      }
+     },
+     "sfx": [
+      "applause"
+     ]
+    },
+    {
+     "id": "b16",
+     "text": "When I asked when he practiced, he just laughed.",
+     "key": "laughed",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     }
+    },
+    {
+     "id": "b17",
+     "text": "Practice is for people who need it. I'll practice when it matters.",
+     "speaker": "leo",
+     "key": "when it matters",
+     "actors": {
+      "leo": {
+       "act": "shrug",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "labels": {
+      "leo": "WHEN IT MATTERS"
+     }
+    },
+    {
+     "id": "b18",
+     "text": "I wanted to argue. But everyone was clapping for him, not for me.",
+     "key": "not for me",
+     "actors": {
+      "crowd1": {
+       "act": "cheer"
+      },
+      "crowd2": {
+       "act": "cheer"
+      },
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "applause"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "hallway",
+   "time": "day",
+   "weather": "clear",
+   "mood": "sad",
+   "sign": "AUDITION RESULTS",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "text": "When I was eighteen, I auditioned for the City Conservatory for the first time.",
+     "key": "first time",
+     "actors": {
+      "hero": {
+       "to": 520
+      }
+     }
+    },
+    {
+     "id": "b20",
+     "text": "I was not accepted.",
+     "key": "not accepted",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "lines": [
+        "We regret to inform you"
+       ],
+       "hot": 0
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 1.0
+    },
+    {
+     "id": "b21",
+     "text": "The next year, I tried again. Not accepted.",
+     "key": "again",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "lines": [
+        "We regret to inform you",
+        "We regret to inform you"
+       ],
+       "hot": 1
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "slump"
+      }
+     }
+    },
+    {
+     "id": "b22",
+     "text": "Leo never applied. He said auditions were for people who weren't sure they were good.",
+     "key": "weren't sure",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "cones": [
+    {
+     "x": 650,
+     "color": "gold",
+     "k": 0.45
+    }
+   ],
+   "beats": [
+    {
+     "id": "b23",
+     "text": "So I made a deal with the music school. I would clean the practice rooms every night.",
+     "key": "every night",
+     "actors": {
+      "hero": {
+       "to": 380,
+       "act": "push"
+      }
+     },
+     "sfx": [
+      "paper"
+     ]
+    },
+    {
+     "id": "b24",
+     "text": "And in return, after midnight, the old piano was mine.",
+     "key": "mine",
+     "actors": {
+      "hero": {
+       "to": 300,
+       "act": "type",
+       "face": 1
+      }
+     },
+     "card": "AFTER MIDNIGHT"
+    },
+    {
+     "id": "b25",
+     "text": "I wasn't getting faster. I was getting steadier. There is a difference.",
+     "key": "steadier",
+     "labels": {
+      "hero": "ONE BAR AT A TIME"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "seed": 13,
+   "cast": {
+    "leo": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "text": "Then one spring morning, Leo came running down the street, waving an envelope.",
+     "key": "envelope",
+     "actors": {
+      "leo": {
+       "x": 80,
+       "to": 520,
+       "move": "run",
+       "act": "wave",
+       "prop": "letter",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ]
+    },
+    {
+     "id": "b27",
+     "text": "They saw me play at a wedding. They want me to audition. No waiting list. Just come.",
+     "speaker": "leo",
+     "key": "Just come",
+     "actors": {
+      "leo": {
+       "act": "talk"
+      }
+     }
+    },
+    {
+     "id": "b28",
+     "text": "I had knocked on that door for two years. They had opened it for Leo in one afternoon.",
+     "key": "one afternoon",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "b29",
+     "text": "I was jealous. But I hugged him anyway, and I meant it.",
+     "key": "meant it",
+     "actors": {
+      "hero": {
+       "to": 620,
+       "act": "hug",
+       "expr": "happy"
+      },
+      "leo": {
+       "act": "hug",
+       "prop": null
+      }
+     }
+    },
+    {
+     "id": "b30",
+     "text": "The audition piece was on page two. Leo didn't even look at it.",
+     "key": "didn't even look",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "lines": [
+        "Required piece:",
+        "Ballade No. 4, bars 1 to 96"
+       ],
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "leo": {
+     "x": 760,
+     "act": "sit_floor",
+     "face": -1,
+     "expr": "sad"
+    },
+    "hero": {
+     "x": 120,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "cones": [
+    {
+     "x": 760,
+     "color": "red",
+     "k": 0.55
+    }
+   ],
+   "beats": [
+    {
+     "id": "b31",
+     "text": "Which brings us back to the torn letter, and the rooftop where I found him.",
+     "key": "torn letter",
+     "actors": {
+      "hero": {
+       "to": 430
+      }
+     }
+    },
+    {
+     "id": "b32",
+     "text": "You threw it away. Why?",
+     "speaker": "hero",
+     "key": "Why",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "angry"
+      }
+     }
+    },
+    {
+     "id": "b33",
+     "text": "For a long time, he said nothing. The rain did all the talking.",
+     "key": "nothing",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.2
+    },
+    {
+     "id": "b34",
+     "text": "I can't play it. Bar thirty-one. I've tried for a week and my hands just stop.",
+     "speaker": "leo",
+     "key": "can't play it",
+     "actors": {
+      "leo": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b35",
+     "text": "Everything always came easy. I never learned what to do when it doesn't.",
+     "speaker": "leo",
+     "key": "when it doesn't"
+    },
+    {
+     "id": "b36",
+     "text": "If I don't go, I'm still the talented one. If I go and fail, I'm just... average.",
+     "speaker": "leo",
+     "key": "average",
+     "labels": {
+      "leo": "AFRAID TO FAIL"
+     },
+     "pause": 1.0
+    },
+    {
+     "id": "b37",
+     "text": "And there it was. The thing I had been afraid of for twelve years was the thing he had never learned to survive.",
+     "key": "never learned to survive",
+     "actors": {
+      "hero": {
+       "act": "think"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hopeful",
+   "seed": 17,
+   "cast": {
+    "leo": {
+     "x": 760,
+     "act": "sit_floor",
+     "face": -1,
+     "expr": "sad"
+    },
+    "hero": {
+     "x": 430,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b38",
+     "text": "I had my own audition at ten the next morning. I needed sleep. I needed my hands rested.",
+     "key": "own audition",
+     "labels": {
+      "hero": "MY AUDITION 10:00"
+     }
+    },
+    {
+     "id": "b39",
+     "text": "Instead, I sat down next to him.",
+     "key": "sat down",
+     "actors": {
+      "hero": {
+       "to": 620,
+       "act": "sit_floor",
+       "face": 1
+      }
+     }
+    },
+    {
+     "id": "b40",
+     "text": "Bar thirty-one isn't a wall. It's eight small steps. I'll show you how I climb things.",
+     "speaker": "hero",
+     "key": "eight small steps",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      },
+      "leo": {
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "b41",
+     "text": "Leo looked at me like I had offered him a parachute.",
+     "key": "parachute",
+     "actors": {
+      "leo": {
+       "act": "sit_up",
+       "expr": "wide"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "leo": {
+     "x": 300,
+     "act": "type",
+     "face": 1
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "cones": [
+    {
+     "x": 300,
+     "color": "gold",
+     "k": 0.45
+    },
+    {
+     "x": 620,
+     "color": "gold",
+     "k": 0.35
+    }
+   ],
+   "beats": [
+    {
+     "id": "b42",
+     "text": "We started at midnight. One bar. Then two notes of the next bar. Then slower.",
+     "key": "slower",
+     "card": "12:00 AM",
+     "actors": {
+      "hero": {
+       "act": "point"
+      }
+     }
+    },
+    {
+     "id": "b43",
+     "text": "Slower. Slower than that. Leo, play it like you're bored.",
+     "speaker": "hero",
+     "key": "bored",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     }
+    },
+    {
+     "id": "b44",
+     "text": "He hated it. He wanted to rush. Talent always wants to rush.",
+     "key": "rush",
+     "card": "2:40 AM",
+     "actors": {
+      "leo": {
+       "act": "slump",
+       "expr": "angry"
+      }
+     },
+     "sfx": [
+      "thud"
+     ]
+    },
+    {
+     "id": "b45",
+     "text": "Around four, he stopped hitting the keys like they owed him something.",
+     "key": "four",
+     "card": "4:10 AM",
+     "actors": {
+      "leo": {
+       "act": "type",
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "b46",
+     "text": "At six, he played bar thirty-one clean. Not beautifully. Just clean.",
+     "key": "clean",
+     "card": "6:00 AM",
+     "actors": {
+      "leo": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "chime"
+     ]
+    },
+    {
+     "id": "b47",
+     "text": "We taped the letter back together with the only tape we could find. It was bright orange.",
+     "key": "taped",
+     "actors": {
+      "leo": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "lines": [
+        "CITY CONSERVATORY",
+        "Audition invitation  LEO"
+       ],
+       "hot": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "location": "stage",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "leo": {
+     "x": 560,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 920,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "cones": [
+    {
+     "x": 540,
+     "color": "white",
+     "k": 0.45
+    }
+   ],
+   "beats": [
+    {
+     "id": "b48",
+     "text": "Leo played first. He was brilliant for thirty bars. Then bar thirty-one came.",
+     "key": "bar thirty-one",
+     "actors": {
+      "leo": {
+       "act": "type"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ]
+    },
+    {
+     "id": "b49",
+     "text": "His hands slowed down. He almost stopped. I saw him breathe.",
+     "key": "breathe",
+     "actors": {
+      "leo": {
+       "act": "slump",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.0
+    },
+    {
+     "id": "b50",
+     "text": "And then he played it the boring way. The way we practiced. One step at a time.",
+     "key": "one step at a time",
+     "actors": {
+      "leo": {
+       "act": "type",
+       "expr": "normal"
+      }
+     }
+    },
+    {
+     "id": "b51",
+     "text": "He made two mistakes after that. But for the first time in his life, he didn't quit.",
+     "key": "didn't quit",
+     "sfx": [
+      "applause"
+     ],
+     "actors": {
+      "leo": {
+       "act": "bow",
+       "expr": "happy"
+      }
+     }
+    },
+    {
+     "id": "b52",
+     "text": "My turn came at ten. I had not slept. My hands were tired.",
+     "key": "had not slept",
+     "actors": {
+      "leo": {
+       "to": 920,
+       "face": -1
+      },
+      "hero": {
+       "x": 120,
+       "to": 540,
+       "face": 1
+      }
+     }
+    },
+    {
+     "id": "b53",
+     "text": "But my hands had played that piece a thousand times. They didn't need me to be rested. They just needed me to start.",
+     "key": "start",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "closed"
+      }
+     }
+    }
+   ],
+   "piano": true,
+   "piano_x": 470
+  },
+  {
+   "id": "s12",
+   "location": "hallway",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "sign": "RESULTS",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1
+    },
+    "leo": {
+     "x": 660,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b54",
+     "text": "The results went up on Friday.",
+     "key": "Friday",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "lines": [
+        "ACCEPTED:",
+        "Mr Stickman"
+       ],
+       "hot": 1
+      }
+     ],
+     "sfx": [
+      "paper"
+     ]
+    },
+    {
+     "id": "b55",
+     "text": "My name was on the list. Leo's wasn't.",
+     "key": "Leo's wasn't",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      },
+      "leo": {
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2
+    },
+    {
+     "id": "b56",
+     "text": "I didn't know what to say. Twelve years, and somehow I felt guilty for winning.",
+     "key": "guilty",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     }
+    },
+    {
+     "id": "b57",
+     "text": "Leo looked at the list for a long time. Then he smiled. A real one.",
+     "key": "smiled",
+     "actors": {
+      "leo": {
+       "expr": "happy"
+      }
+     }
+    },
+    {
+     "id": "b58",
+     "text": "You got in the way I'm going to get in. Next year.",
+     "speaker": "leo",
+     "key": "Next year",
+     "actors": {
+      "leo": {
+       "act": "point",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "location": "bedroom",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hopeful",
+   "clock": 6,
+   "cast": {
+    "leo": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "cones": [
+    {
+     "x": 760,
+     "color": "gold",
+     "k": 0.6
+    }
+   ],
+   "rays_at": [
+    760,
+    900
+   ],
+   "beats": [
+    {
+     "id": "b59",
+     "text": "A week later, I visited his apartment for the first time in years.",
+     "key": "first time in years",
+     "sfx": [
+      "door"
+     ]
+    },
+    {
+     "id": "b60",
+     "text": "Above his piano, the torn letter was taped to the wall, orange tape and all.",
+     "key": "orange tape",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "lines": [
+        "CITY CONSERVATORY",
+        "TAPED BACK TOGETHER"
+       ],
+       "hot": 1
+      }
+     ]
+    },
+    {
+     "id": "b61",
+     "text": "Next to it hung a calendar. He had circled one day and written two words on it.",
+     "key": "two words",
+     "fx": "rays",
+     "show": [
+      {
+       "kind": "text",
+       "text": "DAY 1",
+       "x": 540,
+       "y": 760,
+       "size": 96,
+       "hot": true
+      }
+     ],
+     "sfx": [
+      "chime"
+     ]
+    },
+    {
+     "id": "b62",
+     "text": "Talent got Leo noticed. Starting over is what he was finally learning.",
+     "key": "Starting over",
+     "actors": {
+      "leo": {
+       "act": "type",
+       "face": 1,
+       "expr": "closed"
+      }
+     },
+     "fx": "rays",
+     "pause": 1.4
+    }
+   ]
+  }
+ ]
+}
