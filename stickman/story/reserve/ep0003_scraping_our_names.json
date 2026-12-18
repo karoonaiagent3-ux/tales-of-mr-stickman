@@ -1,0 +1,832 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "dev": {
+     "x": 560,
+     "act": "kneel",
+     "face": -1,
+     "prop": "brush"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "x": 60,
+       "to": 300
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "key": "night",
+     "text": "The scraping sound reached me before I saw him. Metal on old wood, in the middle of the night."
+    },
+    {
+     "id": "b02",
+     "show": [
+      {
+       "kind": "note",
+       "x": 560,
+       "y": 860,
+       "hot": 1,
+       "strike": 1,
+       "lines": [
+        "DEV + STICK",
+        "BEST FRIENDS"
+       ]
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "key": "nine",
+     "text": "It was Dev, kneeling by our bench, scratching out the names we carved when we were nine."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "key": "city",
+     "text": "We had not spoken in ten years. And tomorrow, his moving truck was leaving the city."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "dev": {
+       "expr": "angry"
+      }
+     },
+     "speaker": "dev",
+     "key": "ruin",
+     "text": "Go home. There's nothing here for you to ruin anymore."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "believed",
+     "text": "He was right about one thing. I was the one who ruined it. At least, that's what he believed."
+    }
+   ],
+   "cones": [
+    {
+     "color": "red",
+     "x": 560
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 360,
+     "act": "stand",
+     "face": 1
+    },
+    "dev": {
+     "x": 640,
+     "act": "talk",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "key": "mother",
+     "text": "Ten years earlier, we had nothing except a borrowed cart and a recipe from Dev's mother."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "dev": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "pop"
+     ],
+     "key": "coins",
+     "text": "Spicy potato rolls. Two for a dollar. Dev cooked. I counted coins."
+    },
+    {
+     "id": "b08",
+     "card": "ROLLS SOLD 40",
+     "key": "kings",
+     "text": "The first day, we sold forty. We split the money on the curb and felt like kings."
+    },
+    {
+     "id": "b09",
+     "card": "ROLLS SOLD 900",
+     "bar": 0.4,
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "key": "neighborhoods",
+     "text": "By the end of summer, there was a line around the block. People came from other neighborhoods."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "dev": {
+       "act": "point"
+      }
+     },
+     "speaker": "dev",
+     "key": "Both",
+     "text": "One day this cart becomes a restaurant. Our names on the door. Both of them."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "hug",
+       "expr": "happy;",
+       "dev": true
+      }
+     },
+     "key": "together",
+     "text": "I promised him. Our names, on the door, together."
+    }
+   ],
+   "seed": 8,
+   "card": "TEN YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "mom": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1,
+     "expr": "closed"
+    },
+    "dev": {
+     "x": 650,
+     "act": "slump",
+     "face": -1,
+     "expr": "sad"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "text": "Then in the autumn, Dev's mother collapsed in the kitchen."
+    },
+    {
+     "id": "b13",
+     "card": "HOSPITAL BILL",
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "quiet",
+     "text": "The doctors said surgery. The hospital said a number that made Dev go very quiet."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "dev": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "speaker": "dev",
+     "key": "out",
+     "text": "I'll work nights. I'll sell the car. I'll figure it out."
+    },
+    {
+     "id": "b15",
+     "key": "that",
+     "text": "He didn't have a car. We both knew he could never figure out a number like that."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "x": 1100,
+       "to": 820,
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "key": "again",
+     "text": "I stood in the doorway and did the math in my head. Then I did it again."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "buyer": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "key": "recipe",
+     "text": "There was a man from a big restaurant chain who had been calling us for weeks. He wanted our recipe."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "buyer": {
+       "act": "talk"
+      }
+     },
+     "speaker": "buyer",
+     "key": "Friday",
+     "text": "Sign here. The cart, the recipe and the name. Cash by Friday."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "think"
+      }
+     },
+     "key": "family",
+     "text": "Dev would never sell. The recipe was his mother's. To him, it was family."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "pen"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "life",
+     "text": "So I signed it without telling him. One signature. Ten seconds. The worst ten seconds of my life."
+    },
+    {
+     "id": "b21",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "SALE AGREEMENT",
+        "Signed: Mr Stickman"
+       ]
+      }
+     ],
+     "key": "morning",
+     "text": "I sent the money to the hospital with no name on it. The surgery was the next morning."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "day",
+   "weather": "rain",
+   "mood": "grief",
+   "cast": {
+    "dev": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "key": "logo",
+     "text": "A week later, Dev saw our recipe on a billboard with somebody else's logo."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "dev": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "fx": "shake",
+     "sfx": [
+      "thud"
+     ],
+     "speaker": "dev",
+     "text": "You sold her recipe? While she was lying in a hospital bed?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     },
+     "key": "anyone",
+     "text": "I could have told him the truth right there. But his mother had asked me not to. She didn't want him to feel he owed anyone."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "dev": {
+       "to": 1150
+      }
+     },
+     "key": "rain",
+     "text": "So I said nothing. And Dev walked away in the rain."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "slump"
+      }
+     },
+     "pause": 1.2,
+     "key": "price",
+     "text": "His mother recovered. Dev never spoke to me again. That was the price."
+    }
+   ],
+   "seed": 8
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "card": "YEAR 1",
+     "text": "For a year, I waited for him to call. He didn't."
+    },
+    {
+     "id": "b28",
+     "card": "YEAR 4",
+     "bar": 0.4,
+     "actors": {
+      "hero": {
+       "act": "type"
+      }
+     },
+     "key": "park",
+     "text": "I got a job in an office. I got good at it. I stopped walking past the park."
+    },
+    {
+     "id": "b29",
+     "card": "YEAR 10",
+     "bar": 1.0,
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "key": "did",
+     "text": "Then last week, his mother called me. She was the only one who still did."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 3,
+       "lines": [
+        "Mrs Rao:",
+        "Dev is moving",
+        "away tomorrow.",
+        "Tell him. Please."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "truth",
+     "text": "She said Dev was leaving the city. She said it was time he knew the truth."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "dev": {
+     "x": 560,
+     "act": "kneel",
+     "face": -1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b31",
+     "key": "time",
+     "text": "Which is how I ended up at the bench, watching him scrape our childhood away one letter at a time."
+    },
+    {
+     "id": "b32",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "paid",
+     "text": "Your mom's surgery. Do you know who paid for it?"
+    },
+    {
+     "id": "b33",
+     "actors": {
+      "dev": {
+       "act": "stand",
+       "expr": "angry",
+       "prop": null
+      }
+     },
+     "speaker": "dev",
+     "key": "you",
+     "text": "Some charity. Some stranger. What does that have to do with you?"
+    },
+    {
+     "id": "b34",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper"
+      }
+     },
+     "pause": 1.0,
+     "key": "sale",
+     "text": "I handed him the hospital receipt. I had kept it for ten years. Same date as the sale."
+    },
+    {
+     "id": "b35",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "PAID IN FULL",
+        "same day as the sale"
+       ]
+      }
+     ],
+     "actors": {
+      "dev": {
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "me",
+     "text": "He read it twice. Then he looked at the bench. Then back at me."
+    },
+    {
+     "id": "b36",
+     "actors": {
+      "dev": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "speaker": "dev",
+     "key": "years",
+     "text": "Ten years. You let me hate you for ten years."
+    },
+    {
+     "id": "b37",
+     "speaker": "hero",
+     "key": "me",
+     "text": "She asked me not to tell you. And honestly, hating me seemed easier for you than owing me."
+    }
+   ],
+   "cones": [
+    {
+     "color": "red",
+     "x": 560
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "park",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "dev": {
+     "x": 650,
+     "act": "sit_floor",
+     "face": -1,
+     "expr": "sad"
+    },
+    "hero": {
+     "x": 430,
+     "act": "sit_floor",
+     "face": 1,
+     "expr": "sad"
+    }
+   },
+   "beats": [
+    {
+     "id": "b38",
+     "key": "night",
+     "text": "We sat on the grass until the sky turned grey. Nobody said sorry. It didn't feel like a sorry kind of night."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "dev": {
+       "act": "talk"
+      }
+     },
+     "speaker": "dev",
+     "key": "wallet",
+     "text": "I kept the name of the cart, you know. Written on a napkin in my wallet."
+    },
+    {
+     "id": "b40",
+     "actors": {
+      "dev": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "DEV + STICK ROLLS"
+       ]
+      }
+     ],
+     "key": "times",
+     "text": "He showed me. It was torn and soft from being folded too many times."
+    },
+    {
+     "id": "b41",
+     "actors": {
+      "hero": {
+       "expr": "happy"
+      }
+     },
+     "key": "see",
+     "text": "So he had not erased me completely. He had just been carrying me around somewhere I couldn't see."
+    }
+   ],
+   "cones": [
+    {
+     "color": "gold",
+     "x": 430
+    },
+    {
+     "color": "gold",
+     "x": 650
+    }
+   ],
+   "rays_at": [
+    540,
+    1000
+   ]
+  },
+  {
+   "id": "s09",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "dev": {
+     "x": 640,
+     "act": "kneel",
+     "face": -1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 420,
+     "act": "kneel",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b42",
+     "actors": {
+      "dev": {
+       "act": "kneel"
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "fx": "rays",
+     "key": "carving",
+     "text": "Before the truck came, Dev picked up the scraper again. This time, he started carving."
+    },
+    {
+     "id": "b43",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 820,
+       "hot": 1,
+       "strike": 0,
+       "lines": [
+        "DEV + STICK",
+        "DEV + STICK"
+       ]
+      }
+     ],
+     "key": "repair",
+     "text": "He carved our names right on top of the scratches. You can still see both. The damage and the repair."
+    },
+    {
+     "id": "b44",
+     "actors": {
+      "dev": {
+       "act": "stand",
+       "expr": "happy",
+       "hero": true
+      }
+     },
+     "speaker": "dev",
+     "key": "names",
+     "text": "When I open the restaurant in my new city, the door needs two names."
+    },
+    {
+     "id": "b45",
+     "actors": {
+      "hero": {
+       "act": "hug",
+       "dev": true
+      }
+     },
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.4,
+     "key": "truth",
+     "text": "Some friendships don't end. They just wait, very patiently, for the truth."
+    }
+   ],
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ],
+   "rays_at": [
+    540,
+    1000
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "dev": {
+   "name": "Dev",
+   "acc": [
+    "beanie"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ],
+   "tint": [
+    255,
+    190,
+    140
+   ],
+   "voice": "am_eric"
+  },
+  "mom": {
+   "name": "Mrs Rao",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    255,
+    200,
+    170
+   ],
+   "voice": "af_sarah"
+  },
+  "buyer": {
+   "name": "Buyer",
+   "acc": [
+    "tie"
+   ],
+   "tint": [
+    180,
+    200,
+    255
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0003",
+ "title": "My Best Friend Was Scratching Our Names Off a Bench",
+ "design": "RETRO",
+ "theme": "Friendship",
+ "ending_type": "reconciliation",
+ "premise": "Mr Stickman finds his estranged best friend scraping their childhood names off a park bench, the night before he leaves the city for good.",
+ "hook_question": "Why would Dev erase the only thing left of their friendship?",
+ "final_image": "Two names carved fresh into the bench, the old scratches still visible underneath.",
+ "synopsis": "Ten years ago, Mr Stickman sold the food cart he built with his best friend Dev, and Dev never forgave him. On Dev's last night in the city, the real reason for the sale finally comes out.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "betrayal",
+  "forgiveness",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "ERASING|OUR NAMES"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}

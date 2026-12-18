@@ -512,10 +512,10 @@ def loc_station(P, sc):
 def loc_gym(P, sc):
     L = []
     wall(P, 460, (100, 110, 130), pattern="panel")
-    P.R(200, 520, 880, 640, (220, 220, 230))  # banner
+    P.R(200, 690, 880, 810, (220, 220, 230))  # banner
     if not P.retro:
         from .style import font
-        P.d.text((540 * SS, 580 * SS), sc.get("banner", "NO SHORTCUTS"), font=font("Poppins-700.ttf", 48 * SS), fill=(30, 50, 120, 255), anchor="mm")
+        P.d.text((540 * SS, 750 * SS), sc.get("banner", "NO SHORTCUTS"), font=font("Poppins-700.ttf", 48 * SS), fill=(30, 50, 120, 255), anchor="mm")
     P.R(80, GY - 40, 360, GY - 20, (60, 60, 70))  # bench press
     P.LN([(60, GY - 200), (380, GY - 200)], (180, 180, 190), 8)
     for x in (70, 350):

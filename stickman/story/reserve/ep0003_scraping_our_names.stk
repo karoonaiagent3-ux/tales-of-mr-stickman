@@ -1,0 +1,65 @@
+@ep TMS-0003 | My Best Friend Was Scratching Our Names Off a Bench | RETRO | Friendship | reconciliation
+premise: Mr Stickman finds his estranged best friend scraping their childhood names off a park bench, the night before he leaves the city for good.
+hook: Why would Dev erase the only thing left of their friendship?
+final: Two names carved fresh into the bench, the old scratches still visible underneath.
+synopsis: Ten years ago, Mr Stickman sold the food cart he built with his best friend Dev, and Dev never forgave him. On Dev's last night in the city, the real reason for the sale finally comes out.
+tags: stickman, animated story, friendship, betrayal, forgiveness, short film
+thumb: b02 | ERASING|OUR NAMES
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast dev: Dev; acc=beanie; cap=200,60,70; tint=255,190,140; voice=am_eric
+cast mom: Mrs Rao; acc=glasses,bow; tint=255,200,170; voice=af_sarah
+cast buyer: Buyer; acc=tie; tint=180,200,255; voice=am_onyx
+# s01 park night clear tense | cones=red@560 | dev x=560 act=kneel f=-1 p=brush
+b01 [hero x=60 to=300] (sfx crack) The scraping sound reached me before I saw him. Metal on old wood, in the middle of the ~night~.
+b02 {note x=560 y=860 hot=1 strike=1: DEV + STICK / BEST FRIENDS} (sfx crack) It was Dev, kneeling by our bench, scratching out the names we carved when we were ~nine~.
+b03 [hero e=wide] We had not spoken in ten years. And tomorrow, his moving truck was leaving the ~city~.
+b04 [dev e=angry] @dev Go home. There's nothing here for you to ~ruin~ anymore.
+b05 [hero act=slump e=sad] (pause 1.0) He was right about one thing. I was the one who ruined it. At least, that's what he ~believed~.
+# s02 street day clear warm | seed=8 | card=TEN_YEARS_EARLIER | hero x=360 act=stand f=1; dev x=640 act=talk f=-1
+b06 Ten years earlier, we had nothing except a borrowed cart and a recipe from Dev's ~mother~.
+b07 [dev act=cheer e=happy] (sfx pop) Spicy potato rolls. Two for a dollar. Dev cooked. I counted ~coins~.
+b08 {card ROLLS SOLD 40} The first day, we sold forty. We split the money on the curb and felt like ~kings~.
+b09 {card ROLLS SOLD 900|bar=0.4} [hero act=cheer e=happy] By the end of summer, there was a line around the block. People came from other ~neighborhoods~.
+b10 [dev act=point] @dev One day this cart becomes a restaurant. Our names on the door. ~Both~ of them.
+b11 [hero act=hug e=happy; dev act=hug] I promised him. Our names, on the door, ~together~.
+# s03 hospital night clear sad | mom x=330 y=1172 act=lie f=1 e=closed; dev x=650 act=slump f=-1 e=sad
+b12 Then in the autumn, Dev's mother collapsed in the kitchen.
+b13 {card HOSPITAL BILL} (sfx heartbeat) The doctors said surgery. The hospital said a number that made Dev go very ~quiet~.
+b14 [dev act=hug_knees e=sad] @dev I'll work nights. I'll sell the car. I'll figure it ~out~.
+b15 He didn't have a car. We both knew he could never figure out a number like ~that~.
+b16 [hero x=1100 to=820 e=sad] (pause 0.8) I stood in the doorway and did the math in my head. Then I did it ~again~.
+# s04 office day clear tense | buyer x=760 act=stand f=-1; hero x=300 act=sit_chair f=1
+b17 There was a man from a big restaurant chain who had been calling us for weeks. He wanted our ~recipe~.
+b18 [buyer act=talk] @buyer Sign here. The cart, the recipe and the name. Cash by ~Friday~.
+b19 [hero act=think] Dev would never sell. The recipe was his mother's. To him, it was ~family~.
+b20 [hero act=write p=pen] (sfx paper) So I signed it without telling him. One signature. Ten seconds. The worst ten seconds of my ~life~.
+b21 {note x=540 y=760 hot=1: SALE AGREEMENT / Signed: Mr Stickman} I sent the money to the hospital with no name on it. The surgery was the next ~morning~.
+# s05 street day rain grief | seed=8 | dev x=300 act=stand f=1; hero x=720 act=stand f=-1
+b22 A week later, Dev saw our recipe on a billboard with somebody else's ~logo~.
+b23 [dev act=point e=angry] (fx shake) (sfx thud) @dev You sold her recipe? While she was lying in a hospital bed?
+b24 [hero e=sad] I could have told him the truth right there. But his mother had asked me not to. She didn't want him to feel he owed ~anyone~.
+b25 [dev to=1150] So I said nothing. And Dev walked away in the ~rain~.
+b26 [hero act=slump] (pause 1.2) His mother recovered. Dev never spoke to me again. That was the ~price~.
+# s06 apartment night clear quiet | hero x=300 act=sit_chair f=1
+b27 {card YEAR 1} For a year, I waited for him to call. He didn't.
+b28 {card YEAR 4|bar=0.4} [hero act=type] I got a job in an office. I got good at it. I stopped walking past the ~park~.
+b29 {card YEAR 10|bar=1.0} [hero act=phone p=phone] Then last week, his mother called me. She was the only one who still ~did~.
+b30 [hero e=wide] {popup hot=3: Mrs Rao: / Dev is moving / away tomorrow. / Tell him. Please.} (sfx buzz) She said Dev was leaving the city. She said it was time he knew the ~truth~.
+# s07 park night clear tense | cones=red@560 | dev x=560 act=kneel f=-1 p=brush; hero x=300 act=stand f=1
+b31 Which is how I ended up at the bench, watching him scrape our childhood away one letter at a ~time~.
+b32 [hero act=talk] @hero Your mom's surgery. Do you know who ~paid~ for it?
+b33 [dev act=stand e=angry p=null] @dev Some charity. Some stranger. What does that have to do with ~you~?
+b34 [hero act=hold p=paper] (pause 1.0) I handed him the hospital receipt. I had kept it for ten years. Same date as the ~sale~.
+b35 {note x=540 y=760 hot=1: PAID IN FULL / same day as the sale} [dev e=wide] (sfx heartbeat) He read it twice. Then he looked at the bench. Then back at ~me~.
+b36 [dev act=slump e=sad] @dev Ten years. You let me hate you for ten ~years~.
+b37 @hero She asked me not to tell you. And honestly, hating me seemed easier for you than owing ~me~.
+# s08 park dawn clear warm | cones=gold@430,gold@650 | rays=540,1000 | dev x=650 act=sit_floor f=-1 e=sad; hero x=430 act=sit_floor f=1 e=sad
+b38 We sat on the grass until the sky turned grey. Nobody said sorry. It didn't feel like a sorry kind of ~night~.
+b39 [dev act=talk] @dev I kept the name of the cart, you know. Written on a napkin in my ~wallet~.
+b40 [dev act=hold p=paper e=normal] {note x=540 y=760 hot=0: DEV + STICK ROLLS} He showed me. It was torn and soft from being folded too many ~times~.
+b41 [hero e=happy] So he had not erased me completely. He had just been carrying me around somewhere I couldn't ~see~.
+# s09 park day clear hope | cones=gold@540 | rays=540,1000 | dev x=640 act=kneel f=-1 p=brush; hero x=420 act=kneel f=1
+b42 [dev act=kneel] (sfx crack) (fx rays) Before the truck came, Dev picked up the scraper again. This time, he started ~carving~.
+b43 {note x=540 y=820 hot=1 strike=0: DEV + STICK / DEV + STICK} He carved our names right on top of the scratches. You can still see both. The damage and the ~repair~.
+b44 [dev act=stand e=happy; hero act=stand e=happy] @dev When I open the restaurant in my new city, the door needs two ~names~.
+b45 [hero act=hug; dev act=hug] (sfx chime) (pause 1.4) Some friendships don't end. They just wait, very patiently, for the ~truth~.

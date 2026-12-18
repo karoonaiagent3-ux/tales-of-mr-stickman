@@ -407,6 +407,8 @@ class Renderer:
                         cap=tuple(ch.get("cap", (46, 92, 255))) + (255,), expr=st_end.get("expr", "normal"), t=t, seed=hash(aid) % 7)
             sx, sy = world(x, st_end.get("y", GROUND) + dy)
             img, left, top, info = draw_figure(D, sx, sy, pose, face, st_end.get("scale", 1.35) * Z, look)
+            if left + img.width <= 0 or left >= layer.width or top + img.height <= 0 or top >= layer.height:
+                continue
             layer.alpha_composite(img, (max(0, left), max(0, top)), (max(0, -left), max(0, -top)))
             heads[aid] = info["head"][1] - info["r"]
             prop = st_end.get("prop")
@@ -531,7 +533,8 @@ class Renderer:
             o.rectangle([x - wmax / 2, y - 30, x + wmax / 2, y + 50 * len(lines)], fill=(245, 240, 220, int(240 * a)) if D.name != "RETRO" else (0, 0, 0, int(230 * a)),
                         outline=(150, 150, 150, int(255 * a)), width=3)
             for j, ln in enumerate(lines):
-                strike = j in sh.get("strike", [])
+                st_ = sh.get("strike", [])
+                strike = j in (st_ if isinstance(st_, list) else [st_])
                 col = (40, 40, 50) if D.name != "RETRO" else (220, 220, 220)
                 if j == sh.get("hot", -1):
                     col = (200, 60, 60) if D.name != "RETRO" else D.key
