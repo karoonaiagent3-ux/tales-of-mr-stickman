@@ -1,0 +1,820 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "rain"
+     ],
+     "key": "corner",
+     "text": "It was raining the night the envelope came. Thin. White. A record label logo in the corner."
+    },
+    {
+     "id": "b02",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 820,
+       "hot": 1,
+       "lines": [
+        "WE REGRET TO INFORM YOU",
+        "NOT THE RIGHT FIT"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "anyway",
+     "text": "He didn't need to open it. He opened it anyway."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "sad",
+       "prop": "box"
+      }
+     },
+     "card": "REJECTIONS 200",
+     "key": "no",
+     "text": "He dropped it into the shoebox with the others. Two hundred letters. Six years of no."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "expr": "closed"
+      }
+     },
+     "pause": 1.0,
+     "key": "unopened",
+     "text": "Some were kind. Most were printed forms. One was just his own envelope sent back, unopened."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "wide",
+       "prop": "phone"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "key": "Nana",
+     "text": "Then his phone buzzed. It was the hospital. It was about Nana."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "bedroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "nana": {
+     "x": 320,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 700,
+     "act": "sit_floor",
+     "face": -1,
+     "prop": "guitar"
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "key": "one",
+     "text": "Six years earlier, his first song had an audience of exactly one."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "guitar",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "strum"
+     ],
+     "key": "strings",
+     "text": "He played it on the floor of Nana's bedroom, on a guitar with five working strings."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "nana": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nana",
+     "key": "good",
+     "text": "That one goes in the box. The good box."
+    },
+    {
+     "id": "b09",
+     "key": "date",
+     "text": "She had an old cookie tin where she kept every recording he made her. She labeled each one by hand, with the date."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "radio",
+     "text": "One day, Nana, you'll hear me on the radio."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "nana": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nana",
+     "key": "original",
+     "text": "I don't need the radio. I've got the original."
+    }
+   ],
+   "card": "SIX YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "card": "YEAR 2",
+     "key": "come",
+     "text": "So he recorded. He mailed demos. He waited. The letters started to come."
+    },
+    {
+     "id": "b13",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 800,
+       "hot": 2,
+       "lines": [
+        "THANK YOU FOR YOUR SUBMISSION",
+        "NOT FOR US"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "key": "end",
+     "text": "Every rejection felt like a door closing on a hallway with no end."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "card": "YEAR 4",
+     "bar": 0.5,
+     "key": "invoices",
+     "text": "He took a day job entering numbers into spreadsheets. He wrote songs on the bus, in the margins of invoices."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "all",
+     "text": "He played smaller and smaller rooms. Then, for a while, no rooms at all."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "key": "tin",
+     "text": "But every new song still went to one place first. The cookie tin."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1,
+     "expr": "closed"
+    },
+    "nurse": {
+     "x": 980,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "x": 1150,
+       "to": 760,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "hallway",
+     "text": "He ran the whole way from the bus stop. The nurse met him in the hallway."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "nurse": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "nurse",
+     "key": "tonight",
+     "text": "She's comfortable. But it's her heart. It could be days. It could be tonight."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "key": "remembered",
+     "text": "He sat by the bed and held her hand. It felt lighter than he remembered."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "nana": {
+       "expr": "normal"
+      }
+     },
+     "speaker": "nana",
+     "key": "guitar",
+     "text": "Did you bring your guitar?"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "home",
+     "text": "Nana, I came straight from home."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "nana": {
+       "act": "lie",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "nana",
+     "key": "one",
+     "text": "Then hum it. I'll know which one."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1,
+     "expr": "closed"
+    },
+    "hero": {
+     "x": 740,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "sfx": [
+      "hum"
+     ],
+     "key": "bed",
+     "text": "So he hummed. Quietly, so he wouldn't wake the man in the next bed."
+    },
+    {
+     "id": "b24",
+     "labels": {
+      "hero": "SONG 1"
+     },
+     "key": "closed",
+     "text": "He hummed the first song. The five-string song. She smiled with her eyes closed."
+    },
+    {
+     "id": "b25",
+     "key": "old fashioned",
+     "text": "He hummed the ones the labels said were too slow. Too sad. Too old fashioned."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "think"
+      }
+     },
+     "key": "word",
+     "text": "Somewhere around the twentieth song, he noticed something. She knew every word."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "nana": {
+       "expr": "happy"
+      }
+     },
+     "speaker": "nana",
+     "key": "better",
+     "text": "Song forty-one. You changed the second verse. The first version was better."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "cry",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "note",
+     "text": "Two hundred strangers had listened for thirty seconds. One person had listened to every note."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "hospital",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "grief",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1,
+     "expr": "closed"
+    },
+    "hero": {
+     "x": 740,
+     "act": "slump",
+     "face": -1
+    },
+    "nurse": {
+     "x": 980,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b29",
+     "sfx": [
+      "monitor"
+     ],
+     "key": "yet",
+     "text": "Nana Ruth died a little after sunrise. The song he was humming didn't have an ending yet."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "nurse": {
+       "act": "talk",
+       "expr": "sad",
+       "prop": "box"
+      }
+     },
+     "speaker": "nurse",
+     "key": "was",
+     "text": "She asked me to give you this. She said you'd know what it was."
+    },
+    {
+     "id": "b31",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "sad"
+      }
+     },
+     "key": "handwriting",
+     "text": "It was the cookie tin. Inside, two hundred and twelve recordings. Each with a date in her handwriting."
+    },
+    {
+     "id": "b32",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 2,
+       "lines": [
+        "FOR WHEN THE LETTERS",
+        "GET HEAVY"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "closed"
+      }
+     },
+     "key": "shaky",
+     "text": "Taped to the lid was a note. Her writing was shaky."
+    },
+    {
+     "id": "b33",
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "yes",
+     "text": "He had kept a box of every no. She had kept a box of every yes."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b34",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "sad"
+      }
+     },
+     "key": "shelf",
+     "text": "A week later, he took the shoebox of rejections down from the shelf."
+    },
+    {
+     "id": "b35",
+     "key": "eyes",
+     "text": "He didn't burn them. That felt too dramatic. Nana would have rolled her eyes."
+    },
+    {
+     "id": "b36",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "key": "minutes",
+     "text": "He put them in the recycling, one by one. It took about four minutes."
+    },
+    {
+     "id": "b37",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "key": "loved",
+     "text": "He realized he'd spent six years asking strangers for permission to do the thing he already loved."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "station",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hopeful",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "kid": {
+     "x": 900,
+     "act": "stand",
+     "face": -1,
+     "scale": 1.0
+    }
+   },
+   "beats": [
+    {
+     "id": "b38",
+     "actors": {
+      "hero": {
+       "to": 420
+      }
+     },
+     "sfx": [
+      "train"
+     ],
+     "key": "now",
+     "text": "So on Friday night, he took the guitar to the train station. It had six strings now."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "guitar",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "strum"
+     ],
+     "key": "first",
+     "text": "He opened the case, put down a handwritten sign, and played song forty-one. The first version."
+    },
+    {
+     "id": "b40",
+     "key": "missed",
+     "text": "Most people walked past. A few dropped coins. One man filmed for ten seconds and then missed his train."
+    },
+    {
+     "id": "b41",
+     "actors": {
+      "kid": {
+       "to": 700,
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "key": "song",
+     "text": "A little kid stopped and stayed for the whole song."
+    },
+    {
+     "id": "b42",
+     "actors": {
+      "kid": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "kid",
+     "key": "radio",
+     "text": "Is that on the radio?"
+    },
+    {
+     "id": "b43",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "original",
+     "text": "No. It's the original."
+    }
+   ],
+   "board": "PLATFORM 2 - LAST TRAIN 23:40"
+  },
+  {
+   "id": "s09",
+   "location": "station",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "guitar",
+     "expr": "happy"
+    }
+   },
+   "beats": [
+    {
+     "id": "b44",
+     "show": [
+      {
+       "kind": "sign",
+       "x": 540,
+       "y": 1150
+      }
+     ],
+     "sfx": [
+      "strum"
+     ],
+     "key": "record deal",
+     "text": "He still plays there most Fridays. Nobody has offered him a record deal."
+    },
+    {
+     "id": "b45",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "closed"
+      }
+     },
+     "key": "tin",
+     "text": "He doesn't send letters anymore. He records every new song, writes the date on it by hand, and puts it in a cookie tin."
+    },
+    {
+     "id": "b46",
+     "pause": 1.4,
+     "sfx": [
+      "train"
+     ],
+     "key": "someone",
+     "text": "The labels were right about one thing. His songs weren't for everyone. They were for someone."
+    }
+   ],
+   "board": "PLATFORM 2 - LAST TRAIN 23:40"
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "beanie"
+   ],
+   "cap": [
+    60,
+    70,
+    110
+   ],
+   "voice": "am_michael"
+  },
+  "nana": {
+   "name": "Nana Ruth",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    255,
+    210,
+    190
+   ],
+   "voice": "af_sarah"
+  },
+  "nurse": {
+   "name": "Nurse Joy",
+   "acc": [
+    "ponytail"
+   ],
+   "tint": [
+    180,
+    230,
+    220
+   ],
+   "voice": "af_nicole"
+  },
+  "kid": {
+   "name": "Kid",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    230,
+    180,
+    60
+   ],
+   "voice": "af_sky"
+  }
+ },
+ "episode_id": "TMS-0005",
+ "title": "199 Labels Said No. The 200th Letter Was Different.",
+ "design": "NIGHT",
+ "theme": "Setbacks",
+ "ending_type": "quiet loss",
+ "premise": "A songwriter opens his two hundredth rejection on the same night he learns that the one person who loved every song he wrote is running out of time.",
+ "hook_question": "What was inside the two hundredth envelope?",
+ "final_image": "A guitar case open on a train platform, a few coins inside, and a handwritten setlist titled For Nana.",
+ "synopsis": "For six years Mr Stickman mailed songs to record labels and collected rejection letters in a shoebox. His grandmother kept a second box with every demo he ever made. The night the two hundredth letter arrives, he finally understands who he was writing for.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "setbacks",
+  "music",
+  "rejection",
+  "grandmother",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "REJECTION|#200"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}
