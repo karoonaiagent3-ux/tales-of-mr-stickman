@@ -1,0 +1,70 @@
+@ep TMS-0007 | He Took the Wrong Train on Purpose Every Day for a Year | SPOT | Relationships | second chance
+premise: A man rides the wrong train every morning just to sit across from a stranger, and the day he finally speaks, she is gone.
+hook: Why would anyone ride an hour in the wrong direction every single day?
+final: Two coffee cups on a station bench, one with a scarf drawn on the lid.
+synopsis: For a year Mr Stickman took the eastbound train to a job in the west, because of a woman who read paperbacks by the window. When she stops coming, he has to decide whether a year of silence was romance or fear.
+tags: stickman, animated story, relationships, love, second chance, train, short film
+thumb: b02 | WRONG TRAIN|365 DAYS
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast lena: Lena; acc=hair,glasses; hair=120,60,40; tint=255,205,185; voice=af_bella
+cast boss: Boss; acc=tie; tint=200,210,230; voice=am_onyx
+cast guard: Station Guard; acc=cap; cap=40,60,120; voice=am_eric
+# s01 station dawn clear tense | board=EASTBOUND_-_7:42 | train=1 | hero x=-60 act=stand f=1 p=cup
+b01 [hero to=480] (sfx train) Every morning at seven forty-two, Mr Stickman boarded the eastbound ~train~.
+b02 [hero act=stand e=normal] {card DAY 365} His office was in the west. He had done this for a ~year~.
+b03 [hero act=think] It added an hour to his commute. Two hours, if you counted the trip ~back~.
+b04 [hero act=slump e=sad] (pause 0.8) And today, for the first time in a year, the seat by the window was ~empty~.
+b04a [hero act=think e=sad] He told himself she was sick. Or on holiday. People take holidays. That was a perfectly normal ~thing~.
+# s02 station day clear warm | card=ONE_YEAR_EARLIER | board=EASTBOUND_-_7:42 | lena x=700 act=sit_chair f=-1 p=book; hero x=-60 act=stand f=1
+b05 [hero to=360 e=wide] One year earlier, he took the eastbound train by ~mistake~.
+b06 [lena act=sit_chair e=happy] A woman sat by the window, reading a paperback with a broken spine. She laughed out loud at ~page~ forty.
+b07 [hero act=stand e=happy] He missed his stop on purpose to see what was so ~funny~.
+b08 He was late for work. He didn't ~care~. He came back the next morning to find out what happened at page ~fifty~.
+b08a [lena act=sit_chair e=normal] She was on page fifty-one. She looked up once, right at him, and went back to ~reading~.
+b08b [hero act=stand e=wide] It lasted about one second. He thought about it for the next eleven ~months~.
+# s03 office day clear neutral | boss x=760 act=stand f=-1; hero x=360 act=type f=1
+b09 [boss act=point e=angry] @boss Late again. That's the third time this ~month~.
+b10 [hero act=shrug e=normal] @hero The trains are very ~unreliable~.
+b11 [boss act=think] The trains were perfectly reliable. He just kept riding them in the wrong ~direction~.
+b12 [hero act=type e=happy] {card BOOKS SHE READ 31|bar=0.5} He kept a list of every book she read. Thirty-one so far. He had secretly read them ~all~.
+b13 [hero act=think e=sad] (pause 0.6) He knew her favorite authors. He did not know her ~name~.
+b13a [boss act=talk e=normal] @boss Whatever's making you late, either fix it or make it worth ~it~.
+b13b [hero act=slump e=sad] He couldn't explain that he was doing neither. He was just ~waiting~.
+# s04 apartment night clear quiet | hero x=540 act=sit_chair f=1 p=book
+b14 [hero act=sit_chair e=normal] At night, he practiced what he would ~say~.
+b15 [hero act=talk] @hero Hi. I couldn't help noticing you're reading the sequel. The first one was ~better~.
+b16 [hero act=slump e=sad] Too critical. He tried ~again~.
+b17 [hero act=talk e=happy] @hero Hi. I take the wrong train every day so I can sit across from ~you~.
+b18 [hero act=hug_knees e=closed p=null] (pause 1.0) Too ~honest~. So for three hundred and sixty-four days, he said nothing at ~all~.
+# s05 station day clear sad | board=EASTBOUND_-_7:42 | hero x=540 act=stand f=1
+b19 [hero act=stand e=sad] {card DAY 366} The next day, the seat was empty ~again~.
+b20 {card DAY 371} [hero act=slump e=sad] And the day after that. And the whole next ~week~.
+b21 [hero act=think e=sad] He realized he had spent a year building a whole relationship in his head. With someone who didn't know he ~existed~.
+b21a [hero act=slump e=sad] The worst part wasn't that she was gone. It was that he had never given her a single reason to ~stay~.
+b22 [guard x=1150 to=820] @guard You're the scarf guy. Wrong train every day. Everyone at this station knows ~you~.
+b23 [hero act=stand e=wide] @hero Everyone ~knows~?
+b24 [guard act=talk e=happy] @guard She knew too. She asked me about you ~once~. Wanted to know where you were really going.
+# s06 station day clear tense | board=EASTBOUND_-_7:42 | guard x=760 act=stand f=-1; hero x=420 act=stand f=1
+b25 [guard act=shrug] @guard She moved. New job across the river. She said if the scarf guy ever asked, the answer was ~page fifty~.
+b26 [hero act=think e=wide] (sfx heartbeat) Page fifty. The page he came back to read on the second ~day~.
+b27 [hero act=hold p=book e=normal] He had the book. He had read it so many times the cover was coming ~off~.
+b28 {note x=540 y=780 hot=2: SOME PEOPLE WAIT / FOR THE RIGHT TRAIN} [hero act=stand e=wide] Page fifty had one line underlined. In pencil. Not by ~him~.
+# s07 street day clear hopeful | seed=31 | hero x=-60 act=stand f=1
+b29 [hero to=1150 move=run] (sfx whoosh) He didn't go to work that day. He took the train across the ~river~.
+b30 He asked at three bookshops, two cafes and one very confused ~library~.
+b31 [hero x=-60 to=540 e=sad] By evening, his feet hurt and he had nothing. He sat down on the steps of the river ~station~.
+b32 [hero act=sit_floor e=closed] (pause 0.8) He thought about a year of mornings. All that time, a sentence would have ~been enough~.
+b32a [hero act=hold p=book e=sad] He opened the book to page fifty one more time. The pencil line was faint, but it was ~steady~. Whoever drew it had meant it.
+b32b He decided he would wait one more train. Just one. Then he would go home and finally stop ~pretending~.
+# s08 station dusk clear warm | board=WESTBOUND_-_17:15 | hero x=360 act=sit_chair f=1; lena x=1150 act=stand f=-1 p=book
+b33 [lena to=720] (sfx train) Then the westbound train pulled in. And a woman stepped off reading a paperback with a broken ~spine~.
+b34 [lena act=stand e=wide] She saw the scarf before she saw his ~face~.
+b35 [lena act=talk e=happy] @lena You're on the wrong side of the river. Again.
+b36 [hero act=stand e=happy] @hero I'm Mr Stickman. I'm sorry it took me a year to say ~that~.
+b37 [lena act=shrug e=happy] @lena I'm Lena. I'm sorry it took me a year to stop ~waiting~ for you to say it.
+# s09 station dusk clear warm | board=WESTBOUND_-_17:15 | hero x=420 act=sit_chair f=1 p=cup; lena x=660 act=sit_chair f=-1 p=cup
+b38 {card PAGE 50} [hero act=sit_chair e=happy] They talked until the last train. Mostly about books. A little about ~mornings~.
+b39 [lena act=talk e=happy] @lena You know the sequel is better, ~right~?
+b40 [hero act=talk e=happy] @hero I have strong opinions about that. I've had a year to form ~them~.
+b40a [lena act=point e=happy] @lena Then you're buying the coffee tomorrow. On the ~right~ train.
+b41 (pause 1.2) (sfx train) He takes the right train now. It goes west. She's usually in the window ~seat~.

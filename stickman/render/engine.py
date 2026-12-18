@@ -454,7 +454,7 @@ class Renderer:
         card = b.get("card") or sc.get("card")
         if card:
             ca = la if b.get("card") else seg(t, sc["t0"], sc["t0"] + 0.4) * (1 - seg(t, sc["t1"] - 0.4, sc["t1"]))
-            cy = 600 if D.name != "RETRO" else 420
+            cy = 700 if D.name != "RETRO" else 420
             self._text(o, W / 2, cy, card, 70, D.key, ca)
             if b.get("bar") is not None:
                 p = b["bar"]

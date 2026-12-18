@@ -1,0 +1,72 @@
+@ep TMS-0006 | He Baked 400 Cakes for One Critic. She Wrote About the Bread. | RETRO | Obsession vs Motivation | reversal
+premise: A baker spends a year perfecting one cake for a famous food critic, while his quiet assistant keeps the shop alive with a simple loaf nobody notices.
+hook: Why is the baker throwing a perfect cake into the trash at midnight?
+final: A plain loaf on a shelf with a handwritten sign that just says Mina's Bread.
+synopsis: Mr Stickman wants one thing: five stars from the critic who closed his father's bakery. His assistant Mina wants the rent paid. Only one of those goals is about the bakery.
+tags: stickman, animated story, obsession vs motivation, baking, work, short film
+thumb: b01 | CAKE #400|IN THE TRASH
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast mina: Mina; acc=ponytail,headband; tint=255,200,170; voice=af_nicole
+cast critic: Ms Vale; acc=glasses,bow; tint=200,200,255; voice=af_sarah
+cast dad: Dad; acc=tie; tint=220,210,190; voice=am_onyx
+# s01 cafe night clear tense | hero x=540 act=stand f=1 p=box
+b01 [hero act=hold e=angry] (sfx thud) {card CAKE 400} Midnight. Mr Stickman dropped his four hundredth cake into the ~trash~.
+b02 [hero act=slump e=sad p=null] It looked perfect. Nine layers. Gold leaf. Nobody would have found a ~flaw~.
+b03 [hero act=think e=angry] Except him. The cream was three degrees too warm. He could ~taste~ it.
+b04 {popup hot=2: MS VALE / VISITS FRIDAY} (pause 0.8) The critic was coming in four days. And he still had nothing good ~enough~.
+# s02 cafe day clear warm | card=TWENTY_YEARS_EARLIER | dad x=420 act=stand f=1 p=cup; critic x=760 act=sit_chair f=-1
+b05 Twenty years earlier, this bakery belonged to his father. And Ms Vale wrote one ~review~.
+b06 {note x=540 y=780 hot=2: TWO STARS / TIRED / FORGETTABLE} [critic act=write e=normal] Two stars. Three words. The line outside the door ~disappeared~.
+b07 [dad act=slump e=sad p=null] The shop closed a year later. His father never baked ~again~.
+b08 [dad act=talk e=sad] @dad Don't bake for critics, son. Bake for whoever walks in hungry.
+b09 (pause 0.6) The boy heard the words. He didn't hear the ~advice~.
+b09a He only heard the number two. He decided that one day, he would make that critic write the number ~five~.
+# s03 cafe day clear neutral | hero x=380 act=stand f=1; mina x=760 act=stand f=-1 p=box
+b10 [hero act=point e=normal] Now the shop was his again. And Mr Stickman had one ~goal~. Five stars from Ms Vale.
+b11 [mina act=talk e=normal] @mina We have nine customers waiting. Can I sell them ~something~?
+b12 [hero act=shrug] @hero Sell them whatever. I need the oven for the ~cake~.
+b13 [mina act=hold e=normal] So Mina baked bread. Plain, round loaves, at five every morning, in the ~small oven~.
+b14 {card BREAD SOLD 120|bar=0.3} [mina act=cheer e=happy p=null] The neighborhood started buying it. Then the next ~neighborhood~.
+b14a [hero act=stand e=normal] Mr Stickman didn't notice. He was busy weighing sugar to a tenth of a ~gram~.
+b14b [mina act=talk e=happy] @mina A man drove forty minutes for a loaf today. He asked who the ~baker~ was.
+b14c [hero act=shrug e=normal] @hero Tell him the real baking starts on ~Friday~.
+# s04 apartment night clear tense | hero x=540 act=write f=1 p=paper
+b15 [hero act=write] {card CAKE 212} At home, he filled notebooks with recipes. Butter ratios. Sugar ~temperatures~.
+b16 [hero act=phone p=phone e=normal] (sfx buzz) His sister called to ask about her wedding. He didn't ~answer~.
+b17 [hero act=type p=null] He stopped sleeping more than four hours. Every night he dreamed of the number ~five~.
+b18 [hero act=slump e=sad] (pause 0.8) The cake was getting better. He was getting ~worse~.
+# s04b rooftop night clear sad | hero x=540 act=sit_floor f=1 p=phone
+b18a [hero act=sit_floor e=sad] (sfx wind) On Saturday, he climbed to the roof for air and finally looked at his ~phone~.
+b18b {popup hot=1: 27 PHOTOS / FROM: SIS / MY WEDDING} His sister's wedding had been that afternoon. He had been piping cream onto cake three hundred and ~ninety~.
+b18c [hero act=hug_knees e=closed p=null] There was an empty chair in every photo, with a little card on it that said his ~name~.
+b18d (pause 1.0) He told himself it would be worth it. Once he had the five stars, everyone would ~understand~.
+# s05 street day clear neutral | seed=21 | mina x=540 act=stand f=1 p=bag
+b19 [mina to=820] (sfx whoosh) Mina noticed. She noticed the rent letters he stopped ~opening~.
+b20 {note x=540 y=780 hot=1: FINAL NOTICE / RENT OVERDUE} She paid the rent with the bread ~money~. Twice.
+b21 [mina act=think e=sad] She never told him. He would have said the cake was more ~important~.
+b22 [mina act=stand e=normal] (pause 0.6) And she wasn't sure he'd be ~wrong~. She'd never seen anyone want something that badly.
+b22a [mina act=talk e=sad] @mina Wanting something that much can carry you up a mountain. It can also carry you right past the people waiting at the ~bottom~.
+# s06 cafe day clear tense | cones=red@540 | critic x=-60 act=stand f=1; hero x=760 act=stand f=-1 p=box; mina x=960 act=stand f=-1
+b23 [critic to=420] (sfx bell) Friday. Ms Vale walked in at exactly ~noon~.
+b24 [hero act=hold e=wide] He carried out cake four hundred and one. His hands were ~shaking~.
+b25 [critic act=sit_chair e=normal] She took one bite. Then she put the fork ~down~.
+b26 [critic act=talk] @critic It's flawless. It tastes like it was made by someone who's very ~afraid~.
+b27 [hero act=stand e=sad p=null] (sfx thud) (fx shake) Mr Stickman felt the floor drop out from under ~him~.
+b27a [critic act=talk e=normal] @critic Every layer is trying to prove something. I can't taste the baker. Only the ~fear~.
+# s07 cafe day clear warm | critic x=420 act=sit_chair f=1; mina x=760 act=stand f=-1 p=box; hero x=980 act=slump f=-1
+b28 [critic act=point] @critic What's that smell? ~Bread~?
+b29 [mina act=hold e=wide] Mina put a plain loaf on the table. Still warm. No gold ~leaf~.
+b30 [critic act=cheer e=happy] Ms Vale ate half of it without ~speaking~.
+b31 [critic act=talk e=happy] @critic Who made this? This tastes like somebody ~likes~ the people who eat it.
+b32 [hero act=stand e=normal] (pause 1.0) Mr Stickman heard his father's voice, twenty years late. Bake for whoever walks in ~hungry~.
+# s08 cafe day clear hopeful | hero x=380 act=stand f=1 p=paper; mina x=720 act=stand f=-1
+b33 {note x=540 y=780 hot=1: FIVE STARS / MINA'S BREAD} The review came out on Monday. Five stars. Not for the ~cake~.
+b34 [hero act=talk e=sad] @hero You paid the rent. Didn't ~you~?
+b35 [mina act=shrug e=normal] @mina Somebody had to run the bakery while you ran a ~war~.
+b35a [hero act=talk e=sad] @hero I won it. I won the war, and I missed my sister's ~wedding~.
+b35b [mina act=point e=normal] @mina Then stop baking for a woman who ate here twice. Go call the one who saved you a ~chair~.
+b36 [hero act=hug e=happy; mina act=hug] He laughed for the first time in a year. It sounded ~strange~ to him.
+# s09 street dawn clear warm | seed=22 | hero x=-60 act=stand f=1 p=bag
+b37 [hero to=540] Now he gets up at five. He bakes bread next to Mina. He answers his sister's ~calls~.
+b38 [hero act=stand e=happy p=null] {sign x=540 y=1150: MINA'S BREAD} The sign in the window has her name on it. He ~painted~ it himself.
+b39 [hero act=think e=normal] (pause 1.2) He still makes the cake sometimes. Only for birthdays. It tastes ~better~ now. Nobody's grading it.
