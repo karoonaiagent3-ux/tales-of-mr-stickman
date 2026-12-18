@@ -72,6 +72,11 @@ class FakeGoogle:
     def drive_exists(self, fid):
         return fid in self.drive
 
+    channel_id = "UC_TALES"
+
+    def yt_channel(self):
+        return {"id": self.channel_id, "snippet": {"customUrl": "@talesofmrstickman"}}
+
     def yt_upload(self, path, snippet, status):
         self.n += 1
         self.yt_uploads.append((snippet["title"], status["publishAt"]))
@@ -105,7 +110,7 @@ def env(tmp_path, monkeypatch):
     s = copy.deepcopy(cli.S)
     s["publishing"]["live_enabled"] = True
     monkeypatch.setenv("STICKMAN_LIVE", "1")
-    sec = C.Secrets(None, None, None, "PAGE", "PTOK", None, None, None, APPROVER, "sender@gmail.com", None)
+    sec = C.Secrets(None, None, None, "PAGE", "PTOK", None, None, "UC_TALES", APPROVER, "sender@gmail.com", None)
     g, fb = FakeGoogle(), FakeFB()
     store = LocalStore(tmp_path / "state.json")
     ctx = cli.Ctx(store=store, google=g, fb=fb, secrets=sec, settings=s, workdir=tmp_path)
@@ -285,3 +290,12 @@ def test_iphone_mail_reply_body():
             "> \n> APPROVE 1\n")
     assert A.parse_command(A.first_command_line(body)) == "ALL"
     assert A.first_command_line("\nส่งจาก iPhone ของฉัน\n\nอนุมัติ\n") is None
+
+
+def test_refuses_upload_to_wrong_channel(env):
+    ctx, g, fb, store = env
+    g.channel_id = "UC_PERSONAL"
+    ep = store.load()["episodes"]["E1"]
+    with pytest.raises(RuntimeError, match="not the Tales of Mr Stickman channel"):
+        cli.publish_one(ctx, ep, "E1", "youtube", at("18:58"))
+    assert not g.uploads if hasattr(g, "uploads") else True

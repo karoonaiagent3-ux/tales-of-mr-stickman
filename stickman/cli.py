@@ -363,6 +363,9 @@ def publish_one(ctx, ep, eid, platform, when):
         status = {"privacyStatus": "private", "publishAt": when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"),
                   "selfDeclaredMadeForKids": y["made_for_kids"], "containsSyntheticMedia": y["synthetic_disclosure"]}
         snippet = {"title": meta["title"], "description": desc, "tags": meta["tags"], "categoryId": y["category_id"], "defaultLanguage": "en", "defaultAudioLanguage": "en"}
+        ch = ctx.g.yt_channel() or {}
+        if not ctx.sec.yt_channel_id or ch.get("id") != ctx.sec.yt_channel_id:
+            raise RuntimeError("authorized YouTube channel is not the Tales of Mr Stickman channel; refusing to upload")
         v = ctx.g.yt_upload(files["episode.mp4"], snippet, status)
         ctx.g.yt_set_thumbnail(v["id"], files["thumb_16x9.jpg"])
         ctx.g.yt_add_caption(v["id"], files["captions.en.srt"])
