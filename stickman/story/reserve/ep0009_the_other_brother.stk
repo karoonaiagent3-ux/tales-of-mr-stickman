@@ -1,0 +1,59 @@
+@ep TMS-0009 | His Little Brother Was a Chess Prodigy. He Was Just the Driver. | RETRO | Discipline vs Talent | reversal
+premise: For ten years Mr Stickman drove his genius younger brother to chess tournaments, until the night his brother refuses to play the final.
+hook: Why would a prodigy walk out of the biggest game of his life?
+final: Two brothers on a park bench playing chess with bottle caps, neither of them keeping score.
+synopsis: Everyone called Ari a genius from the age of six. Mr Stickman was the older brother who drove the car, carried the snacks and quietly studied the games in the parking lot. At the national final, Ari makes a confession that flips what both of them thought talent was.
+tags: stickman, animated story, discipline vs talent, chess, brothers, family, short film
+thumb: b02 | HE QUIT|THE FINAL
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast ari: Ari; acc=hair,glasses; hair=40,30,30; s=1.2; voice=am_puck
+cast mom: Mom; acc=ponytail; tint=255,200,170; voice=af_sarah
+cast judge: Arbiter; acc=tie; tint=200,200,220; voice=am_onyx
+# s01 stage night clear tense | mic=0 | cones=red@540 | ari x=540 act=stand f=1; judge x=860 act=stand f=-1
+b01 [ari act=stand e=sad] (sfx crowd) {card NATIONAL FINAL} The national chess final. Two hundred people watching. One empty ~chair~.
+b02 [ari x=540 to=-80] (sfx door) Ari, the boy everyone called a genius, stood up before the first move and walked ~out~.
+b03 [judge act=shrug e=wide] @judge Ten minutes. If he's not back in ten minutes, he ~forfeits~.
+b04 (pause 0.8) Only one person in the building knew where he was going. His older brother, the ~driver~.
+# s02 apartment day clear warm | card=TEN_YEARS_EARLIER | ari x=420 act=sit_floor f=1 s=1.0; mom x=760 act=cheer f=-1; hero x=620 act=stand f=-1
+b05 Ten years earlier, Ari beat their grandfather at chess. He was six. Grandpa had been playing for fifty ~years~.
+b06 [mom act=cheer e=happy] @mom He's a ~genius~! Did you see that?
+b07 [hero act=stand e=normal] Mr Stickman was fourteen. He had lost to Grandpa every Sunday for three years. Nobody called him ~anything~.
+b08 [mom act=point e=happy] From that day, the family schedule had one center. Ari's ~tournaments~.
+b09 [hero act=shrug e=normal] Somebody had to drive. Somebody had to carry the snacks. That somebody was ~him~.
+# s03 street night clear neutral | seed=51 | hero x=540 act=sit_floor f=1 p=book
+b10 [hero act=sit_floor e=normal] {card TOURNAMENTS 300} Three hundred tournaments. Mr Stickman spent them in parking lots, waiting.
+b11 [hero act=write p=paper] To pass the time, he started studying the games. Openings. Endgames. Ari's mistakes, move by ~move~.
+b12 [hero act=think e=normal] {lab hero=NOTEBOOK 41} He filled forty-one notebooks. He never showed them to ~anyone~.
+b13 He didn't have a gift. He just had a lot of hours and nothing else to do with ~them~.
+# s04 studio day clear tense | ari x=420 act=sit_chair f=1 s=1.0; hero x=760 act=stand f=-1
+b14 [ari act=slump e=sad] {card AGE 12 LOSS} When Ari was twelve, he lost a big game for the first time. He didn't speak for two ~days~.
+b15 [hero act=hold p=paper e=normal] Mr Stickman slid a page under his door. The losing game, with one move circled and a better line written ~beside~ it.
+b16 [ari act=sit_chair e=wide] Ari won the rematch with that exact line. Everyone said it was ~genius~.
+b17 [hero act=stand e=normal] (pause 0.6) Ari knew where it came from. They never talked about it. The pages just kept ~coming~.
+# s05 park night clear sad | ari x=540 act=hug_knees f=1 e=sad
+b18 [hero x=-60 to=380 move=run] (sfx whoosh) Now, at the final, Mr Stickman found him exactly where he knew he'd be. The park bench behind the ~hall~.
+b19 [hero act=sit_floor e=normal] @hero You have eight minutes. Want to tell me what's ~wrong~?
+b20 [ari act=talk e=sad] @ari Everyone thinks I see the whole board in my head. I don't. I see ~your~ notes.
+b21 [ari act=cry e=sad] @ari For six years, every hard game, I played your notebooks. I'm not a genius. I'm a really good ~reader~.
+b22 [hero act=stand e=wide] (sfx heartbeat) Mr Stickman had spent ten years believing he was the one with no ~talent~.
+# s06 park night clear tense | ari x=540 act=sit_floor f=-1; hero x=360 act=sit_floor f=1
+b23 [ari act=talk e=sad] @ari Tonight's opponent plays an opening we've never seen. There are no notes. I'm going to lose, and everyone will ~know~.
+b24 [hero act=think e=normal] Mr Stickman looked at his little brother. Then he understood something about both of ~them~.
+b25 [hero act=talk e=normal] @hero You learned every one of those lines faster than I ever could. That part was always ~you~.
+b26 [hero act=point] @hero And I spent ten thousand hours on a game I never got to play. That part was ~me~. Neither of us did this alone.
+b27 [ari act=sit_up e=normal] (pause 0.8) @ari So what do I do with an opening nobody's ~written~ about?
+b28 [hero act=talk e=happy] @hero The same thing I did in every parking lot. You ~think~. Slowly. One move at a time.
+# s07 stage night clear tense | mic=0 | ari x=-60 act=stand f=1; judge x=860 act=stand f=-1
+b29 [ari to=480] (sfx door) {card 0:43 LEFT} Ari walked back in with forty-three seconds to ~spare~.
+b30 [ari act=sit_chair e=normal] He played slowly. No memorized lines. Just his own ~thinking~.
+b31 [ari act=think e=sad] {card MOVE 58} He lost. It took fifty-eight moves and four ~hours~.
+b32 [judge act=cheer e=wide] (sfx applause) It was the best game of the whole tournament. The opponent stood up and ~clapped~.
+# s08 street night clear warm | seed=52 | hero x=420 act=stand f=1; ari x=640 act=stand f=-1 s=1.2
+b33 [ari act=talk e=happy] @ari That was the first game in years that was actually ~mine~.
+b34 [hero act=stand e=happy] Then Ari asked a question nobody in the family had ever ~asked~.
+b35 [ari act=point e=happy] @ari Do you want to play? Not notes. A real game. ~Me~ against ~you~.
+b36 [hero act=stand e=wide] (pause 0.8) Mr Stickman had never played his brother. Not once in ten ~years~.
+# s09 park dawn clear warm | hero x=380 act=sit_floor f=1; ari x=660 act=sit_floor f=-1
+b37 {card 3 AM} They played on the bench with a board made of bottle caps. At three in the morning, Mr Stickman ~won~.
+b38 [ari act=cheer e=happy] Ari laughed so hard he fell off the ~bench~.
+b39 [hero act=cheer e=happy] (pause 1.2) The family still calls Ari the genius. Ari has his own name for his brother. He calls him ~the teacher~.

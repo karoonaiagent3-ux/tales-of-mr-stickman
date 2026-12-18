@@ -1,0 +1,723 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": 540,
+     "act": "stand",
+     "face": 1
+    },
+    "judge": {
+     "x": 860,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "ari": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "crowd"
+     ],
+     "card": "NATIONAL FINAL",
+     "key": "chair",
+     "text": "The national chess final. Two hundred people watching. One empty chair."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "ari": {
+       "x": 540,
+       "to": -80
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "out",
+     "text": "Ari, the boy everyone called a genius, stood up before the first move and walked out."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "judge": {
+       "act": "shrug",
+       "expr": "wide"
+      }
+     },
+     "speaker": "judge",
+     "key": "forfeits",
+     "text": "Ten minutes. If he's not back in ten minutes, he forfeits."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "driver",
+     "text": "Only one person in the building knew where he was going. His older brother, the driver."
+    }
+   ],
+   "mic": 0,
+   "cones": [
+    {
+     "color": "red",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "ari": {
+     "x": 420,
+     "act": "sit_floor",
+     "face": 1,
+     "scale": 1.0
+    },
+    "mom": {
+     "x": 760,
+     "act": "cheer",
+     "face": -1
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "key": "years",
+     "text": "Ten years earlier, Ari beat their grandfather at chess. He was six. Grandpa had been playing for fifty years."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "mom": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "speaker": "mom",
+     "key": "genius",
+     "text": "He's a genius! Did you see that?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "key": "anything",
+     "text": "Mr Stickman was fourteen. He had lost to Grandpa every Sunday for three years. Nobody called him anything."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "mom": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "key": "tournaments",
+     "text": "From that day, the family schedule had one center. Ari's tournaments."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "key": "him",
+     "text": "Somebody had to drive. Somebody had to carry the snacks. That somebody was him."
+    }
+   ],
+   "card": "TEN YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "normal"
+      }
+     },
+     "card": "TOURNAMENTS 300",
+     "text": "Three hundred tournaments. Mr Stickman spent them in parking lots, waiting."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "paper"
+      }
+     },
+     "key": "move",
+     "text": "To pass the time, he started studying the games. Openings. Endgames. Ari's mistakes, move by move."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "hero": "NOTEBOOK 41"
+     },
+     "key": "anyone",
+     "text": "He filled forty-one notebooks. He never showed them to anyone."
+    },
+    {
+     "id": "b13",
+     "key": "them",
+     "text": "He didn't have a gift. He just had a lot of hours and nothing else to do with them."
+    }
+   ],
+   "seed": 51
+  },
+  {
+   "id": "s04",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": 420,
+     "act": "sit_chair",
+     "face": 1,
+     "scale": 1.0
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "ari": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "card": "AGE 12 LOSS",
+     "key": "days",
+     "text": "When Ari was twelve, he lost a big game for the first time. He didn't speak for two days."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "key": "beside",
+     "text": "Mr Stickman slid a page under his door. The losing game, with one move circled and a better line written beside it."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "ari": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "key": "genius",
+     "text": "Ari won the rematch with that exact line. Everyone said it was genius."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "key": "coming",
+     "text": "Ari knew where it came from. They never talked about it. The pages just kept coming."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "ari": {
+     "x": 540,
+     "act": "hug_knees",
+     "face": 1,
+     "expr": "sad"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "x": -60,
+       "to": 380,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "hall",
+     "text": "Now, at the final, Mr Stickman found him exactly where he knew he'd be. The park bench behind the hall."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "wrong",
+     "text": "You have eight minutes. Want to tell me what's wrong?"
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "your",
+     "text": "Everyone thinks I see the whole board in my head. I don't. I see your notes."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "ari": {
+       "act": "cry",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "reader",
+     "text": "For six years, every hard game, I played your notebooks. I'm not a genius. I'm a really good reader."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "talent",
+     "text": "Mr Stickman had spent ten years believing he was the one with no talent."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": -1
+    },
+    "hero": {
+     "x": 360,
+     "act": "sit_floor",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "know",
+     "text": "Tonight's opponent plays an opening we've never seen. There are no notes. I'm going to lose, and everyone will know."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "key": "them",
+     "text": "Mr Stickman looked at his little brother. Then he understood something about both of them."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "you",
+     "text": "You learned every one of those lines faster than I ever could. That part was always you."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "point"
+      }
+     },
+     "speaker": "hero",
+     "key": "me",
+     "text": "And I spent ten thousand hours on a game I never got to play. That part was me. Neither of us did this alone."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "ari": {
+       "act": "sit_up",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "ari",
+     "key": "written",
+     "text": "So what do I do with an opening nobody's written about?"
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "think",
+     "text": "The same thing I did in every parking lot. You think. Slowly. One move at a time."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    },
+    "judge": {
+     "x": 860,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b29",
+     "actors": {
+      "ari": {
+       "to": 480
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "card": "0:43 LEFT",
+     "key": "spare",
+     "text": "Ari walked back in with forty-three seconds to spare."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "ari": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "key": "thinking",
+     "text": "He played slowly. No memorized lines. Just his own thinking."
+    },
+    {
+     "id": "b31",
+     "actors": {
+      "ari": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "card": "MOVE 58",
+     "key": "hours",
+     "text": "He lost. It took fifty-eight moves and four hours."
+    },
+    {
+     "id": "b32",
+     "actors": {
+      "judge": {
+       "act": "cheer",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "key": "clapped",
+     "text": "It was the best game of the whole tournament. The opponent stood up and clapped."
+    }
+   ],
+   "mic": 0
+  },
+  {
+   "id": "s08",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1
+    },
+    "ari": {
+     "x": 640,
+     "act": "stand",
+     "face": -1,
+     "scale": 1.2
+    }
+   },
+   "beats": [
+    {
+     "id": "b33",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ari",
+     "key": "mine",
+     "text": "That was the first game in years that was actually mine."
+    },
+    {
+     "id": "b34",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "key": "asked",
+     "text": "Then Ari asked a question nobody in the family had ever asked."
+    },
+    {
+     "id": "b35",
+     "actors": {
+      "ari": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ari",
+     "key": "Me you",
+     "text": "Do you want to play? Not notes. A real game. Me against you."
+    },
+    {
+     "id": "b36",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.8,
+     "key": "years",
+     "text": "Mr Stickman had never played his brother. Not once in ten years."
+    }
+   ],
+   "seed": 52
+  },
+  {
+   "id": "s09",
+   "location": "park",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_floor",
+     "face": 1
+    },
+    "ari": {
+     "x": 660,
+     "act": "sit_floor",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b37",
+     "card": "3 AM",
+     "key": "won",
+     "text": "They played on the bench with a board made of bottle caps. At three in the morning, Mr Stickman won."
+    },
+    {
+     "id": "b38",
+     "actors": {
+      "ari": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "key": "bench",
+     "text": "Ari laughed so hard he fell off the bench."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "pause": 1.2,
+     "key": "the teacher",
+     "text": "The family still calls Ari the genius. Ari has his own name for his brother. He calls him the teacher."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "ari": {
+   "name": "Ari",
+   "acc": [
+    "hair",
+    "glasses"
+   ],
+   "hair": [
+    40,
+    30,
+    30
+   ],
+   "s": "1.2",
+   "voice": "am_puck"
+  },
+  "mom": {
+   "name": "Mom",
+   "acc": [
+    "ponytail"
+   ],
+   "tint": [
+    255,
+    200,
+    170
+   ],
+   "voice": "af_sarah"
+  },
+  "judge": {
+   "name": "Arbiter",
+   "acc": [
+    "tie"
+   ],
+   "tint": [
+    200,
+    200,
+    220
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0009",
+ "title": "His Little Brother Was a Chess Prodigy. He Was Just the Driver.",
+ "design": "RETRO",
+ "theme": "Discipline vs Talent",
+ "ending_type": "reversal",
+ "premise": "For ten years Mr Stickman drove his genius younger brother to chess tournaments, until the night his brother refuses to play the final.",
+ "hook_question": "Why would a prodigy walk out of the biggest game of his life?",
+ "final_image": "Two brothers on a park bench playing chess with bottle caps, neither of them keeping score.",
+ "synopsis": "Everyone called Ari a genius from the age of six. Mr Stickman was the older brother who drove the car, carried the snacks and quietly studied the games in the parking lot. At the national final, Ari makes a confession that flips what both of them thought talent was.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "discipline vs talent",
+  "chess",
+  "brothers",
+  "family",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "HE QUIT|THE FINAL"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}
