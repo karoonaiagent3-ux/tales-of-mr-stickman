@@ -34,6 +34,10 @@ QUOTE_START = [
 ]
 
 
+NO_COMMAND = "no unambiguous command on the first unquoted line"
+RETRYABLE = {NO_COMMAND}
+
+
 def headers_of(msg):
     return {h["name"].lower(): h["value"] for h in msg.get("payload", {}).get("headers", [])}
 
@@ -153,7 +157,7 @@ def evaluate_reply(msg, batch, state, now, approver, cutoffs, today):
         return out(False, "stale batch (not today's); fresh approval required")
     cmd = parse_command(first_command_line(plain_body(msg)))
     if cmd is None:
-        return out(False, "no unambiguous command on the first unquoted line")
+        return out(False, NO_COMMAND)
     slots = batch["slots"]
     if cmd == "REJECT":
         targets = [s for s, v in slots.items() if v.get("decision") is None]

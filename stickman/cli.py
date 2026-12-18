@@ -284,7 +284,17 @@ def cmd_poll(ctx, day=None, now=None):
     for msg in thread.get("messages", []):
         if msg["id"] == b["email"]["message_id"]:
             continue
+        # a reply ignored only because the parser could not read it is re-read each poll,
+        # so a parser fix can still honour it before the cutoff
+        prev = [x for x in st.get("ignored_replies", []) if x["id"] == msg["id"]]
+        retry = bool(prev) and prev[-1]["reason"] in A.RETRYABLE
+        if retry and msg["id"] in st["processed_messages"]:
+            st["processed_messages"].remove(msg["id"])
         r = A.evaluate_reply(msg, b, st, now, ctx.sec.approver_email, cutoffs, day)
+        if retry and not r["accept"] and r["reason"] == prev[-1]["reason"]:
+            st["processed_messages"].append(msg["id"])
+            results.append(r)
+            continue
         results.append(r)
         if r["accept"]:
             A.apply_decision(st, key, r, now)

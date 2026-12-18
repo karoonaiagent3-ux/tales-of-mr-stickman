@@ -311,3 +311,17 @@ def test_iphone_html_only_reply():
     msg = {"payload": {"mimeType": "text/html", "body": {"data": base64.urlsafe_b64encode(h.encode()).decode()}}}
     assert A.parse_command(A.first_command_line(A.plain_body(msg))) == "ALL"
     assert A.parse_command("\u200e\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u00a01\ufeff") == "1"
+
+
+def test_unreadable_reply_is_reread_after_parser_fix(env, monkeypatch):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "อนุมัติทั้งหมด\n")]
+    real = A.parse_command
+    monkeypatch.setattr(A, "parse_command", lambda line: None)   # simulate the old parser failing
+    poll(ctx, "14:20")
+    poll(ctx, "14:25")
+    st = store.load()
+    assert "R1" in st["processed_messages"] and len(st["ignored_replies"]) == 1
+    monkeypatch.setattr(A, "parse_command", real)                 # parser fixed
+    poll(ctx, "14:30")
+    assert decisions(store) == ("approved", "approved")
