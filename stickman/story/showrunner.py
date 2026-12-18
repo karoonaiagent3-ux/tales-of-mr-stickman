@@ -126,10 +126,18 @@ EXAMPLE:
 
 
 def _gemini_call(api_key, model, prompt, timeout):
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      headers={"x-goog-api-key": api_key, "Content-Type": "application/json"},
-                      json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseMimeType": "application/json", "temperature": 1.0}},
-                      timeout=timeout)
+    gen = {"responseMimeType": "application/json", "temperature": 1.0}
+    if model.startswith("gemini-3"):
+        gen["thinkingConfig"] = {"thinkingLevel": "low"}  # long JSON answers; keep thinking short so it fits the timeout
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    hdr = {"x-goog-api-key": api_key, "Content-Type": "application/json"}
+    try:
+        r = requests.post(url, headers=hdr, json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}, timeout=timeout)
+        if r.status_code == 400 and "thinkingConfig" in gen:
+            gen.pop("thinkingConfig")
+            r = requests.post(url, headers=hdr, json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}, timeout=timeout)
+    except requests.exceptions.Timeout:
+        raise ModelMissing(f"{model}: timed out after {timeout}s")
     if r.status_code == 429:
         raise QuotaError(f"{model}: free-tier quota exhausted")
     if r.status_code == 404:
@@ -147,7 +155,7 @@ class ModelMissing(RuntimeError):
     pass
 
 
-def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=180):
+def gemini_write(api_key, model, theme, ending, recent, episode_id, design, example, timeout=300):
     """one episode from the free Gemini tier. model may be a list (tried in order when a model is missing or
     out of quota). One repair round feeds validation errors back. Raises if nothing valid comes back."""
     models = [model] if isinstance(model, str) else list(model)
@@ -173,6 +181,7 @@ def gemini_write(api_key, model, theme, ending, recent, episode_id, design, exam
             return m
         except (QuotaError, ModelMissing) as e:
             last = e
+            print(f"writer: {e}; trying the next model", flush=True)
             continue
     raise last or RuntimeError("no Gemini model available")
 
