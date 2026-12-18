@@ -35,7 +35,7 @@ b17 [hero act=push e=sad] (sfx thud) Then he unplugged fifty-two weekends, and p
 # s06 hilltop day clear joy | when=now rays=760,900 | theo x=420 act=run f=1 p=kite; hero x=700 act=stand f=-1
 b18 [theo act=run e=happy] (sfx whoosh) {card CRASHES: 4} Before the fair, they took the kite up the hill. It crashed four ~times~.
 b19 [theo act=run e=happy] (sfx whoosh) On the fifth, the wind caught it, and it ~flew~.
-b20 [hero act=hold p=kite e=wide; theo act=talk e=happy] @theo Dad, take it! It's pulling so ~hard~!
+b20 [hero act=hold p=kite e=wide; theo act=talk e=happy p=null] @theo Dad, take it! It's pulling so ~hard~!
 b21 [theo act=point e=happy] @theo Let it out a little! If you hold too tight, it ~falls~.
 b22 [hero act=hold p=kite e=happy] (pause 0.8) He let the string out. The kite climbed. His son was showing him how something ~worked~.
 # s07 classroom day clear warm | when=now | theo x=420 act=stand f=1 p=kite; judge x=760 act=stand f=-1

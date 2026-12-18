@@ -411,7 +411,8 @@
       },
       "theo": {
        "act": "talk",
-       "expr": "happy"
+       "expr": "happy",
+       "prop": null
       }
      },
      "speaker": "theo",

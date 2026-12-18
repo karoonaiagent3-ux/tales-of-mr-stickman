@@ -596,6 +596,7 @@ class Renderer:
     def _endcard(self, o, dt):
         D = self.D
         a = seg(dt, 0.0, 0.6)
+        o.rectangle([0, 0, W, H], fill=(4, 6, 12, int(205 * a)))  # dim the last scene so the end card reads cleanly
         self._text(o, W / 2, 880, "TALES OF MR STICKMAN", 50, D.key, a)
         self._text(o, W / 2, 950, "Simple lines. Complicated lives." if not D.caps_upper else "SIMPLE LINES. COMPLICATED LIVES.", 34, D.txt, a, D.lab_font)
         q = (self.m.get("closing_question") or "").strip()
