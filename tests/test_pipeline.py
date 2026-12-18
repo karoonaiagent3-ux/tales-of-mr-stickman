@@ -299,3 +299,15 @@ def test_refuses_upload_to_wrong_channel(env):
     with pytest.raises(RuntimeError, match="not the Tales of Mr Stickman channel"):
         cli.publish_one(ctx, ep, "E1", "youtube", at("18:58"))
     assert not g.uploads if hasattr(g, "uploads") else True
+
+
+def test_iphone_html_only_reply():
+    import base64
+    h = ('<html class="apple-mail-supports-explicit-dark-mode"><head><meta http-equiv="content-type" '
+         'content="text/html; charset=utf-8"></head><body dir="auto">\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u0e17\u0e31\u0e49\u0e07\u0e2b\u0e21\u0e14'
+         '<br id="lineBreakAtBeginningOfSignature"><div dir="ltr">Sent from my iPhone</div><div dir="ltr"><br>'
+         '<blockquote type="cite">On 18 Dec 2026, at 14:07, x@example.com wrote:<br><br></blockquote></div>'
+         '<blockquote type="cite"><div dir="ltr">\ufeff\r\n<pre>APPROVE 1</pre></div></blockquote></body></html>')
+    msg = {"payload": {"mimeType": "text/html", "body": {"data": base64.urlsafe_b64encode(h.encode()).decode()}}}
+    assert A.parse_command(A.first_command_line(A.plain_body(msg))) == "ALL"
+    assert A.parse_command("\u200e\u0e2d\u0e19\u0e38\u0e21\u0e31\u0e15\u0e34\u00a01\ufeff") == "1"

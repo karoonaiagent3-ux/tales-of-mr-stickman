@@ -11,6 +11,7 @@ A reply is accepted only if ALL of these hold:
 """
 import base64
 import html
+import unicodedata
 import re
 from email.utils import parseaddr
 from datetime import datetime
@@ -60,14 +61,24 @@ def plain_body(msg):
     if htm:
         htm = re.sub(r"(?is)<blockquote.*?</blockquote>", "", htm)
         htm = re.sub(r"(?is)<div class=\"gmail_quote.*", "", htm)
-        htm = re.sub(r"(?i)<br\s*/?>|</p>|</div>", "\n", htm)
+        htm = re.sub(r"(?is)<(head|style|script)\b.*?</\1>", "", htm)
+        htm = re.sub(r"(?i)<br\b[^>]*>|</?(p|div|tr|li|h\d)\b[^>]*>", "\n", htm)
         return html.unescape(re.sub(r"<[^>]+>", "", htm))
     return ""
 
 
+_INVISIBLE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff\u00ad]")
+
+
+def _clean(s):
+    s = unicodedata.normalize("NFC", s)
+    s = _INVISIBLE.sub("", s).replace("\u00a0", " ").replace("\u2028", " ").replace("\u3000", " ")
+    return s.strip()
+
+
 def first_command_line(body):
     for raw in body.replace("\r\n", "\n").split("\n"):
-        line = raw.strip().replace("\u200b", "").replace("\ufeff", "")
+        line = _clean(raw)
         if not line:
             continue
         if line.startswith(">"):
@@ -82,7 +93,7 @@ def first_command_line(body):
 def parse_command(line):
     if line is None:
         return None
-    norm = re.sub(r"\s+", " ", line.strip()).strip(" .!")
+    norm = re.sub(r"\s+", " ", _clean(line)).strip(" .!")
     up = norm.upper()
     return CMD.get(up) or CMD.get(norm)
 
