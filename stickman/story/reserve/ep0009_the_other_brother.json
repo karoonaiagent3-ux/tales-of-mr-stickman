@@ -149,6 +149,29 @@
      },
      "key": "him",
      "text": "Somebody had to drive. Somebody had to carry the snacks. That somebody was him."
+    },
+    {
+     "id": "b09a",
+     "actors": {
+      "mom": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "mom",
+     "key": "compete",
+     "text": "You're so good with him. Ari is lucky to have a big brother who doesn't compete."
+    },
+    {
+     "id": "b09b",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "key": "allowed",
+     "text": "He smiled. He didn't tell her that he wanted to. He just didn't think he was allowed."
     }
    ],
    "card": "TEN YEARS EARLIER"
@@ -208,6 +231,17 @@
      "id": "b13",
      "key": "them",
      "text": "He didn't have a gift. He just had a lot of hours and nothing else to do with them."
+    },
+    {
+     "id": "b13a",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "won",
+     "text": "Some nights he played whole tournaments in his head, against the same boys his brother beat. In his head, he sometimes won."
     }
    ],
    "seed": 51
@@ -360,6 +394,18 @@
      ],
      "key": "talent",
      "text": "Mr Stickman had spent ten years believing he was the one with no talent."
+    },
+    {
+     "id": "b22a",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "so",
+     "text": "Every trophy on my shelf has your handwriting inside it. I just never said so."
     }
    ]
   },
@@ -524,6 +570,29 @@
      ],
      "key": "clapped",
      "text": "It was the best game of the whole tournament. The opponent stood up and clapped."
+    },
+    {
+     "id": "b32a",
+     "actors": {
+      "judge": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "judge",
+     "key": "years",
+     "text": "Fifty-eight moves of original chess. I haven't seen a final like that in twenty years."
+    },
+    {
+     "id": "b32b",
+     "actors": {
+      "ari": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "key": "crying",
+     "text": "Ari didn't look at the trophy table. He looked at the back of the hall, at the one person who was crying."
     }
    ],
    "mic": 0

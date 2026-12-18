@@ -20,11 +20,14 @@ b06 [mom act=cheer e=happy] @mom He's a ~genius~! Did you see that?
 b07 [hero act=stand e=normal] Mr Stickman was fourteen. He had lost to Grandpa every Sunday for three years. Nobody called him ~anything~.
 b08 [mom act=point e=happy] From that day, the family schedule had one center. Ari's ~tournaments~.
 b09 [hero act=shrug e=normal] Somebody had to drive. Somebody had to carry the snacks. That somebody was ~him~.
+b09a [mom act=talk e=happy] @mom You're so good with him. Ari is lucky to have a big brother who doesn't ~compete~.
+b09b [hero act=stand e=sad] He smiled. He didn't tell her that he wanted to. He just didn't think he was ~allowed~.
 # s03 street night clear neutral | seed=51 | hero x=540 act=sit_floor f=1 p=book
 b10 [hero act=sit_floor e=normal] {card TOURNAMENTS 300} Three hundred tournaments. Mr Stickman spent them in parking lots, waiting.
 b11 [hero act=write p=paper] To pass the time, he started studying the games. Openings. Endgames. Ari's mistakes, move by ~move~.
 b12 [hero act=think e=normal] {lab hero=NOTEBOOK 41} He filled forty-one notebooks. He never showed them to ~anyone~.
 b13 He didn't have a gift. He just had a lot of hours and nothing else to do with ~them~.
+b13a [hero act=think e=sad] Some nights he played whole tournaments in his head, against the same boys his brother beat. In his head, he sometimes ~won~.
 # s04 studio day clear tense | ari x=420 act=sit_chair f=1 s=1.0; hero x=760 act=stand f=-1
 b14 [ari act=slump e=sad] {card AGE 12 LOSS} When Ari was twelve, he lost a big game for the first time. He didn't speak for two ~days~.
 b15 [hero act=hold p=paper e=normal] Mr Stickman slid a page under his door. The losing game, with one move circled and a better line written ~beside~ it.
@@ -36,6 +39,7 @@ b19 [hero act=sit_floor e=normal] @hero You have eight minutes. Want to tell me 
 b20 [ari act=talk e=sad] @ari Everyone thinks I see the whole board in my head. I don't. I see ~your~ notes.
 b21 [ari act=cry e=sad] @ari For six years, every hard game, I played your notebooks. I'm not a genius. I'm a really good ~reader~.
 b22 [hero act=stand e=wide] (sfx heartbeat) Mr Stickman had spent ten years believing he was the one with no ~talent~.
+b22a [ari act=talk e=sad] @ari Every trophy on my shelf has your handwriting inside it. I just never said ~so~.
 # s06 park night clear tense | ari x=540 act=sit_floor f=-1; hero x=360 act=sit_floor f=1
 b23 [ari act=talk e=sad] @ari Tonight's opponent plays an opening we've never seen. There are no notes. I'm going to lose, and everyone will ~know~.
 b24 [hero act=think e=normal] Mr Stickman looked at his little brother. Then he understood something about both of ~them~.
@@ -48,6 +52,8 @@ b29 [ari to=480] (sfx door) {card 0:43 LEFT} Ari walked back in with forty-three
 b30 [ari act=sit_chair e=normal] He played slowly. No memorized lines. Just his own ~thinking~.
 b31 [ari act=think e=sad] {card MOVE 58} He lost. It took fifty-eight moves and four ~hours~.
 b32 [judge act=cheer e=wide] (sfx applause) It was the best game of the whole tournament. The opponent stood up and ~clapped~.
+b32a [judge act=talk e=happy] @judge Fifty-eight moves of original chess. I haven't seen a final like that in twenty ~years~.
+b32b [ari act=stand e=happy] Ari didn't look at the trophy table. He looked at the back of the hall, at the one person who was ~crying~.
 # s08 street night clear warm | seed=52 | hero x=420 act=stand f=1; ari x=640 act=stand f=-1 s=1.2
 b33 [ari act=talk e=happy] @ari That was the first game in years that was actually ~mine~.
 b34 [hero act=stand e=happy] Then Ari asked a question nobody in the family had ever ~asked~.
