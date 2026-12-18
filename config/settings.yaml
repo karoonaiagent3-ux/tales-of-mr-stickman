@@ -28,9 +28,9 @@ publishing:
   # Public channel handles from the owner. Setup verifies that the authorized IDs match these before go-live.
   expected_youtube_handle: "@TalesOfMrStickman"
   expected_facebook_page_url: "https://www.facebook.com/TalesOfMrStickman/"
-  # api_upload false: YouTube locks API uploads from unaudited projects to private, so the owner uploads in Studio
-  # until the YouTube API compliance audit passes. Set true after the audit.
-  youtube: {enabled: true, api_upload: false, category_id: "1", made_for_kids: false, synthetic_disclosure: true}
+  # api_upload: YouTube lifted the private lock on uploads from unaudited API projects on 2026-11-02
+  # (Data API revision history). Set false to fall back to manual Studio uploads.
+  youtube: {enabled: true, api_upload: true, category_id: "1", made_for_kids: false, synthetic_disclosure: true}
   facebook: {enabled: true, graph_version: "v25.0", path: page_video}
 storage:
   provider: google_drive         # private, within the sender account's free 15 GB
