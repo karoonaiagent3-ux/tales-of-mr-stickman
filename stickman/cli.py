@@ -323,8 +323,13 @@ def schedule_approved(ctx, day, now):
             if not ctx.S["publishing"][platform]["enabled"]:
                 continue
             k = post_key(v["episode_id"], platform)
-            if st["posts"].get(k, {}).get("state") in ACTIVE_POST_STATES | {"held", "dry_run"}:
+            prev = st["posts"].get(k, {}).get("state")
+            if prev in ACTIVE_POST_STATES | {"held"} or (prev == "dry_run" and not live):
                 continue
+            if live and platform == "youtube" and not ctx.S["publishing"]["youtube"].get("api_upload", True):
+                continue  # API uploads from an unaudited project are locked private; the owner uploads in Studio
+            if live and platform == "facebook" and not ctx.sec.fb_page_token:
+                log("facebook not connected yet (no page token); waiting"); continue
             if platform == "facebook" and now > fbc[slot]:
                 st["posts"][k] = {"state": "held", "reason": f"approved after Facebook cutoff {fbc[slot]:%H:%M}"}
                 st = ctx.st().save(st); continue
@@ -538,6 +543,28 @@ def cmd_health(ctx):
     return rep
 
 
+def cmd_kit(ctx, day=None):
+    """share today's approved upload files (thumbnail, captions, metadata) privately with the approver,
+    for a manual YouTube Studio upload. Logs no ids or links."""
+    day = day or C.bkk_today()
+    st = ctx.st().load()
+    b = st["batches"].get(day.isoformat()) or {}
+    n = 0
+    for slot, v in (b.get("slots") or {}).items():
+        if v.get("decision") != "approved":
+            continue
+        ep = st["episodes"][v["episode_id"]]
+        for name in ("episode.mp4", "thumb_16x9.jpg", "captions.en.srt", "metadata.json"):
+            fid = ep["drive"].get(name)
+            if fid:
+                try:
+                    ctx.g.drive_share_reader(fid, ctx.sec.approver_email); n += 1
+                except Exception as e:
+                    log(f"share failed for slot {slot} {name}: {type(e).__name__}")
+    log(f"shared {n} files with the approver")
+    return n
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd")
@@ -545,7 +572,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
-          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health}
+          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)

@@ -24,11 +24,13 @@ retention:
   max_private_media_hours: 48
   history_days: 60
 publishing:
-  live_enabled: false            # stays false until owner-approved live tests pass (see docs/SETUP.md)
+  live_enabled: true             # owner asked for live posting on 2026-12-18; still also needs repo variable STICKMAN_LIVE=1
   # Public channel handles from the owner. Setup verifies that the authorized IDs match these before go-live.
   expected_youtube_handle: "@TalesOfMrStickman"
   expected_facebook_page_url: "https://www.facebook.com/TalesOfMrStickman/"
-  youtube: {enabled: true, category_id: "1", made_for_kids: false, synthetic_disclosure: true}
+  # api_upload false: YouTube locks API uploads from unaudited projects to private, so the owner uploads in Studio
+  # until the YouTube API compliance audit passes. Set true after the audit.
+  youtube: {enabled: true, api_upload: false, category_id: "1", made_for_kids: false, synthetic_disclosure: true}
   facebook: {enabled: true, graph_version: "v25.0", path: page_video}
 storage:
   provider: google_drive         # private, within the sender account's free 15 GB

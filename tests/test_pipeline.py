@@ -109,6 +109,7 @@ def env(tmp_path, monkeypatch):
     monkeypatch.setenv("STICKMAN_STATE_FILE", str(tmp_path / "state.json"))
     s = copy.deepcopy(cli.S)
     s["publishing"]["live_enabled"] = True
+    s["publishing"]["youtube"]["api_upload"] = True
     monkeypatch.setenv("STICKMAN_LIVE", "1")
     sec = C.Secrets(None, None, None, "PAGE", "PTOK", None, None, "UC_TALES", APPROVER, "sender@gmail.com", None)
     g, fb = FakeGoogle(), FakeFB()
@@ -325,3 +326,15 @@ def test_unreadable_reply_is_reread_after_parser_fix(env, monkeypatch):
     monkeypatch.setattr(A, "parse_command", real)                 # parser fixed
     poll(ctx, "14:30")
     assert decisions(store) == ("approved", "approved")
+
+
+def test_dry_run_then_live_and_manual_youtube(env, monkeypatch):
+    ctx, g, fb, store = env
+    g.thread = [reply("R1", "APPROVE")]
+    monkeypatch.setenv("STICKMAN_LIVE", "0")
+    poll(ctx, "14:20")
+    assert not fb.uploads and not g.yt_uploads
+    monkeypatch.setenv("STICKMAN_LIVE", "1")
+    ctx.S["publishing"]["youtube"]["api_upload"] = False
+    poll(ctx, "14:30")
+    assert len(fb.uploads) == 2 and not g.yt_uploads
