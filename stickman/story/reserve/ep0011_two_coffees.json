@@ -1,0 +1,860 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "cup"
+    },
+    "barista": {
+     "x": 820,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "ding"
+     ],
+     "key": "hot",
+     "text": "Every morning at seven fifteen, Mr Stickman ordered two coffees. One black. One oat milk, extra hot."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "card": "DAY 63",
+     "key": "cold",
+     "text": "He drank the black one. The oat milk sat across from him until it went cold."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "barista": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "key": "asked",
+     "text": "On day sixty-three, Sam the barista finally asked."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "barista": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "barista",
+     "key": "for",
+     "text": "I have to know. Who's the second coffee for?"
+    },
+    {
+     "id": "b05",
+     "pause": 1.0,
+     "key": "answered",
+     "text": "Mr Stickman looked at the empty chair for a long time before he answered."
+    },
+    {
+     "id": "b05a",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "coming",
+     "text": "It's for my best friend. She's not coming."
+    },
+    {
+     "id": "b05b",
+     "actors": {
+      "barista": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "barista",
+     "key": "okay",
+     "text": "Oh no. Is she okay?"
+    },
+    {
+     "id": "b05c",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "Melbourne problem",
+     "text": "She's fine. She's in Melbourne. That's sort of the problem."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 360,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "cup"
+    },
+    "nora": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "key": "sketchbook",
+     "text": "Eleven years earlier, he spilled a black coffee on a stranger's sketchbook."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "nora": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "speaker": "nora",
+     "key": "work",
+     "text": "That was four hours of work."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "drink",
+     "text": "I'll buy you a new one. And a coffee. What do you drink?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "nora": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nora",
+     "key": "week",
+     "text": "Oat milk. Extra hot. And you're buying for a week."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "nora": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "key": "years",
+     "text": "The week turned into a month. The month turned into eleven years."
+    },
+    {
+     "id": "b11",
+     "key": "table",
+     "text": "They met before work every single day. Breakups, promotions, two funerals, one terrible haircut. All of it happened at this table."
+    },
+    {
+     "id": "b11a",
+     "actors": {
+      "nora": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nora",
+     "key": "buying",
+     "text": "Same table tomorrow. If you're late, you're buying."
+    },
+    {
+     "id": "b11b",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "key": "coffees",
+     "text": "He was late about four hundred times. He bought every single one of those coffees and never minded once."
+    }
+   ],
+   "card": "ELEVEN YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "cafe",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "nora": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "nora": {
+       "act": "hold",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "rain"
+     ],
+     "key": "sketchbook",
+     "text": "Then one evening, Nora brought a letter instead of a sketchbook."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "nora": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "nora",
+     "key": "yes",
+     "text": "It's the studio in Melbourne. The one I've wanted since art school. They said yes."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "away",
+     "text": "Melbourne. Eleven hours ahead. Nine thousand kilometers away."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "have to",
+     "text": "That's amazing. You have to go. You have to."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "key": "hour",
+     "text": "He meant every word. He also went home and sat in the dark for an hour."
+    },
+    {
+     "id": "b16a",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "no",
+     "text": "He was happy for her. He was also selfish enough to wish, just for one night, that they had said no."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "station",
+   "time": "day",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 360,
+     "act": "stand",
+     "face": 1
+    },
+    "nora": {
+     "x": 640,
+     "act": "stand",
+     "face": -1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "nora": {
+       "act": "hug",
+       "expr": "sad"
+      },
+      "hero": {
+       "act": "hug"
+      }
+     },
+     "sfx": [
+      "train"
+     ],
+     "key": "time",
+     "text": "At the airport train, they hugged for a long time."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "nora": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nora",
+     "key": "changes",
+     "text": "We'll call every day. Same time. Nothing changes."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "changes",
+     "text": "Nothing changes."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "nora": {
+       "x": 640,
+       "to": 1150
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "true",
+     "text": "They both knew that wasn't true."
+    },
+    {
+     "id": "b20a",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "key": "stops",
+     "text": "He stood on the platform after the train was gone, the way you stand in a room after the music stops."
+    }
+   ],
+   "train": true
+  },
+  {
+   "id": "s05",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "happy"
+      }
+     },
+     "card": "CALLS 7 PER WEEK",
+     "key": "evening",
+     "text": "At first, they called every day. His morning was her evening."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "normal"
+      }
+     },
+     "card": "CALLS 3 PER WEEK",
+     "bar": 0.4,
+     "key": "work",
+     "text": "Then she got busy. New city, new friends, new work."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "sad"
+      }
+     },
+     "card": "CALLS 1 PER WEEK",
+     "bar": 0.15,
+     "key": "two",
+     "text": "Then the calls got shorter. Then she missed one. Then two."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "it",
+     "text": "Nobody did anything wrong. The world just kept turning, and they were on different sides of it."
+    },
+    {
+     "id": "b25",
+     "pause": 0.8,
+     "key": "back",
+     "text": "So every morning he ordered two coffees. As if the table could hold the friendship in place until she came back."
+    },
+    {
+     "id": "b25a",
+     "actors": {
+      "barista": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "key": "foam",
+     "text": "Sam had watched it happen for two months. The same man, the same two cups, the same untouched foam."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "cup"
+    },
+    "barista": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "ordering",
+     "text": "She moved away. I guess I didn't know how to stop ordering for her."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "barista": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "key": "days",
+     "text": "Sam sat down in Nora's chair. Nobody had sat there in sixty-three days."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "barista": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "barista",
+     "key": "night",
+     "text": "My brother moved to Canada. For a year I kept his bike in my hallway. I tripped over it every night."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "barista": {
+       "act": "shrug",
+       "expr": "sad"
+      }
+     },
+     "speaker": "barista",
+     "key": "something",
+     "text": "He was never coming back for the bike. I just liked tripping over something of his."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "bike",
+     "text": "Mr Stickman looked at the cold oat milk. It was a very expensive bike."
+    },
+    {
+     "id": "b30a",
+     "actors": {
+      "barista": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "barista",
+     "key": "Sundays polite",
+     "text": "You know what fixed it? I stopped keeping his bike. I started calling him on Sundays. Real calls. Not polite ones."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b31",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "normal"
+      }
+     },
+     "key": "her",
+     "text": "That night he did the math. When it was seven fifteen in the morning for him, it was six fifteen in the evening for her."
+    },
+    {
+     "id": "b32",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "COFFEE AT 7:15?",
+        "YOUR SUNSET, MY SUNRISE"
+       ]
+      }
+     ],
+     "key": "one line",
+     "text": "He didn't send a long message. Just one line."
+    },
+    {
+     "id": "b33",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.2,
+     "key": "night",
+     "text": "No answer came that night."
+    },
+    {
+     "id": "b33a",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "fine it",
+     "text": "He told himself she was busy. He told himself it was fine. He mostly believed it."
+    }
+   ],
+   "seed": 9
+  },
+  {
+   "id": "s08",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "cup"
+    },
+    "barista": {
+     "x": 820,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b34",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "card": "DAY 64",
+     "key": "shoe",
+     "text": "The next morning, he ordered one coffee. Black. Just one. It felt strange, like walking with one shoe."
+    },
+    {
+     "id": "b35",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "chime"
+     ],
+     "key": "buzzed",
+     "text": "At seven fifteen exactly, his phone buzzed."
+    },
+    {
+     "id": "b36",
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "NORA: SUNSET FROM MY BALCONY",
+        "SAME TIME TOMORROW?"
+       ]
+      }
+     ],
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "happy"
+      }
+     },
+     "key": "words",
+     "text": "It was a photo of a sunset over a city he had never seen. Under it, two words. Same time."
+    },
+    {
+     "id": "b37",
+     "actors": {
+      "barista": {
+       "act": "wave",
+       "expr": "happy"
+      }
+     },
+     "key": "house",
+     "text": "Sam saw him smile and didn't ask. He just slid over a cookie, on the house."
+    },
+    {
+     "id": "b37a",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "happy"
+      }
+     },
+     "key": "him seat",
+     "text": "He typed back a photo of his black coffee and the empty chair across from him. Saving your seat."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b38",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "key": "all",
+     "text": "They don't talk every day anymore. Some weeks they barely talk at all."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "happy"
+      }
+     },
+     "key": "sunrise",
+     "text": "But every so often, at seven fifteen, a sunset arrives with his sunrise."
+    },
+    {
+     "id": "b40",
+     "pause": 1.2,
+     "key": "them",
+     "text": "The table still has two chairs. He doesn't order for the empty one now. He has learned that missing someone is not the same as losing them."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "nora": {
+   "name": "Nora",
+   "acc": [
+    "ponytail",
+    "glasses"
+   ],
+   "hair": [
+    120,
+    70,
+    40
+   ],
+   "tint": [
+    255,
+    210,
+    170
+   ],
+   "voice": "af_sarah"
+  },
+  "barista": {
+   "name": "Sam",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ],
+   "voice": "am_eric"
+  }
+ },
+ "episode_id": "TMS-0011",
+ "title": "He Kept Ordering Two Coffees After She Moved Away",
+ "design": "NIGHT",
+ "theme": "Friendship",
+ "ending_type": "quiet loss",
+ "premise": "After his best friend moves across the world, Mr Stickman keeps ordering her coffee every morning at their café, until the barista finally asks who it is for.",
+ "hook_question": "Who is the second coffee for, if nobody ever comes to drink it?",
+ "final_image": "One coffee cup steaming on an empty table beside a phone showing a sunrise photo from far away.",
+ "synopsis": "For eleven years, Mr Stickman and Nora met at the same café before work. When Nora takes a job across the world, he keeps their routine alive one cold cup at a time, until a barista and a time zone teach him that some friendships change shape instead of ending.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "moving away",
+  "long distance",
+  "coffee",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "TWO COFFEES.|ONE PERSON."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}

@@ -1,0 +1,60 @@
+@ep TMS-0016 | She Could Draw Anything. He Drew Every Single Day. | RETRO | Discipline vs Talent | bittersweet realization
+premise: In art school, a gifted student never practices and a slow one draws every day; twelve years later, only one of them still draws, and it isn't who anyone expected.
+hook: Why is the most talented artist in class asking the worst one for help, twelve years later?
+final: Two sketchbooks open on a park bench, one full and worn, one with a single new line on the first page.
+synopsis: Talia could draw anything on her first try. Mr Stickman needed a hundred tries for a hand that still looked like a glove. Twelve years after art school, a chance meeting at a children's art class shows them both what talent and practice each cost.
+tags: stickman, animated story, discipline vs talent, art, drawing, practice, short film
+thumb: b02 | SHE HAD TALENT.|HE HAD TIME.
+cast hero: Mr Stickman; acc=scarf,beanie; cap=46,92,255; voice=am_michael
+cast talia: Talia; acc=hair,headband; hair=30,30,30; tint=255,200,150; voice=af_nicole
+cast prof: Professor Ode; acc=glasses,tie; tint=210,210,210; voice=am_onyx
+cast kid: Mo; acc=cap; cap=200,60,70; scale=1.0; voice=am_puck
+# s01 classroom day clear tense | hero x=760 act=stand f=-1 p=brush; talia x=-60 act=stand f=1
+b01 [talia to=360] (sfx door) A children's art class on a Saturday morning. The teacher looked up from the ~easels~.
+b02 [hero act=stand e=wide] {card 12 YEARS LATER} The woman in the doorway was the most talented artist he had ever ~known~.
+b03 [talia act=talk e=sad] @talia Hi. I saw your name on the poster. I haven't drawn anything in eight years. Can you teach ~me~?
+b04 (pause 1.0) Twelve years ago, he would have laughed at the idea of her asking him for ~anything~.
+# s02 studio day clear neutral | card=ART_SCHOOL | prof x=900 act=stand f=-1; talia x=360 act=stand f=1 p=brush; hero x=620 act=stand f=1 p=brush
+b05 They met on the first day of art school. Professor Ode asked everyone to draw their own ~hand~.
+b06 [talia act=hold e=happy] {lab talia=10 MINUTES} Talia finished in ten minutes. It looked like it might ~move~.
+b07 [hero act=hold e=sad] {lab hero=2 HOURS} Mr Stickman took two hours. His hand looked like a ~glove~. A glove full of ~sausages~.
+b08 [prof act=point e=happy] @prof Miss Talia, you have a gift. Mr Stickman, you have a lot of ~erasers~.
+b09 [talia act=talk e=happy; hero act=shrug e=happy] The whole class laughed. Mr Stickman laughed ~too~. Then he went home and drew his hand again. And ~again~.
+# s03 bedroom night clear quiet | hero x=540 act=sit_chair f=1 p=pen
+b10 [hero act=write e=normal] {card DRAWING 1 / DAY 1} He made himself a rule. One drawing every day. No matter ~what~.
+b11 [hero act=write e=normal] {card DAY 100|bar=0.2} On day one hundred, the hand looked a little less like a ~glove~.
+b12 [hero act=write e=happy] {card DAY 365|bar=0.5} On day three hundred and sixty-five, Professor Ode stopped at his desk for the first time and said ~hmm~.
+b13 (pause 0.6) It wasn't praise. But it was the best hmm he had ever ~heard~.
+# s04 studio day clear tense | talia x=360 act=stand f=1 p=brush; hero x=700 act=write f=-1 p=pen
+b14 [talia act=talk e=happy] Talia barely practiced. She didn't need to. She arrived late, drew something brilliant, and left ~early~.
+b15 [talia act=talk e=happy] @talia Why do you work so hard? It's ~art~. It's supposed to be ~fun~.
+b16 [hero act=talk e=normal] @hero It's fun for you because you're good at it. I'm still trying to get ~there~.
+b17 [talia act=think e=normal] She shrugged. But one thing bothered her. Everything had always been easy. She had no idea what she'd do the day it ~wasn't~.
+# s05 office day clear sad | talia x=540 act=type f=1
+b18 [talia act=type e=sad] After graduation, Talia got a job at a big design company. The pay was good. The work was ~logos~.
+b19 [talia act=type e=sad] {card WEEK 40|bar=0.3} She was told to make things smaller, bluer, more like the competitor's. She was good at it. She was ~bored~.
+b20 [talia act=slump e=sad] One evening she opened her old sketchbook and drew a hand. It looked like a ~glove~.
+b21 (pause 1.0) Her talent hadn't gone anywhere. She had just stopped visiting it. And it had stopped waiting for ~her~.
+b22 [talia act=hug_knees e=closed] She closed the sketchbook. She didn't open it again for eight ~years~.
+# s06 apartment night clear warm | hero x=540 act=sit_chair f=1 p=pen
+b23 [hero act=write e=normal] {card DAY 4,380} Mr Stickman never became famous. He worked at a bookshop. He kept ~drawing~.
+b24 [hero act=write e=happy] Every day. On the bus. On lunch breaks. On receipts when he forgot his ~notebook~.
+b25 [hero act=hold e=happy] He started teaching kids on Saturdays. He told them the same thing every ~week~.
+b26 [hero act=talk e=happy] @hero You don't have to be good. You just have to come ~back~.
+# s07 classroom day clear warm | hero x=700 act=stand f=-1 p=brush; talia x=360 act=sit_chair f=1 p=pen; kid x=540 act=sit_chair f=1
+b27 [talia act=sit_chair e=sad] So Talia sat at a tiny desk between seven-year-olds and tried to draw her own ~hand~.
+b28 [talia act=write e=wide] (sfx paper) It took her an hour. It looked like a ~glove~.
+b29 [kid act=point e=happy] @kid Mine looks like a glove too. Teacher says that's how everybody ~starts~.
+b30 [talia act=slump e=sad] @talia I didn't start like this. I started brilliant. And somehow I ended ~here~.
+b31 [hero act=talk e=normal] @hero You didn't lose it. You just haven't come back in a while. Talent is a guest. Practice is the ~house~.
+# s08 park day clear quiet | hero x=380 act=sit_chair f=1 p=book; talia x=680 act=sit_chair f=-1 p=book
+b32 [hero act=hold e=normal] After class, they sat on a bench in the park. He showed her his old ~sketchbooks~.
+b33 [talia act=hold e=wide] Twelve years of hands. Thousands of them. The first ones were terrible. The last ones were ~beautiful~.
+b34 [talia act=talk e=sad] @talia You're better than me now. You know that, ~right~?
+b35 [hero act=talk e=sad] @hero I'm not better. I just never ~stopped~. You gave me a reason not to ~quit~. Every time I wanted to stop, I thought about how easy it was for you.
+b36 [talia act=think e=sad] (pause 1.2) She had spent twelve years thinking her gift was a head start. It had turned out to be a reason never to ~run~.
+# s09 park day clear hope | seed=31 | hero x=400 act=sit_chair f=1 p=book; talia x=660 act=write f=-1 p=book
+b37 [talia act=write e=normal] (sfx paper) She opened a new sketchbook and drew one ~line~. Then another.
+b38 [hero act=sit_chair e=happy] It wasn't brilliant. It was a beginning. It was the first thing she had made for herself in eight ~years~.
+b39 [talia act=write e=happy] She comes to the Saturday class every week now, sitting next to the seven-year-olds. Her hands still look a bit like ~gloves~.
+b40 (pause 1.0) He always thought she won the moment she was born with the gift. Now he knows talent only decides how fast you start. Coming back decides whether you ~finish~.

@@ -1,0 +1,70 @@
+@ep TMS-0011 | He Kept Ordering Two Coffees After She Moved Away | NIGHT | Friendship | quiet loss
+premise: After his best friend moves across the world, Mr Stickman keeps ordering her coffee every morning at their café, until the barista finally asks who it is for.
+hook: Who is the second coffee for, if nobody ever comes to drink it?
+final: One coffee cup steaming on an empty table beside a phone showing a sunrise photo from far away.
+synopsis: For eleven years, Mr Stickman and Nora met at the same café before work. When Nora takes a job across the world, he keeps their routine alive one cold cup at a time, until a barista and a time zone teach him that some friendships change shape instead of ending.
+tags: stickman, animated story, friendship, moving away, long distance, coffee, short film
+thumb: b02 | TWO COFFEES.|ONE PERSON.
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast nora: Nora; acc=ponytail,glasses; hair=120,70,40; tint=255,210,170; voice=af_sarah
+cast barista: Sam; acc=cap; cap=200,60,70; voice=am_eric
+# s01 cafe day clear quiet | hero x=380 act=sit_chair f=1 p=cup; barista x=820 act=stand f=-1
+b01 [hero act=sit_chair e=normal] (sfx ding) Every morning at seven fifteen, Mr Stickman ordered two coffees. One black. One oat milk, extra ~hot~.
+b02 [hero act=sit_chair e=sad] {card DAY 63} He drank the black one. The oat milk sat across from him until it went ~cold~.
+b03 [barista act=think e=normal] On day sixty-three, Sam the barista finally ~asked~.
+b04 [barista act=talk e=normal] @barista I have to know. Who's the second coffee ~for~?
+b05 (pause 1.0) Mr Stickman looked at the empty chair for a long time before he ~answered~.
+b05a [hero act=talk e=sad] @hero It's for my best friend. She's not ~coming~.
+b05b [barista act=talk e=wide] @barista Oh no. Is she ~okay~?
+b05c [hero act=talk e=normal] @hero She's fine. She's in ~Melbourne~. That's sort of the ~problem~.
+# s02 cafe day clear warm | card=ELEVEN_YEARS_EARLIER | hero x=360 act=sit_chair f=1 p=cup; nora x=700 act=sit_chair f=-1 p=cup
+b06 Eleven years earlier, he spilled a black coffee on a stranger's ~sketchbook~.
+b07 [nora act=talk e=angry] @nora That was four hours of ~work~.
+b08 [hero act=talk e=wide] @hero I'll buy you a new one. And a coffee. What do you ~drink~?
+b09 [nora act=talk e=happy] @nora Oat milk. Extra hot. And you're buying for a ~week~.
+b10 [nora act=cheer e=happy; hero act=talk e=happy] The week turned into a month. The month turned into eleven ~years~.
+b11 They met before work every single day. Breakups, promotions, two funerals, one terrible haircut. All of it happened at this ~table~.
+b11a [nora act=point e=happy] @nora Same table tomorrow. If you're late, you're ~buying~.
+b11b [hero act=talk e=happy] He was late about four hundred times. He bought every single one of those ~coffees~ and never minded once.
+# s03 cafe night rain sad | hero x=380 act=sit_chair f=1; nora x=700 act=sit_chair f=-1 p=letter
+b12 [nora act=hold e=sad] (sfx rain) Then one evening, Nora brought a letter instead of a ~sketchbook~.
+b13 [nora act=talk e=sad] @nora It's the studio in Melbourne. The one I've wanted since art school. They said ~yes~.
+b14 [hero act=sit_chair e=wide] (sfx heartbeat) Melbourne. Eleven hours ahead. Nine thousand kilometers ~away~.
+b15 [hero act=talk e=happy] @hero That's amazing. You have to go. You ~have to~.
+b16 [hero act=slump e=sad] (pause 0.8) He meant every word. He also went home and sat in the dark for an ~hour~.
+b16a [hero act=think e=sad] He was happy for her. He was also selfish enough to wish, just for one night, that they had said ~no~.
+# s04 station day clear sad | train=1 | hero x=360 act=stand f=1; nora x=640 act=stand f=-1 p=bag
+b17 [nora act=hug e=sad; hero act=hug] (sfx train) At the airport train, they hugged for a long ~time~.
+b18 [nora act=talk e=happy] @nora We'll call every day. Same time. Nothing ~changes~.
+b19 [hero act=talk e=happy] @hero Nothing ~changes~.
+b20 [nora x=640 to=1150] (sfx whoosh) They both knew that wasn't ~true~.
+b20a [hero act=stand e=sad] He stood on the platform after the train was gone, the way you stand in a room after the music ~stops~.
+# s05 apartment night clear quiet | hero x=540 act=sit_chair f=1 p=phone
+b21 [hero act=phone e=happy] {card CALLS 7 PER WEEK} At first, they called every day. His morning was her ~evening~.
+b22 [hero act=phone e=normal] {card CALLS 3 PER WEEK|bar=0.4} Then she got busy. New city, new friends, new ~work~.
+b23 [hero act=phone e=sad] {card CALLS 1 PER WEEK|bar=0.15} Then the calls got shorter. Then she missed one. Then ~two~.
+b24 [hero act=think e=sad] Nobody did anything wrong. The world just kept turning, and they were on different sides of ~it~.
+b25 (pause 0.8) So every morning he ordered two coffees. As if the table could hold the friendship in place until she came ~back~.
+b25a [barista act=think e=normal] Sam had watched it happen for two months. The same man, the same two cups, the same untouched ~foam~.
+# s06 cafe day clear quiet | hero x=380 act=sit_chair f=1 p=cup; barista x=700 act=sit_chair f=-1
+b26 [hero act=talk e=sad] @hero She moved away. I guess I didn't know how to stop ~ordering~ for her.
+b27 [barista act=sit_chair e=normal] Sam sat down in Nora's chair. Nobody had sat there in sixty-three ~days~.
+b28 [barista act=talk e=normal] @barista My brother moved to Canada. For a year I kept his bike in my hallway. I tripped over it every ~night~.
+b29 [barista act=shrug e=sad] @barista He was never coming back for the bike. I just liked tripping over ~something~ of his.
+b30 [hero act=think e=sad] (pause 1.0) Mr Stickman looked at the cold oat milk. It was a very expensive ~bike~.
+b30a [barista act=talk e=happy] @barista You know what fixed it? I stopped keeping his bike. I started calling him on ~Sundays~. Real calls. Not ~polite~ ones.
+# s07 rooftop night clear quiet | seed=9 | hero x=540 act=stand f=1 p=phone
+b31 [hero act=phone e=normal] That night he did the math. When it was seven fifteen in the morning for him, it was six fifteen in the evening for ~her~.
+b32 [hero act=type e=normal] {popup hot=1: COFFEE AT 7:15? / YOUR SUNSET, MY SUNRISE} He didn't send a long message. Just ~one line~.
+b33 [hero act=stand e=normal] (pause 1.2) No answer came that ~night~.
+b33a [hero act=think e=sad] He told himself she was busy. He told himself it was ~fine~. He mostly believed ~it~.
+# s08 cafe day clear warm | hero x=380 act=sit_chair f=1 p=cup; barista x=820 act=stand f=-1
+b34 [hero act=sit_chair e=normal] {card DAY 64} The next morning, he ordered one coffee. Black. Just one. It felt strange, like walking with one ~shoe~.
+b35 [hero act=phone p=phone e=wide] (sfx chime) At seven fifteen exactly, his phone ~buzzed~.
+b36 {popup hot=2: NORA: SUNSET FROM MY BALCONY / SAME TIME TOMORROW?} [hero act=phone e=happy] It was a photo of a sunset over a city he had never seen. Under it, two ~words~. Same time.
+b37 [barista act=wave e=happy] Sam saw him smile and didn't ask. He just slid over a cookie, on the ~house~.
+b37a [hero act=type e=happy] He typed back a photo of his black coffee and the empty chair across from ~him~. Saving your ~seat~.
+# s09 cafe day clear quiet | hero x=420 act=sit_chair f=1 p=phone
+b38 [hero act=sit_chair e=normal] They don't talk every day anymore. Some weeks they barely talk at ~all~.
+b39 [hero act=phone e=happy] But every so often, at seven fifteen, a sunset arrives with his ~sunrise~.
+b40 (pause 1.2) The table still has two chairs. He doesn't order for the empty one now. He has learned that missing someone is not the same as losing ~them~.

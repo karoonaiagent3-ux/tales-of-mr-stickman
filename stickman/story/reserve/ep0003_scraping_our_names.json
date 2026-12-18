@@ -164,8 +164,10 @@
      "actors": {
       "hero": {
        "act": "hug",
-       "expr": "happy;",
-       "dev": true
+       "expr": "happy"
+      },
+      "dev": {
+       "act": "hug"
       }
      },
      "key": "together",
@@ -719,8 +721,11 @@
      "actors": {
       "dev": {
        "act": "stand",
-       "expr": "happy",
-       "hero": true
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
       }
      },
      "speaker": "dev",
@@ -731,8 +736,10 @@
      "id": "b45",
      "actors": {
       "hero": {
-       "act": "hug",
-       "dev": true
+       "act": "hug"
+      },
+      "dev": {
+       "act": "hug"
       }
      },
      "sfx": [

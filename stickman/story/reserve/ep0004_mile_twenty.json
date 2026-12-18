@@ -638,8 +638,10 @@
      "actors": {
       "hero": {
        "act": "stand",
-       "expr": "happy;",
-       "kai": true,
+       "expr": "happy"
+      },
+      "kai": {
+       "act": "stand",
        "prop": null
       }
      },
@@ -673,8 +675,10 @@
      "id": "b39",
      "actors": {
       "hero": {
-       "to": 800,
-       "kai": true
+       "to": 600
+      },
+      "kai": {
+       "to": 800
       }
      },
      "card": "MILE 22",
@@ -771,8 +775,10 @@
      "id": "b43",
      "actors": {
       "hero": {
-       "to": 620,
-       "kai": true
+       "to": 480
+      },
+      "kai": {
+       "to": 620
       }
      },
      "sfx": [

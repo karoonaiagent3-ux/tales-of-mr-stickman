@@ -1,0 +1,67 @@
+@ep TMS-0017 | He Froze on Stage at 12. At 38, His Daughter Asked Him to Speak. | NIGHT | Personal growth | reversal
+premise: A man who froze during a school speech and has avoided every stage since is asked to speak at his daughter's graduation, and the speech he finally gives is not the one he prepared.
+hook: Why is a grown man practicing a two-minute speech in the bathroom mirror at three in the morning?
+final: A microphone stand on an empty stage with a crumpled speech on the floor beside it.
+synopsis: When he was twelve, Mr Stickman forgot every word of a school speech in front of four hundred people. He has said no to every microphone since. Then his daughter Rosa asks him to give the parent speech at her graduation.
+tags: stickman, animated story, personal growth, stage fright, father and daughter, courage, short film
+thumb: b02 | HE FROZE AT 12.|NOW IT'S HIS TURN.
+cast hero: Mr Stickman; acc=scarf,tie; voice=am_michael
+cast rosa: Rosa; acc=ponytail,cap; hair=60,40,30; cap=30,30,30; voice=af_bella
+cast young: Young Stickman; acc=scarf; scale=1.0; voice=am_puck
+cast teacher: Mrs Pell; acc=glasses,bow; tint=220,200,240; voice=af_sarah
+# s01 bedroom night clear tense | hero x=540 act=stand f=1 p=paper
+b01 [hero act=hold e=wide] (sfx heartbeat) Three in the morning. Mr Stickman stood in front of the bathroom mirror holding a two-minute ~speech~.
+b02 [hero act=talk e=wide] {card 2 MINUTES} He had practiced it one hundred and forty ~times~. He still could not get past the first ~sentence~.
+b03 [hero act=slump e=sad] In six hours, he had to say it in front of five hundred ~people~.
+b04 (pause 1.0) The last time he tried something like this, he was twelve years ~old~.
+# s02 stage day clear tense | card=AGE_12 | cones=white@540 | young x=540 act=stand f=1 p=paper; teacher x=920 act=stand f=-1
+b05 [young act=hold e=normal] School assembly. Twelve-year-old Mr Stickman walked up to the microphone with his speech about ~recycling~.
+b06 [young act=stand e=wide] (sfx buzz) He looked up. Four hundred faces looked ~back~.
+b07 [young act=stand e=wide] (pause 1.5) And every single word left his ~head~.
+b08 [teacher act=talk e=sad] @teacher Take your time, ~dear~.
+b09 [young act=cry e=sad] He stood there for forty-one seconds. Someone ~laughed~. Then everyone did. He walked off without saying a ~word~.
+b09a [young act=hug_knees e=sad] That night he decided something. If you never stand up, nobody can ever laugh at you ~again~.
+# s03 office day clear neutral | hero x=540 act=type f=1
+b10 [hero act=type e=normal] After that, he built a life with no ~microphones~ in it.
+b11 [hero act=shrug e=normal] {card SPEECHES DECLINED: 27} No toasts at weddings. No presentations at work. He let other people take credit for his ideas so he wouldn't have to ~present~ them.
+b12 [hero act=type e=sad] It worked. It was also a very small ~life~.
+b13 (pause 0.6) He told himself he was just a quiet person. Quiet people don't need ~stages~.
+b13a [hero act=think e=sad] At his own wedding, he asked his brother to give the toast. His wife still teased him about ~it~.
+# s04 apartment night clear warm | rosa x=700 act=stand f=-1 p=letter; hero x=380 act=sit_chair f=1
+b14 [rosa act=hold e=happy] Then his daughter Rosa came home with a ~letter~.
+b15 [rosa act=talk e=happy] @rosa The school picks one parent to give a speech at graduation. I nominated you. They said ~yes~.
+b16 [hero act=sit_chair e=wide] (sfx thud) He dropped his ~fork~.
+b17 [hero act=talk e=wide] @hero Rosa. You know I don't do ~speeches~.
+b18 [rosa act=talk e=normal] @rosa I know. You don't do anything where people might look at you. I just thought, for me, maybe ~once~.
+b19 [hero act=slump e=sad] (pause 1.0) He wanted to say no. He had said no twenty-seven times. He said ~yes~.
+b19a [rosa act=hug e=happy; hero act=hug] Rosa hugged him. He smiled. Inside, the twelve-year-old was already walking off the ~stage~.
+# s05 bedroom night clear tense | hero x=540 act=write f=1 p=pen
+b20 [hero act=write e=normal] {card DRAFT 1} He wrote a speech. It was about hard work and bright ~futures~.
+b21 [hero act=write e=sad] {card DRAFT 9|bar=0.5} He wrote it again. And again. Every version sounded like a greeting ~card~.
+b22 [hero act=talk e=wide] He practiced in the car. In the shower. To the cat. The cat left the ~room~.
+b23 [hero act=hug_knees e=sad] Every time, he got to the first line and he was twelve again, standing in silence while the room ~laughed~.
+b23a [hero act=think e=sad] He thought about pretending to be sick. He thought about it very ~seriously~.
+# s06 stage day clear tense | cones=gold@540 | hero x=-60 act=stand f=1 p=paper; rosa x=900 act=sit_chair f=-1
+b24 [hero to=540] (sfx applause) Graduation. They called his name. He walked to the microphone like it was the edge of a ~cliff~.
+b25 [hero act=hold e=wide] He looked down at the paper. Hard work and bright ~futures~.
+b26 [hero act=stand e=wide] (sfx buzz) (pause 1.5) He looked up. Five hundred faces looked ~back~. And every word left his ~head~.
+b27 (pause 1.2) Ten seconds. Twenty. Someone coughed. Someone ~whispered~.
+b28 [rosa act=sit_chair e=normal] Then he saw Rosa in the third row. She wasn't embarrassed. She was nodding. Slowly. Like, ~go on~.
+# s07 stage day clear quiet | cones=gold@540 | hero x=540 act=stand f=1
+b29 [hero act=talk e=sad] (sfx paper) He crumpled up the speech and dropped it on the ~floor~.
+b30 [hero act=talk e=normal] @hero Twenty-six years ago, I stood on a stage like this and forgot every word. People laughed. I decided I would never stand up in front of anyone ~again~.
+b31 [hero act=talk e=normal] @hero I kept that promise for twenty-six years. It was the worst promise I ever ~made~.
+b32 [hero act=talk e=sad] @hero I let other people speak for me. I stayed small. I called it being quiet. It was being ~scared~.
+b33 [hero act=talk e=happy] @hero So here's the only advice I have, graduates. You will fail in front of people. It will feel like the end. It ~isn't~. The only thing that can make it the end is ~hiding~.
+b34 (pause 1.0) The room was completely silent. Not the bad kind of silence. The ~listening~ kind.
+b34a [hero act=talk e=happy] @hero And Rosa. Thank you for making me do this. I've been hiding for twenty-six years. You found me in ~one~ letter.
+# s08 stage day clear joy | rays=760,900 | hero x=540 act=stand f=1; rosa x=860 act=cheer f=-1
+b35 [rosa act=cheer e=happy] (sfx applause) Rosa stood up first. Then the row behind her. Then everyone ~else~.
+b36 [hero act=stand e=happy] He had spoken for ninety seconds. Not one line came from the ~paper~.
+b37 [hero x=540 to=760; rosa act=hug e=happy; hero act=hug] At the bottom of the stairs, Rosa hugged him so hard his tie came ~loose~.
+b38 [rosa act=talk e=happy] @rosa That was so much better than hard work and bright ~futures~.
+b39 [hero act=talk e=wide] @hero You read my ~speech~?
+b40 [rosa act=talk e=happy] @rosa All nine drafts. You left them on the printer, Dad. That's why I ~nominated~ you.
+# s09 office day clear hope | seed=8 | hero x=540 act=point f=1
+b41 [hero act=point e=happy] On Monday, he raised his hand in a meeting for the first time in ~years~.
+b42 (pause 1.0) He still gets nervous. His voice still shakes on the first line. But he learned something on that stage. Freezing isn't the worst thing that can happen. Never trying again ~is~.

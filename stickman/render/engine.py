@@ -269,6 +269,13 @@ class Renderer:
             self.bezel = self._bezel()
         self.glowpt = self._radial(90)
 
+    def _base_scale(self, aid):
+        """a character's default size: 1.35 for adults; a cast entry may set scale (e.g. 1.0 for a child)."""
+        try:
+            return float((self.m.get("characters") or {}).get(aid, {}).get("scale", 1.35))
+        except (TypeError, ValueError):
+            return 1.35
+
     # ---- tracks: per-scene actor state over time
     def _build_tracks(self):
         self.tracks = []  # per scene: list of beats with resolved actor states
@@ -276,13 +283,13 @@ class Renderer:
             state = {}
             for aid, a in (sc.get("cast") or {}).items():
                 state[aid] = dict(x=a.get("x", 540), act=a.get("act", "stand"), face=a.get("face", 1), expr=a.get("expr", "normal"),
-                                  prop=a.get("prop"), y=a.get("y", GROUND), hide=a.get("hide", False), scale=a.get("scale", 1.35))
+                                  prop=a.get("prop"), y=a.get("y", GROUND), hide=a.get("hide", False), scale=a.get("scale", self._base_scale(aid)))
             beats = []
             for b in sc["beats"]:
                 start = {k: dict(v) for k, v in state.items()}
                 moves = {}
                 for aid, a in (b.get("actors") or {}).items():
-                    st = state.setdefault(aid, dict(x=540, act="stand", face=1, expr="normal", prop=None, y=GROUND, hide=False, scale=1.35))
+                    st = state.setdefault(aid, dict(x=540, act="stand", face=1, expr="normal", prop=None, y=GROUND, hide=False, scale=self._base_scale(aid)))
                     for k in ("act", "face", "expr", "prop", "y", "hide", "scale"):
                         if k in a:
                             st[k] = a[k]

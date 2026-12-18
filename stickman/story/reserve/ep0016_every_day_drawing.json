@@ -1,0 +1,738 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "brush"
+    },
+    "talia": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "talia": {
+       "to": 360
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "easels",
+     "text": "A children's art class on a Saturday morning. The teacher looked up from the easels."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "card": "12 YEARS LATER",
+     "key": "known",
+     "text": "The woman in the doorway was the most talented artist he had ever known."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "talia": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "talia",
+     "key": "me",
+     "text": "Hi. I saw your name on the poster. I haven't drawn anything in eight years. Can you teach me?"
+    },
+    {
+     "id": "b04",
+     "pause": 1.0,
+     "key": "anything",
+     "text": "Twelve years ago, he would have laughed at the idea of her asking him for anything."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "prof": {
+     "x": 900,
+     "act": "stand",
+     "face": -1
+    },
+    "talia": {
+     "x": 360,
+     "act": "stand",
+     "face": 1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": 1,
+     "prop": "brush"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "key": "hand",
+     "text": "They met on the first day of art school. Professor Ode asked everyone to draw their own hand."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "talia": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "talia": "10 MINUTES"
+     },
+     "key": "move",
+     "text": "Talia finished in ten minutes. It looked like it might move."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "sad"
+      }
+     },
+     "labels": {
+      "hero": "2 HOURS"
+     },
+     "key": "glove sausages",
+     "text": "Mr Stickman took two hours. His hand looked like a glove. A glove full of sausages."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "prof": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "prof",
+     "key": "erasers",
+     "text": "Miss Talia, you have a gift. Mr Stickman, you have a lot of erasers."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "talia": {
+       "act": "talk",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "key": "too again",
+     "text": "The whole class laughed. Mr Stickman laughed too. Then he went home and drew his hand again. And again."
+    }
+   ],
+   "card": "ART SCHOOL"
+  },
+  {
+   "id": "s03",
+   "location": "bedroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "card": "DRAWING 1 / DAY 1",
+     "key": "what",
+     "text": "He made himself a rule. One drawing every day. No matter what."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "card": "DAY 100",
+     "bar": 0.2,
+     "key": "glove",
+     "text": "On day one hundred, the hand looked a little less like a glove."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "happy"
+      }
+     },
+     "card": "DAY 365",
+     "bar": 0.5,
+     "key": "hmm",
+     "text": "On day three hundred and sixty-five, Professor Ode stopped at his desk for the first time and said hmm."
+    },
+    {
+     "id": "b13",
+     "pause": 0.6,
+     "key": "heard",
+     "text": "It wasn't praise. But it was the best hmm he had ever heard."
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "talia": {
+     "x": 360,
+     "act": "stand",
+     "face": 1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 700,
+     "act": "write",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "talia": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "key": "early",
+     "text": "Talia barely practiced. She didn't need to. She arrived late, drew something brilliant, and left early."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "talia": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "talia",
+     "key": "art fun",
+     "text": "Why do you work so hard? It's art. It's supposed to be fun."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "there",
+     "text": "It's fun for you because you're good at it. I'm still trying to get there."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "talia": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "key": "wasn't",
+     "text": "She shrugged. But one thing bothered her. Everything had always been easy. She had no idea what she'd do the day it wasn't."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "talia": {
+     "x": 540,
+     "act": "type",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "talia": {
+       "act": "type",
+       "expr": "sad"
+      }
+     },
+     "key": "logos",
+     "text": "After graduation, Talia got a job at a big design company. The pay was good. The work was logos."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "talia": {
+       "act": "type",
+       "expr": "sad"
+      }
+     },
+     "card": "WEEK 40",
+     "bar": 0.3,
+     "key": "bored",
+     "text": "She was told to make things smaller, bluer, more like the competitor's. She was good at it. She was bored."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "talia": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "key": "glove",
+     "text": "One evening she opened her old sketchbook and drew a hand. It looked like a glove."
+    },
+    {
+     "id": "b21",
+     "pause": 1.0,
+     "key": "her",
+     "text": "Her talent hadn't gone anywhere. She had just stopped visiting it. And it had stopped waiting for her."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "talia": {
+       "act": "hug_knees",
+       "expr": "closed"
+      }
+     },
+     "key": "years",
+     "text": "She closed the sketchbook. She didn't open it again for eight years."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "card": "DAY 4,380",
+     "key": "drawing",
+     "text": "Mr Stickman never became famous. He worked at a bookshop. He kept drawing."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "happy"
+      }
+     },
+     "key": "notebook",
+     "text": "Every day. On the bus. On lunch breaks. On receipts when he forgot his notebook."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "key": "week",
+     "text": "He started teaching kids on Saturdays. He told them the same thing every week."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "back",
+     "text": "You don't have to be good. You just have to come back."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1,
+     "prop": "brush"
+    },
+    "talia": {
+     "x": 360,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    },
+    "kid": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "actors": {
+      "talia": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "key": "hand",
+     "text": "So Talia sat at a tiny desk between seven-year-olds and tried to draw her own hand."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "talia": {
+       "act": "write",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "glove",
+     "text": "It took her an hour. It looked like a glove."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "kid": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "kid",
+     "key": "starts",
+     "text": "Mine looks like a glove too. Teacher says that's how everybody starts."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "talia": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "speaker": "talia",
+     "key": "here",
+     "text": "I didn't start like this. I started brilliant. And somehow I ended here."
+    },
+    {
+     "id": "b31",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "house",
+     "text": "You didn't lose it. You just haven't come back in a while. Talent is a guest. Practice is the house."
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "book"
+    },
+    "talia": {
+     "x": 680,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b32",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "key": "sketchbooks",
+     "text": "After class, they sat on a bench in the park. He showed her his old sketchbooks."
+    },
+    {
+     "id": "b33",
+     "actors": {
+      "talia": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "key": "beautiful",
+     "text": "Twelve years of hands. Thousands of them. The first ones were terrible. The last ones were beautiful."
+    },
+    {
+     "id": "b34",
+     "actors": {
+      "talia": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "talia",
+     "key": "right",
+     "text": "You're better than me now. You know that, right?"
+    },
+    {
+     "id": "b35",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "stopped quit",
+     "text": "I'm not better. I just never stopped. You gave me a reason not to quit. Every time I wanted to stop, I thought about how easy it was for you."
+    },
+    {
+     "id": "b36",
+     "actors": {
+      "talia": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "run",
+     "text": "She had spent twelve years thinking her gift was a head start. It had turned out to be a reason never to run."
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 400,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "book"
+    },
+    "talia": {
+     "x": 660,
+     "act": "write",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b37",
+     "actors": {
+      "talia": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "line",
+     "text": "She opened a new sketchbook and drew one line. Then another."
+    },
+    {
+     "id": "b38",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "key": "years",
+     "text": "It wasn't brilliant. It was a beginning. It was the first thing she had made for herself in eight years."
+    },
+    {
+     "id": "b39",
+     "actors": {
+      "talia": {
+       "act": "write",
+       "expr": "happy"
+      }
+     },
+     "key": "gloves",
+     "text": "She comes to the Saturday class every week now, sitting next to the seven-year-olds. Her hands still look a bit like gloves."
+    },
+    {
+     "id": "b40",
+     "pause": 1.0,
+     "key": "finish",
+     "text": "He always thought she won the moment she was born with the gift. Now he knows talent only decides how fast you start. Coming back decides whether you finish."
+    }
+   ],
+   "seed": 31
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "beanie"
+   ],
+   "cap": [
+    46,
+    92,
+    255
+   ],
+   "voice": "am_michael"
+  },
+  "talia": {
+   "name": "Talia",
+   "acc": [
+    "hair",
+    "headband"
+   ],
+   "hair": [
+    30,
+    30,
+    30
+   ],
+   "tint": [
+    255,
+    200,
+    150
+   ],
+   "voice": "af_nicole"
+  },
+  "prof": {
+   "name": "Professor Ode",
+   "acc": [
+    "glasses",
+    "tie"
+   ],
+   "tint": [
+    210,
+    210,
+    210
+   ],
+   "voice": "am_onyx"
+  },
+  "kid": {
+   "name": "Mo",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ],
+   "scale": "1.0",
+   "voice": "am_puck"
+  }
+ },
+ "episode_id": "TMS-0016",
+ "title": "She Could Draw Anything. He Drew Every Single Day.",
+ "design": "RETRO",
+ "theme": "Discipline vs Talent",
+ "ending_type": "bittersweet realization",
+ "premise": "In art school, a gifted student never practices and a slow one draws every day; twelve years later, only one of them still draws, and it isn't who anyone expected.",
+ "hook_question": "Why is the most talented artist in class asking the worst one for help, twelve years later?",
+ "final_image": "Two sketchbooks open on a park bench, one full and worn, one with a single new line on the first page.",
+ "synopsis": "Talia could draw anything on her first try. Mr Stickman needed a hundred tries for a hand that still looked like a glove. Twelve years after art school, a chance meeting at a children's art class shows them both what talent and practice each cost.",
+ "tags": [
+  "stickman",
+  "animated story",
+  "discipline vs talent",
+  "art",
+  "drawing",
+  "practice",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "SHE HAD TALENT.|HE HAD TIME."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 0.95
+}

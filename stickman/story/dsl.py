@@ -117,8 +117,10 @@ def parse(text):
             rest = rest.lstrip()
             if rest.startswith("["):
                 end = rest.index("]")
-                aid, d = _actor(rest[1:end])
-                b.setdefault("actors", {})[aid] = d
+                for spec in rest[1:end].split(";"):  # [a k=v; b k=v] sets several actors
+                    if spec.strip():
+                        aid, d = _actor(spec.strip())
+                        b.setdefault("actors", {}).setdefault(aid, {}).update(d)
                 rest = rest[end + 1:]
             elif rest.startswith("("):
                 end = rest.index(")")

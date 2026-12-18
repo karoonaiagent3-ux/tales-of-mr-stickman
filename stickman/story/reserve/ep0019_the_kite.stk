@@ -1,0 +1,64 @@
+@ep TMS-0019 | He Spent a Year Building a Robot. His Son Built a Kite in an Hour. | RETRO | Obsession vs Motivation | reconciliation
+premise: Mr Stickman spends every weekend for a year building a perfect robot for the science fair with his son, who quietly gives up and builds a paper kite instead.
+hook: Why would a boy abandon a prize-winning robot for a kite made of newspaper?
+final: A half-finished robot standing in a garage, holding the string of a newspaper kite.
+synopsis: Mr Stickman wants his son Theo to win the science fair the way he never could. Every weekend becomes robot weekend. But Theo is ten, and what he wanted was not a trophy. A kite, a windy hill, and a broken robot help them both find out what the project was really for.
+tags: stickman, animated story, obsession, motivation, father and son, science fair, short film
+thumb: b02 | 1 YEAR. 1 ROBOT.|1 KITE.
+cast hero: Mr Stickman; acc=scarf,glasses; voice=am_michael
+cast theo: Theo; acc=cap; cap=255,170,40; scale=1.0; voice=am_puck
+cast mom: Ada; acc=ponytail; hair=40,30,30; tint=255,200,150; voice=af_nicole
+cast judge: Judge; acc=tie,glasses; tint=210,210,210; voice=am_onyx
+# s01 studio day clear tense | hero x=420 act=stand f=1 p=box; theo x=-60 act=stand f=1 p=paper
+b01 [hero act=hold e=happy] Saturday morning in the garage. The robot was ninety percent finished. Mr Stickman had the ~screwdriver~ ready.
+b02 [theo to=760] {card WEEK 52} Then Theo walked in holding a kite made of newspaper and ~tape~.
+b03 [theo act=talk e=normal] @theo Dad. I don't want to do the robot anymore. I want to enter this ~instead~.
+b04 (pause 1.2) Fifty-two weekends. Three hundred parts. One kite made in an ~hour~.
+# s02 classroom day clear tense | card=WHEN_HE_WAS_TEN | hero x=540 act=stand f=1 p=box
+b05 When Mr Stickman was ten, he entered the school science fair with a volcano made of ~cardboard~.
+b06 [hero act=hold e=wide] (sfx crack) (fx shake) It exploded early, all over the judge's ~shoes~.
+b07 [hero act=slump e=sad] He came last. Everyone remembered. Some people still brought it up at ~reunions~.
+b08 (pause 0.6) He never told anyone how badly he wanted to win something, just ~once~.
+b08a [hero act=think e=sad] Some part of him was still standing in that gym, covered in fake lava, waiting for a ~second chance~.
+# s03 apartment day clear warm | card=ONE_YEAR_EARLIER | theo x=420 act=stand f=1 p=paper; hero x=720 act=sit_chair f=-1
+b09 [theo act=talk e=happy] One year earlier, Theo came home with a flyer for the city science ~fair~.
+b10 [theo act=talk e=happy] @theo Can we make something? Together? Like, a ~project~?
+b11 [hero act=stand e=happy] {lab hero=FINALLY} Mr Stickman's eyes lit up. Not a volcano. A ~robot~. A real one, with motors and ~sensors~.
+b12 [hero act=talk e=happy] @hero We're going to make something they've never ~seen~, buddy.
+b13 [theo act=cheer e=happy] Theo cheered. He had no idea what he had just ~started~.
+b13a [hero act=type e=happy] That night, Mr Stickman stayed up until three drawing plans. Theo fell asleep on the ~sofa~ next to him, smiling.
+# s04 studio day clear neutral | hero x=420 act=type f=1; theo x=760 act=sit_floor f=-1
+b14 [hero act=type e=normal] {card WEEK 6} Every Saturday became robot day. Mr Stickman ordered parts at ~midnight~.
+b15 [theo act=reach e=happy] @theo Can I do the ~wires~?
+b16 [hero act=talk e=normal] @hero Better let me. If we cross them, we lose a month. You hand me the ~screws~.
+b17 [theo act=sit_floor e=sad] {card WEEK 20|bar=0.4} So Theo handed him screws. Week after week. He got very good at ~handing~.
+b18 [theo act=sit_floor e=sad] (pause 0.8) By week thirty, he mostly sat on the floor and watched his father build ~alone~.
+b18a [theo act=hug_knees e=sad] He didn't complain. Kids rarely do. They just slowly stop ~coming~ to the garage.
+# s05 apartment night clear tense | mom x=760 act=stand f=-1; hero x=380 act=stand f=1 p=box
+b19 [mom act=talk e=sad] @mom Do you know what Theo did today? He sat in the garden for an hour and watched the ~wind~.
+b20 [hero act=talk e=normal] @hero That's nice. I'm close on the arm motor. If I get it tonight, we're on ~schedule~.
+b21 [mom act=talk e=angry] @mom Whose schedule? He hasn't touched that robot in four ~months~. This isn't his project. It's ~yours~.
+b22 [hero act=stand e=wide] (sfx thud) He wanted to argue. He looked at the robot. Every screw was his. Every wire was his. Every ~decision~.
+b22a [hero act=slump e=sad] He had wanted to give his son the win he never had. Somewhere along the way, he had taken the project ~instead~.
+# s06 studio day clear tense | hero x=420 act=stand f=1 p=box; theo x=760 act=stand f=-1 p=paper
+b23 [hero act=talk e=sad] @hero A kite? Theo, anyone can make a kite. This robot could ~win~.
+b24 [theo act=talk e=sad] @theo I don't care about winning. I wanted to make something with you. But you make everything and I hold the ~screws~.
+b25 [hero act=stand e=wide] (pause 1.2) He looked down at the screwdriver in his hand. The boy with the exploding volcano was holding it. Not his ~son~.
+b26 [theo act=hold e=normal] @theo I made this one by myself. It's not very good. But I ~made~ it.
+# s07 hilltop day clear joy | rays=760,900 | theo x=420 act=run f=1 p=paper; hero x=700 act=stand f=-1
+b27 [theo act=run e=happy] (sfx whoosh) That afternoon, they took the kite up the hill behind the ~school~.
+b28 [theo act=run e=happy] It crashed four times. On the fifth, the wind caught it and it ~flew~.
+b29 [hero act=cheer e=happy] Mr Stickman found himself cheering louder than he ever had for anything he'd ~built~.
+b30 [theo act=talk e=happy] @theo Dad! Hold the ~string~! It's pulling so hard!
+b31 [hero act=hold e=happy] He held the string. For the first time all year, his son was showing ~him~ how something worked.
+b31a [theo act=talk e=happy] @theo You have to let it go a little, Dad. If you hold too tight, it ~falls~.
+b31b [hero act=hold e=happy] (pause 0.8) He let the string out. The kite went higher. He thought that might be the smartest thing anyone had said to him all ~year~.
+# s08 classroom day clear warm | theo x=420 act=stand f=1 p=paper; judge x=760 act=stand f=-1; hero x=-60 act=stand f=1
+b32 [theo act=hold e=happy] At the science fair, Theo entered the kite. He explained lift and drag in his own ~words~. He got most of them ~right~.
+b33 [judge act=talk e=happy] @judge Did your parents help you build ~this~?
+b34 [theo act=talk e=happy] @theo My dad helped me fly it. That's the hard ~part~.
+b35 [hero to=240] (sfx applause) It got an honorable mention. Theo acted like he had won the ~Olympics~. So did his ~father~.
+# s09 studio day clear hope | seed=27 | hero x=380 act=sit_floor f=1; theo x=640 act=sit_floor f=-1
+b36 [theo act=sit_floor e=happy; hero act=sit_floor e=happy] The robot still stands in the garage. It's not finished. Theo is doing the wires now. Slowly. Badly. ~Happily~.
+b37 [hero act=hold e=happy] Mr Stickman hands him the ~screws~.
+b38 (pause 1.0) He spent a year trying to win the science fair he lost at ten. His son just wanted a Saturday with his dad. It turns out the best projects are the ones where you let go of the ~string~.

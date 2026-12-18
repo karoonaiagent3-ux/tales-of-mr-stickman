@@ -1,0 +1,65 @@
+@ep TMS-0012 | He Never Missed 10,000 Steps. He Missed Her Recital. | RETRO | Obsession vs Motivation | bittersweet realization
+premise: Mr Stickman has hit ten thousand steps every day for a thousand days, and the night of his daughter's piano recital he is still out walking to save the streak.
+hook: Why is a father pacing in circles outside a concert hall instead of going in?
+final: A fitness watch lying face down on a piano bench, its screen dark.
+synopsis: It started as a way to feel better. Then the number took over. On day nine hundred and ninety-nine, Mr Stickman has to choose between a perfect streak and the three minutes his daughter Ivy has practiced all year.
+tags: stickman, animated story, obsession, motivation, fitness, father and daughter, short film
+thumb: b02 | 1,000 DAYS.|ONE MISSED NIGHT.
+cast hero: Mr Stickman; acc=scarf,cap; cap=60,60,60; voice=am_michael
+cast ivy: Ivy; acc=bow,ponytail; hair=90,50,30; scale=1.0; voice=af_sky
+cast wife: June; acc=hair,glasses; hair=60,40,30; tint=255,210,170; voice=af_sarah
+# s01 street night clear tense | hero x=-60 act=stand f=1 p=phone
+b01 [hero to=540 move=walk] (sfx heartbeat) Outside the concert hall, a man was walking in circles. Around the fountain. Again. And ~again~.
+b02 [hero act=phone e=wide] {card 9,412 / 10,000|bar=0.94} His watch said nine thousand four hundred and twelve. He needed five hundred and eighty-eight more ~steps~.
+b03 [hero act=walk e=sad] Inside, his daughter was about to play the piano in front of three hundred ~people~.
+b04 (pause 1.0) He told himself he had time. He always told himself he had ~time~.
+# s02 apartment day clear warm | card=THREE_YEARS_EARLIER | hero x=420 act=slump f=1; wife x=760 act=stand f=-1 p=box
+b05 Three years earlier, Mr Stickman's doctor had used a word he didn't like. ~Sedentary~.
+b06 [wife act=hold e=happy] June gave him a fitness watch for his birthday. It was supposed to be a ~nudge~.
+b07 [hero act=stand e=happy] {card DAY 1 / 10,412 STEPS} On the first day, he walked to work instead of driving. He felt ~amazing~.
+b08 [hero act=cheer e=happy] On the tenth day, the watch gave him a little gold ~badge~. Nobody had given him a badge since he was ~eight~.
+b09 [wife act=talk e=happy] @wife Look at you. You're a new ~man~.
+b10 He was. He slept better. He laughed more. He could carry Ivy on his shoulders the whole way to the ~park~.
+# s03 park day clear neutral | hero x=-60 act=stand f=1 p=phone; ivy x=700 act=stand f=-1
+b11 [hero to=380 move=run] {card DAY 300} Then the badges became ~streaks~. The streaks became a ~number~.
+b12 [ivy act=talk e=happy] @ivy Dad, push me on the ~swing~!
+b13 [hero act=phone e=normal] @hero Can't stand still, sweetheart. Daddy's at eight ~thousand~. Walk with me ~instead~?
+b14 [ivy act=slump e=sad] Ivy walked with him. She did not like walking. She liked the ~swing~.
+b15 [hero act=walk e=normal] He walked at lunch. He walked during phone calls. He walked around the kitchen island at midnight while June ~watched~.
+b16 [wife act=shrug e=sad] (pause 0.6) She stopped saying new man. She started saying, Please, just ~sit~.
+# s04 apartment night clear tense | hero x=360 act=walk f=1 p=phone; wife x=760 act=stand f=-1
+b17 [hero act=walk e=wide] {card DAY 712} On day seven hundred and twelve, he had a fever of thirty-nine ~degrees~.
+b18 [hero act=walk e=sad] He walked laps of the hallway in a blanket until two in the ~morning~.
+b19 [wife act=talk e=angry] @wife It's a number. It's a number on your ~wrist~. It does not know you're ~sick~.
+b20 [hero act=talk e=normal] @hero If I stop once, I'll stop ~forever~. That's how it ~works~.
+b21 (pause 0.8) He really believed that. It's what made him healthy. It's also what made him ~disappear~.
+# s05 studio day clear warm | piano=470 | ivy x=470 act=sit_chair f=1; hero x=860 act=stand f=-1 p=phone
+b22 [ivy act=sit_chair e=happy] (sfx strum) Meanwhile, Ivy had found the piano. She practiced every afternoon after ~school~.
+b23 [ivy act=talk e=happy] @ivy Dad, my recital is on the fourteenth. I'm playing the moonlight one. Will you ~come~?
+b24 [hero act=talk e=happy] @hero Wouldn't miss it for ~anything~.
+b25 [hero act=phone e=normal] He meant it. He also checked his watch while he said ~it~.
+b25a [ivy act=sit_chair e=normal] Ivy noticed. Children always ~notice~.
+# s06 office day clear tense | hero x=540 act=type f=1 p=phone
+b26 [hero act=type e=wide] {card DAY 999 / 3,211 STEPS} The fourteenth was day nine hundred and ninety-nine. Work ran ~long~.
+b27 [hero act=phone e=wide] By six o'clock he had barely three thousand ~steps~. The recital started at ~seven~.
+b28 [hero x=540 to=1150 move=run] (sfx door) He decided to walk there. All the way. Five kilometers. He could make it if he ~hurried~.
+b29 (pause 0.6) It was a perfect plan. Except that plans made by an obsession only ever protect the ~obsession~.
+# s07 street night clear tense | hero x=540 act=walk f=1 p=phone
+b30 [hero act=walk e=wide] {card 9,412 / 10,000|bar=0.94} So there he was. Outside the hall. Circling the fountain. Five hundred and eighty-eight steps ~short~.
+b31 (sfx applause) Through the doors he heard applause. Then a few soft notes. The moonlight ~one~.
+b32 [hero act=stand e=wide] (sfx heartbeat) He stopped walking. The watch buzzed angrily on his wrist. ~Keep moving~.
+b33 [hero act=think e=sad] He looked at the number. Then at the doors. For the first time in a thousand days, he could not remember what the number was ~for~.
+# s08 stage night clear quiet | cones=gold@470 | piano=470 | ivy x=470 act=sit_chair f=1; hero x=1000 act=stand f=-1
+b34 [hero x=1150 to=980 move=run] (sfx door) He ran inside. Not for the steps. He ran ~anyway~.
+b35 [ivy act=sit_chair e=normal] He got there for the last thirty seconds. Ivy was playing with her eyes ~closed~.
+b36 [hero act=stand e=sad] He had missed most of it. Three minutes she had practiced all year, and he had walked past most of them in ~circles~.
+b37 [ivy act=bow e=happy] (sfx applause) When she bowed, she looked straight at the back of the hall. She had saved him a seat in the front ~row~.
+# s09 stage night clear quiet | hero x=420 act=sit_chair f=1; ivy x=640 act=sit_chair f=-1
+b38 [hero act=sit_chair e=sad] Afterwards, in the empty hall, he sat with her on the piano ~bench~.
+b39 [ivy act=talk e=normal] @ivy Did you hit your ~steps~?
+b40 [hero act=talk e=sad] @hero No. I hit ~nine thousand four hundred~. And I missed the best part of the ~whole year~.
+b41 [ivy act=talk e=happy] @ivy I can play it ~again~. Just for you. If you sit ~still~.
+b42 [hero act=sit_chair e=happy] He took off the watch and laid it face down on the bench. Then he sat completely ~still~.
+# s10 park day clear hope | seed=21 | hero x=380 act=stand f=1; ivy x=600 act=sit_chair f=-1
+b43 [hero act=push e=happy; ivy act=sit_chair e=happy] He still walks most days. Some days ten thousand steps. Some days four. The streak ended at nine hundred and ~ninety-eight~.
+b44 (pause 1.0) He got healthier chasing a number. He got his family back the night he let it ~go~. Now, when Ivy asks for the swing, he stands still and ~pushes~.

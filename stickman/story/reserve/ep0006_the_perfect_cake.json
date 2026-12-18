@@ -768,8 +768,10 @@
      "actors": {
       "hero": {
        "act": "hug",
-       "expr": "happy;",
-       "mina": true
+       "expr": "happy"
+      },
+      "mina": {
+       "act": "hug"
       }
      },
      "key": "strange",
