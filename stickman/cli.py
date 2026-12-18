@@ -534,6 +534,9 @@ def cmd_health(ctx):
         if ctx.sec.fb_page_token:
             pi = ctx.fb.page_info()
             rep["facebook_page_link"] = pi.get("link")
+            me = ctx.fb._check(ctx.fb.s.get(f"{ctx.fb.g}/me", params={"fields": "id", "access_token": ctx.fb.tok}, timeout=30))
+            rep["facebook_token_is_page_token"] = str(me.get("id")) == str(ctx.sec.fb_page_id)
+            rep["facebook_page_id_matches_token"] = str(pi.get("id")) == str(ctx.sec.fb_page_id)
             dbg = ctx.fb.debug_token() or {}
             rep["facebook_token"] = {"type": dbg.get("type"), "expires_at": dbg.get("expires_at"), "data_access_expires_at": dbg.get("data_access_expires_at"),
                                      "scopes": dbg.get("scopes")}
