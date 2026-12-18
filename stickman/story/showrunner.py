@@ -18,6 +18,7 @@ from ..render.figure import POSES
 from ..ops.qc import similarity
 
 BANK = Path(__file__).parent / "bank"
+RESERVE = Path(__file__).parent / "reserve"
 DESIGNS = ["SPOT", "NIGHT", "RETRO"]
 ACTIONS = set(POSES) | {"walk", "run", "talk", "cheer", "jump", "cry", "type", "write", "fall", "wave", "phone", "breathe"}
 ENDINGS = ["reversal", "reconciliation", "quiet loss", "second chance", "bittersweet realization"]
@@ -68,7 +69,7 @@ def validate_manifest(m):
 
 def load_bank(extra_dirs=()):
     out = []
-    for d in (BANK, *extra_dirs):
+    for d in (BANK, RESERVE, *extra_dirs):
         for p in sorted(Path(d).glob("*.json")):
             try:
                 out.append(json.loads(p.read_text()))
