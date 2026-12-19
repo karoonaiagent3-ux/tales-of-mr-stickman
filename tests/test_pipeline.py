@@ -389,3 +389,13 @@ def test_caption_band_safe_for_every_design():
     from stickman.ops import qc
     for d in ("SPOT", "NIGHT", "RETRO"):
         assert qc.caption_safety({"design": d}) == [], d
+
+
+def test_redo_day_moves_slots_and_clears_batch(env, monkeypatch):
+    ctx, g, fb, store = env
+    monkeypatch.setenv("STICKMAN_SLOT_TIMES", "21:30,21:53")
+    cli.cmd_redo_day(ctx, DAY)
+    st = store.load()
+    assert "2026-12-18" not in st["batches"]
+    sc = cli.slots_cfg(ctx, DAY)
+    assert sc["1"]["publish"].strftime("%H:%M") == "21:30" and sc["2"]["cutoff"].strftime("%H:%M") == "21:43"

@@ -73,9 +73,15 @@ class Ctx:
         return fid
 
 
-def slots_cfg(ctx, day):
+def slots_cfg(ctx, day, st=None):
     out = {}
-    for s in ctx.S["schedule"]["slots"]:
+    if st is None:
+        try:
+            st = ctx.st().load()
+        except Exception:
+            st = {}
+    override = (st or {}).get("slot_override", {}).get(day.isoformat())
+    for s in override or ctx.S["schedule"]["slots"]:
         out[str(s["slot"])] = dict(publish=C.slot_time(day, s["publish"]), cutoff=C.slot_time(day, s["cutoff"]))
     return out
 
@@ -205,6 +211,31 @@ def cmd_register(ctx, day=None, results=None):
             b["slots"][slot] = {"episode_id": plan.get("episode_id"), "status": "held", "decision": None, "hold_reason": reason[:300]}
     ctx.st().save(st)
     log("registered: " + ", ".join(f"{s}={v['status']}" for s, v in b["slots"].items()))
+
+
+def cmd_redo_day(ctx, day=None):
+    """manual recovery: drop today's batch (plan, approval email, decisions) so plan/render/approval run again,
+    publishing at the times in STICKMAN_SLOT_TIMES ("HH:MM,HH:MM"; each cutoff is 10 minutes before).
+    Posts that already went out are kept, and stories planned earlier stay used."""
+    day = day or C.bkk_today()
+    times = [t.strip() for t in os.environ.get("STICKMAN_SLOT_TIMES", "").split(",") if t.strip()]
+    if len(times) != 2:
+        raise SystemExit("set STICKMAN_SLOT_TIMES to two HH:MM times")
+    st = ctx.st().load()
+    key = day.isoformat()
+    old = st["batches"].pop(key, None)
+    for v in ((old or {}).get("slots") or {}).values():
+        ep = st["episodes"].get(v.get("episode_id") or "")
+        if ep and ep.get("date") == key and ep.get("status") in ("ready", "approved", "held"):
+            ep["status"] = "replaced"
+    slots = []
+    for i, t in enumerate(times, 1):
+        hh, mm = map(int, t.split(":"))
+        cut = (hh * 60 + mm - 10)
+        slots.append({"slot": i, "publish": f"{hh:02d}:{mm:02d}", "cutoff": f"{cut // 60:02d}:{cut % 60:02d}"})
+    st.setdefault("slot_override", {})[key] = slots
+    ctx.st().save(st)
+    log(f"redo {key}: batch cleared; slots " + ", ".join(f"{x['slot']} at {x['publish']} (cutoff {x['cutoff']})" for x in slots))
 
 
 # --------------------------------------------------------------------------- approval email
@@ -652,7 +683,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
-          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock}
+          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock,
+          "redo-day": cmd_redo_day}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)
