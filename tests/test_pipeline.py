@@ -372,3 +372,14 @@ def test_restock_skips_when_stock_ok(env):
     g.drive_list = lambda parent: []
     ctx.S["writer"]["min_stock"] = 2
     assert cli.cmd_restock(ctx, DAY) == 0
+
+
+def test_plan_never_repeats_yesterdays_stories(tmp_path):
+    from datetime import date
+    from stickman.ops.state import history_window
+    st = {"history": [], "batches": {"2026-12-18": {"plan": {
+        "1": {"episode_id": "TMS-0001", "manifest": {"episode_id": "TMS-0001", "premise": "a torn letter", "theme": "t", "ending_type": "e"}},
+        "2": {"episode_id": "TMS-0002", "manifest": {"episode_id": "TMS-0002", "premise": "an old radio", "theme": "u", "ending_type": "f"}}}},
+        "2026-12-19": {"plan": {"1": {"episode_id": "TMS-0003", "manifest": {"episode_id": "TMS-0003", "premise": "x"}}}}}}
+    ids = [h["episode_id"] for h in history_window(st, date(2026, 12, 19))]
+    assert ids == ["TMS-0001", "TMS-0002"]

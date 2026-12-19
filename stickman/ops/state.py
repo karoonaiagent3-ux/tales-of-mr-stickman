@@ -84,6 +84,20 @@ def claim_post(store, state, episode_id, platform, run_id, now_iso):
 
 
 def history_window(state, today, days=60):
+    """stories already used before `today`: the history log plus every story planned for an earlier day,
+    so a story is never picked twice even if nothing wrote it to the history log."""
     from datetime import date, timedelta
     lim = today - timedelta(days=days)
-    return [h for h in state["history"] if date.fromisoformat(h["date"]) >= lim]
+    out = [h for h in state["history"] if date.fromisoformat(h["date"]) >= lim]
+    seen = {h["episode_id"] for h in out}
+    for key in sorted(state.get("batches", {})):
+        d = date.fromisoformat(key)
+        if not (lim <= d < today):
+            continue
+        for slot, p in sorted((state["batches"][key].get("plan") or {}).items()):
+            m = p.get("manifest")
+            if m and m.get("episode_id") not in seen:
+                seen.add(m["episode_id"])
+                out.append({"episode_id": m["episode_id"], "date": key, "premise": m.get("premise", ""),
+                            "theme": m.get("theme"), "ending_type": m.get("ending_type"), "title": m.get("title")})
+    return out
