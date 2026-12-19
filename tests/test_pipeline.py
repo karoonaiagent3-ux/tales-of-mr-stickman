@@ -377,7 +377,8 @@ def test_restock_skips_when_stock_ok(env):
 def test_plan_never_repeats_yesterdays_stories(tmp_path):
     from datetime import date
     from stickman.ops.state import history_window
-    st = {"history": [], "batches": {"2026-12-18": {"plan": {
+    st = {"history": [], "posts": {"TMS-0001:youtube": {"state": "public"}, "TMS-0002:facebook": {"state": "public"}}, "batches": {"2026-12-17": {"plan": {
+        "1": {"episode_id": "TMS-0009", "manifest": {"episode_id": "TMS-0009", "premise": "never posted"}}}}, "2026-12-18": {"plan": {
         "1": {"episode_id": "TMS-0001", "manifest": {"episode_id": "TMS-0001", "premise": "a torn letter", "theme": "t", "ending_type": "e"}},
         "2": {"episode_id": "TMS-0002", "manifest": {"episode_id": "TMS-0002", "premise": "an old radio", "theme": "u", "ending_type": "f"}}}},
         "2026-12-19": {"plan": {"1": {"episode_id": "TMS-0003", "manifest": {"episode_id": "TMS-0003", "premise": "x"}}}}}}
