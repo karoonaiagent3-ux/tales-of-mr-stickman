@@ -1,0 +1,32 @@
+# Manual: run one pipeline step now (recovery).
+name: ops
+on:
+  workflow_dispatch:
+    inputs:
+      cmd: {description: "stickman command", required: true, type: choice, options: [register, send-approval, poll, verify, kit]}
+permissions: {contents: read}
+concurrency: {group: stickman-state, cancel-in-progress: false}
+env:
+  GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+  GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+  GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+  GOOGLE_YT_REFRESH_TOKEN: ${{ secrets.GOOGLE_YT_REFRESH_TOKEN }}
+  SENDER_EMAIL: ${{ secrets.SENDER_EMAIL }}
+  APPROVER_EMAIL: ${{ secrets.APPROVER_EMAIL }}
+  YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+  FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+  FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+  FB_APP_ID: ${{ secrets.FB_APP_ID }}
+  FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+  STICKMAN_LIVE: ${{ vars.STICKMAN_LIVE }}
+jobs:
+  run:
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m stickman.cli ${{ inputs.cmd }}
