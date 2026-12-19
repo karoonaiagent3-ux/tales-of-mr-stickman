@@ -274,6 +274,7 @@ def cmd_poll(ctx, day=None, now=None):
     sc = slots_cfg(ctx, day)
     cutoffs = {s: v["cutoff"] for s, v in sc.items()}
     results = []
+    log(f"poll {key}: batch thread has {len(thread.get('messages', []))} message(s)")
     for msg in thread.get("messages", []):
         if msg["id"] == b["email"]["message_id"]:
             continue
@@ -289,6 +290,8 @@ def cmd_poll(ctx, day=None, now=None):
             results.append(r)
             continue
         results.append(r)
+        if not r["accept"] and r["reason"] in ("our own message", "duplicate message (already processed)"):
+            log(f"reply skipped: {r['reason']}")
         if r["accept"]:
             A.apply_decision(st, key, r, now)
             st["ignored_replies"] = [x for x in st.get("ignored_replies", []) if x["id"] != r["message_id"]]
