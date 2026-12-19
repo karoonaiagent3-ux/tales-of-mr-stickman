@@ -23,7 +23,7 @@ Z = 1.045               # camera zoom factor for the slow pan
 CY = int(GROUND * (Z - 1))
 WALK_SPEED = 230.0      # px / s
 SAFE_TOP, SAFE_BOTTOM = 240, 1500
-CAP_Y = {"SPOT": 300, "NIGHT": 300, "RETRO": 1470}
+CAP_Y = {"SPOT": 300, "NIGHT": 300, "RETRO": 1410}  # RETRO band is centred on this y (below the ground line, above SAFE_BOTTOM)
 
 
 # --------------------------------------------------------------------------- light helpers

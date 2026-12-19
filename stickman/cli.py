@@ -295,7 +295,7 @@ def cmd_poll(ctx, day=None, now=None):
         if r["accept"]:
             A.apply_decision(st, key, r, now)
             st["ignored_replies"] = [x for x in st.get("ignored_replies", []) if x["id"] != r["message_id"]]
-            log(f"reply accepted: {r['command']} -> slots {r['slots']}")
+            log(f"reply accepted: {r['command']} -> slots {r['slots']} ({r['reason']})")
         else:
             if r["message_id"] not in st["processed_messages"] and r["reason"] != "our own message":
                 st["processed_messages"].append(r["message_id"])
@@ -322,6 +322,8 @@ def schedule_approved(ctx, day, now):
             k = post_key(v["episode_id"], platform)
             prev = st["posts"].get(k, {}).get("state")
             if prev in ACTIVE_POST_STATES | {"held"} or (prev == "dry_run" and not live):
+                if prev in ("public", "failed", "held"):  # an earlier day's post of the same episode, or a hold
+                    log(f"slot {slot} {platform}: not scheduled, {k} is already {prev}")
                 continue
             if live and platform == "youtube" and not ctx.S["publishing"]["youtube"].get("api_upload", True):
                 continue  # API uploads from an unaudited project are locked private; the owner uploads in Studio

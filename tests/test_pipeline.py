@@ -383,3 +383,9 @@ def test_plan_never_repeats_yesterdays_stories(tmp_path):
         "2026-12-19": {"plan": {"1": {"episode_id": "TMS-0003", "manifest": {"episode_id": "TMS-0003", "premise": "x"}}}}}}
     ids = [h["episode_id"] for h in history_window(st, date(2026, 12, 19))]
     assert ids == ["TMS-0001", "TMS-0002"]
+
+
+def test_caption_band_safe_for_every_design():
+    from stickman.ops import qc
+    for d in ("SPOT", "NIGHT", "RETRO"):
+        assert qc.caption_safety({"design": d}) == [], d
