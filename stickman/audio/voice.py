@@ -1,13 +1,13 @@
 """English voice track with Kokoro-82M (Apache-2.0 weights) via kokoro-onnx, CPU only, no paid API.
 
-Model files are downloaded once from the kokoro-onnx GitHub release and cached (see scripts/fetch_models.sh).
+Full-precision weights: the int8 build adds a faint metallic buzz. Model files are downloaded once from the kokoro-onnx GitHub release and cached (see scripts/fetch_models.sh).
 """
 import os
 from functools import lru_cache
 import numpy as np
 
 MODEL_DIR = os.environ.get("KOKORO_DIR", "/opt/kokoro")
-MODEL = os.path.join(MODEL_DIR, "kokoro-v1.0.int8.onnx")
+MODEL = os.path.join(MODEL_DIR, "kokoro-v1.0.onnx")
 VOICES = os.path.join(MODEL_DIR, "voices-v1.0.bin")
 SR = 24000
 

@@ -105,6 +105,8 @@ def mix_audio(m, path):
         for b in sc["beats"]:
             if b.get("_voice"):
                 s = sound.resample(np.load(b["_voice"]), voice.SR)
+                fi, fo = min(len(s), int(0.012 * sound.SR)), min(len(s), int(0.04 * sound.SR))
+                s[:fi] *= np.linspace(0, 1, fi); s[len(s) - fo:] *= np.linspace(1, 0, fo)  # no clicks at clip edges
                 sound.place(narr, s * 0.9, b["t0"] + LEAD)
             for name in b.get("sfx", []):
                 at = b["t0"]
@@ -116,14 +118,15 @@ def mix_audio(m, path):
                     steps = int(min(b["t1"] - b["t0"], 4) / 0.42)
                     for k in range(steps):
                         sound.place(fx, sound.sfx("step", rng), b["t0"] + a.get("delay", 0) + k * (0.23 if a.get("move") == "run" else 0.42))
+    narr = sound.voice_polish(narr)
     music = sound.score(m["scenes"], dur, m["design"])
     amb = sound.ambience(m["scenes"], dur, m["design"])
     # end chime
     sound.place(fx, sound.sfx("chime", rng), m["timing"]["end_card"])
     # duck music under the voice
     envv = np.convolve(np.abs(narr), np.ones(4800) / 4800, "same")
-    duck = 1 - 0.6 * np.clip(envv / (envv.max() + 1e-9) * 6, 0, 1)
-    mix = narr + fx * 0.8 + music * duck * 0.9 + amb
+    duck = 1 - 0.55 * np.clip(envv / (envv.max() + 1e-9) * 6, 0, 1)
+    mix = narr + fx * 0.7 + music * duck * 0.6 + amb * duck
     tt = np.arange(n) / sound.SR
     mix *= np.clip(tt / 0.4, 0, 1) * np.clip((dur - tt) / 1.2, 0, 1)
     mix = mix / (np.abs(mix).max() + 1e-9) * 0.9
@@ -132,7 +135,13 @@ def mix_audio(m, path):
         wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(sound.SR)
         wv.writeframes((mix * 32767).astype(np.int16).tobytes())
     # broadcast-style loudness for mobile: -14 LUFS integrated, -1.5 dBTP
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000", "-ac", "2", str(path)], check=True)
+    # two-pass linear loudnorm: one gain for the whole track, so quiet gaps are not pumped up (that raised the noise floor)
+    flt = "highpass=f=60,loudnorm=I=-14:TP=-1.5:LRA=11"
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(raw), "-af", flt + ":print_format=json", "-f", "null", "-"], capture_output=True, text=True, check=True)
+    st = json.loads(r.stderr[r.stderr.rindex("{"):r.stderr.rindex("}") + 1])
+    flt += (f":measured_I={st['input_i']}:measured_TP={st['input_tp']}:measured_LRA={st['input_lra']}"
+            f":measured_thresh={st['input_thresh']}:offset={st['target_offset']}:linear=true")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", flt, "-ar", "48000", "-ac", "2", str(path)], check=True)
     raw.unlink()
 
 

@@ -634,7 +634,7 @@ def render_video(manifest, audio_path, out_path, workers=None, progress=print):
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{p}'\n" for _, _, p in bounds))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio_path),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
                     "-shortest", "-movflags", "+faststart", str(out_path)], check=True)
     for _, _, p in bounds:
         Path(p).unlink(missing_ok=True)

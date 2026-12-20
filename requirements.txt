@@ -5,3 +5,4 @@ requests>=2.32
 kokoro-onnx==0.6.1
 soundfile>=0.12
 pyspellchecker>=0.8
+scipy>=1.13
