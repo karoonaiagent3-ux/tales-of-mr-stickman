@@ -3,7 +3,7 @@ name: ops
 on:
   workflow_dispatch:
     inputs:
-      cmd: {description: "stickman command", required: true, type: choice, options: [register, send-approval, poll, verify, kit, post-now]}
+      cmd: {description: "stickman command", required: true, type: choice, options: [register, send-approval, poll, verify, kit, post-now, resend-approval]}
       post_date: {description: "post-now: batch date YYYY-MM-DD", required: false}
       post_at: {description: "post-now: Bangkok times YYYY-MM-DDTHH:MM,YYYY-MM-DDTHH:MM", required: false}
 permissions: {contents: read}

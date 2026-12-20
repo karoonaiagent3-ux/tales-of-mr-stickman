@@ -272,6 +272,20 @@ def cmd_post_now(ctx, now=None):
 
 
 # --------------------------------------------------------------------------- approval email
+def cmd_resend_approval(ctx, day=None):
+    """after a re-render, send a fresh approval email; replies to the old one no longer match (hash and thread)."""
+    day = day or C.bkk_today()
+    st = ctx.st().load()
+    b = st["batches"][day.isoformat()]
+    if any(v.get("decision") for v in b["slots"].values()):
+        raise SystemExit("a slot is already decided; not resending")
+    old = b.pop("email", None)
+    if old:
+        b.setdefault("old_emails", []).append({k: old.get(k) for k in ("message_id", "thread_id", "sent_at")})
+    ctx.st().save(st)
+    return cmd_send_approval(ctx, day)
+
+
 def cmd_send_approval(ctx, day=None, thumbs_dir=None):
     day = day or C.bkk_today()
     st = ctx.st().load()
@@ -724,7 +738,7 @@ def main(argv=None):
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
           "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock,
-          "redo-day": cmd_redo_day, "post-now": cmd_post_now}
+          "redo-day": cmd_redo_day, "post-now": cmd_post_now, "resend-approval": cmd_resend_approval}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)
