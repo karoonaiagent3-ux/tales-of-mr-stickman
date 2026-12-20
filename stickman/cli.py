@@ -20,7 +20,7 @@ import shutil
 import sys
 import tempfile
 import traceback
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .ops import config as C
@@ -82,6 +82,10 @@ def slots_cfg(ctx, day, st=None):
             st = {}
     override = (st or {}).get("slot_override", {}).get(day.isoformat())
     for s in override or ctx.S["schedule"]["slots"]:
+        if s.get("publish_at"):  # an exact time, possibly on a later day (owner-approved catch-up)
+            pub = datetime.fromisoformat(s["publish_at"])
+            out[str(s["slot"])] = dict(publish=pub, cutoff=pub - timedelta(minutes=10))
+            continue
         out[str(s["slot"])] = dict(publish=C.slot_time(day, s["publish"]), cutoff=C.slot_time(day, s["cutoff"]))
     return out
 
@@ -240,6 +244,32 @@ def cmd_redo_day(ctx, day=None):
     st.setdefault("slot_override", {})[key] = slots
     ctx.st().save(st)
     log(f"redo {key}: batch cleared; slots " + ", ".join(f"{x['slot']} at {x['publish']} (cutoff {x['cutoff']})" for x in slots))
+
+
+def cmd_post_now(ctx, now=None):
+    """owner-approved catch-up: the owner approved a ready batch in chat, so record that approval and schedule
+    its ready slots at the exact Bangkok times in STICKMAN_POST_AT ("YYYY-MM-DDTHH:MM,..."). STICKMAN_POST_DATE names the batch."""
+    now = now or C.now_utc()
+    key = os.environ["STICKMAN_POST_DATE"]
+    times = [t.strip() for t in os.environ["STICKMAN_POST_AT"].split(",") if t.strip()]
+    st = ctx.st().load()
+    b = st["batches"][key]
+    over = []
+    for i, t in enumerate(times, 1):
+        pub = datetime.fromisoformat(t).replace(tzinfo=C.BKK)
+        if pub < now + timedelta(minutes=25):
+            raise SystemExit(f"slot {i} time {t} is too soon (Facebook needs about 25 minutes)")
+        over.append({"slot": i, "publish_at": pub.isoformat()})
+    st.setdefault("slot_override", {})[key] = over
+    for slot, v in b["slots"].items():
+        if v.get("status") == "ready" and v.get("decision") is None:
+            ep = st["episodes"][v["episode_id"]]
+            v["decision"] = "approved"
+            v["approval"] = {"source": "owner in chat", "at": now.isoformat(), "episode_id": v["episode_id"], "sha256": ep.get("sha256"), "command": "ALL"}
+            ep["status"] = "approved"
+            log(f"slot {slot} {v['episode_id']}: approved by the owner")
+    ctx.st().save(st)
+    schedule_approved(ctx, date.fromisoformat(key), now)
 
 
 # --------------------------------------------------------------------------- approval email
@@ -688,7 +718,7 @@ def main(argv=None):
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
           "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock,
-          "redo-day": cmd_redo_day}
+          "redo-day": cmd_redo_day, "post-now": cmd_post_now}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)

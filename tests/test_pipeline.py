@@ -400,3 +400,16 @@ def test_redo_day_moves_slots_and_clears_batch(env, monkeypatch):
     assert "2026-12-18" not in st["batches"]
     sc = cli.slots_cfg(ctx, DAY)
     assert sc["1"]["publish"].strftime("%H:%M") == "21:30" and sc["2"]["cutoff"].strftime("%H:%M") == "21:43"
+
+
+def test_post_now_schedules_owner_approved_batch(env, monkeypatch):
+    ctx, g, fb, store = env
+    monkeypatch.setenv("STICKMAN_POST_DATE", "2026-12-18")
+    monkeypatch.setenv("STICKMAN_POST_AT", "2026-12-19T09:10,2026-12-19T09:33")
+    from datetime import datetime as dt
+    now = dt(2026, 12, 19, 8, 35, tzinfo=C.BKK).astimezone(C.UTC if hasattr(C, "UTC") else __import__("datetime").timezone.utc)
+    cli.cmd_post_now(ctx, now=now)
+    st = store.load()
+    assert st["batches"]["2026-12-18"]["slots"]["1"]["decision"] == "approved"
+    assert len(fb.uploads) == 2
+    assert {p["state"] for p in st["posts"].values()} == {"scheduled"}

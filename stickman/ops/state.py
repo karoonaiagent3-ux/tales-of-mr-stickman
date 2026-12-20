@@ -96,7 +96,8 @@ def history_window(state, today, days=60):
             continue
         for slot, p in sorted((state["batches"][key].get("plan") or {}).items()):
             m = p.get("manifest")
-            posted = m and any(k.split(":")[0] == m.get("episode_id") for k in state.get("posts", {}))
+            posted = m and (any(k.split(":")[0] == m.get("episode_id") for k in state.get("posts", {}))
+                            or (state.get("episodes", {}).get(m.get("episode_id")) or {}).get("status") in ("approved", "public"))
             if m and posted and m.get("episode_id") not in seen:  # planned but never posted stays available
                 seen.add(m["episode_id"])
                 out.append({"episode_id": m["episode_id"], "date": key, "premise": m.get("premise", ""),
