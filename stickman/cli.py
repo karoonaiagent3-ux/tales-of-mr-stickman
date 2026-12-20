@@ -456,7 +456,14 @@ def publish_one(ctx, ep, eid, platform, when):
 
 # --------------------------------------------------------------------------- verify / cleanup
 def cmd_verify(ctx, day=None):
-    day = day or C.bkk_today()
+    if day is None:  # also catch up a batch from yesterday that was posted late (owner-approved catch-up)
+        for d in (C.bkk_today() - timedelta(days=1), C.bkk_today()):
+            _verify_day(ctx, d)
+        return
+    _verify_day(ctx, day)
+
+
+def _verify_day(ctx, day):
     st = ctx.st().load()
     b = st["batches"].get(day.isoformat())
     if not b:
