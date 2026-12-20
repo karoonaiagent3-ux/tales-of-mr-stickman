@@ -192,15 +192,14 @@ def cmd_register(ctx, day=None, results=None):
         results = {}
         try:
             rid = ctx.folder("results", key)
-            for f in ctx.g.drive_list(rid):
+            for f in sorted(ctx.g.drive_list(rid), key=lambda f: f.get("createdTime", "")):  # newest result wins
                 pth = ctx.work / f["name"]
                 ctx.g.drive_download(f["id"], pth)
                 r = json.loads(pth.read_text())
                 planned = (b["plan"].get(r["slot"]) or {}).get("episode_id")
                 if r.get("episode_id") != planned:
                     continue  # a result left over from an earlier plan of the same day
-                if r["slot"] not in results or r.get("ok"):
-                    results[r["slot"]] = r
+                results[r["slot"]] = r
         except Exception as e:
             log(f"results unavailable: {type(e).__name__}")
     for slot in ("1", "2"):
