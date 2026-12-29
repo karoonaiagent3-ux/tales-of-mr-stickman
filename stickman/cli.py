@@ -111,7 +111,7 @@ def cmd_plan(ctx, day=None):
     cands, _ = _story_pool(ctx)  # bank + reserve + private Drive queue (unpublished scripts never live in the public repo)
     chosen = SR.pick_two(cands, hist, ctx.S["writer"]["similarity_threshold"])
     d1, d2 = SR.designs_for(day)
-    if len(chosen) < 2 and ctx.sec.gemini_api_key:  # last resort: write today's story now
+    if len(chosen) < 2 and ctx.sec.gemini_api_key and not ctx.S["writer"].get("series_prefix"):  # last resort: write today's story now
         example = SR.pick_example(cands, day.toordinal()) or json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
         recent = [h["premise"] for h in hist]
         for attempt in range(3):
@@ -126,10 +126,11 @@ def cmd_plan(ctx, day=None):
             except Exception as e:
                 log(f"writer attempt failed: {str(e)[:200]}")
     plan = {}
+    designs = SR.assign_designs(chosen, day)
     for i, slot in enumerate(("1", "2")):
         if i < len(chosen):
             m = chosen[i]
-            m["design"] = (d1, d2)[i]
+            m["design"] = designs[i]
             plan[slot] = {"episode_id": m["episode_id"], "design": m["design"], "manifest": m}
         else:
             plan[slot] = {"episode_id": None, "hold_reason": "no original QC-approved story available (reserve empty)"}
@@ -646,7 +647,8 @@ def _story_pool(ctx):
                 ctx.g.drive_download(f["id"], queue_dir / f["name"])
     except Exception as e:
         log(f"private queue unavailable ({type(e).__name__})")
-    return SR.load_bank([queue_dir]), qid
+    prefix = ctx.S["writer"].get("series_prefix") or ""  # owner's choice 2026-12-29: only the Borrowed Years stories air
+    return [m for m in SR.load_bank([queue_dir]) if m.get("episode_id", "").startswith(prefix)], qid
 
 
 def cmd_restock(ctx, day=None):
@@ -665,6 +667,10 @@ def cmd_restock(ctx, day=None):
     log(f"story stock: {len(stock)} unused (minimum {min_stock}; about {len(stock) // 2} days)")
     force = int(os.environ.get("STICKMAN_RESTOCK_FORCE") or 0)  # manual test: write this many regardless of stock
     if len(stock) >= min_stock and not force:
+        return 0
+    if ctx.S["writer"].get("series_prefix"):  # these are written and staged by hand; the free writer only knows the old format
+        alert(ctx, "story stock is low", [f"Only {len(stock)} unused Borrowed Years stories left (about {len(stock) // 2} days).",
+                                          "Ask Claude in the project to write more; days without a story are held, nothing old is posted."])
         return 0
     if not ctx.sec.gemini_api_key:
         if len(stock) < 4:

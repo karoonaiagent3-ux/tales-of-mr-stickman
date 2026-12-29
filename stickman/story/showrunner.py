@@ -77,7 +77,28 @@ def load_bank(extra_dirs=()):
     return out
 
 
+def keeps_design(m):
+    """Borrowed Years episodes are staged for one design (card positions, sets), so the daily rotation leaves theirs alone."""
+    return str(m.get("episode_id", "")).startswith("BY-")
+
+
+def _same_look(a, b):
+    return keeps_design(a) and keeps_design(b) and a["design"] == b["design"]
+
+
+def assign_designs(chosen, day):
+    """today's rotation for ordinary stories; staged ones keep their own, and the pair never shares a design."""
+    rota = list(designs_for(day)) + [d for d in DESIGNS if d not in designs_for(day)]
+    out = [m["design"] if keeps_design(m) else None for m in chosen]
+    for i, d in enumerate(out):
+        if d is None:
+            out[i] = next(x for x in rota[i:] + rota[:i] if x not in out)
+    return out
+
+
 def pick_two(candidates, history, threshold=0.35):
+    """Borrowed Years stories go first (owner's choice, 2026-12-29); within a series the library order holds."""
+    candidates = sorted(candidates, key=lambda m: not keeps_design(m))
     used = {h["episode_id"] for h in history}
     recent_endings = [h.get("ending_type") for h in history[-3:]]
     fresh = []
@@ -90,7 +111,7 @@ def pick_two(candidates, history, threshold=0.35):
         fresh.append(m)
     chosen = []
     for m in fresh:
-        if any(m["theme"] == c["theme"] or m["ending_type"] == c["ending_type"] for c in chosen):
+        if any(m["theme"] == c["theme"] or m["ending_type"] == c["ending_type"] or _same_look(m, c) for c in chosen):
             continue
         if not chosen and m["ending_type"] in recent_endings[-1:]:
             continue
@@ -100,7 +121,7 @@ def pick_two(candidates, history, threshold=0.35):
     for m in fresh:  # relax ending rule if needed
         if len(chosen) == 2:
             break
-        if m not in chosen and all(m["theme"] != c["theme"] for c in chosen):
+        if m not in chosen and all(m["theme"] != c["theme"] and not _same_look(m, c) for c in chosen):
             chosen.append(m)
     return chosen
 

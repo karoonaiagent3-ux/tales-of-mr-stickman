@@ -1,0 +1,951 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1
+    },
+    "quill": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "key": "frame",
+     "text": "For her hundredth birthday, Mrs Quill hung ninety-nine photographs. And one empty frame."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "key": "forgotten",
+     "text": "Mr Stickman was hired to hang them. He was sure she'd forgotten one."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "middle",
+     "text": "There's nothing in the middle one."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "quill": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "quill",
+     "key": "straight",
+     "text": "I know. Is it straight?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "card": "WALL: 99 / 100",
+     "y": 330.0,
+     "key": "money",
+     "text": "The family was paying for a hundred pictures. No hundred, no money."
+    }
+   ],
+   "pics": "wall",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "photo",
+     "x": 540.0,
+     "y": 740.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1
+    },
+    "quill": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "wedding"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "in",
+     "text": "So he found her wedding, and slipped it in."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "quill": {
+       "act": "reach",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "wedding"
+      }
+     ],
+     "speaker": "quill",
+     "key": "there",
+     "text": "Lovely day. It rained. Not there."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "quill": {
+       "act": "hold",
+       "prop": "photo"
+      },
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "motorbike"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "motorbike",
+     "text": "Out it came. He tried the motorbike."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "quill": {
+       "act": "reach",
+       "expr": "happy",
+       "prop": null
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "motorbike"
+      }
+     ],
+     "speaker": "quill",
+     "key": "there",
+     "text": "Lovely day. I broke my leg. Not there."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "angry"
+      },
+      "quill": {
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "moon"
+      },
+      {
+       "kind": "text",
+       "size": 40,
+       "y": 330,
+       "text": "BABY? NO. MOON LANDING? NO."
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "landing",
+     "text": "He tried the baby. He tried the moon landing."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "best",
+     "text": "Then which was your best day?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "quill": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "quill",
+     "key": "Tuesday",
+     "text": "How should I know? It's only Tuesday."
+    }
+   ],
+   "cut": 1,
+   "pics": "wall"
+  },
+  {
+   "id": "s03",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1
+    },
+    "quill": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "quill": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "quill",
+     "key": "yours",
+     "text": "What's in the middle of yours?"
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "pic": "trophy"
+      },
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 330,
+       "hot": true,
+       "text": "AGE 17"
+      }
+     ],
+     "sfx": [
+      "applause"
+     ],
+     "speaker": "hero",
+     "key": "seventeen",
+     "text": "Me. Winning the state final. I was seventeen."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "quill": {
+       "act": "think",
+       "expr": "normal"
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.2,
+     "speaker": "quill",
+     "key": "next",
+     "text": "And what did you hang next to it?"
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 740,
+       "hot": 1
+      }
+     ],
+     "pause": 1.4,
+     "key": "straight",
+     "text": "Mr Stickman straightened a frame that was already straight."
+    }
+   ],
+   "cut": 1,
+   "pics": "wall",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "photo",
+     "x": 540.0,
+     "y": 740.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "hero": {
+     "x": 850,
+     "act": "hold",
+     "face": -1,
+     "prop": "camera"
+    },
+    "owen": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "quill": {
+     "x": -300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "owen": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "card": "6:00 PM",
+     "y": 330.0,
+     "speaker": "owen",
+     "key": "middle",
+     "text": "Everybody in! This one's for the middle!"
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "camera",
+       "expr": "normal"
+      },
+      "owen": {
+       "act": "wave"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 44,
+       "y": 330,
+       "text": "CANDLES. FLASH. FRAME. PAID."
+      }
+     ],
+     "sfx": [
+      "shutter"
+     ],
+     "key": "paid",
+     "text": "His job was simple. Candles. Flash. Frame. Get paid."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      },
+      "owen": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 540,
+       "y": 960,
+       "text": "WHERE IS SHE?"
+      }
+     ],
+     "pause": 1.0,
+     "key": "Quill",
+     "text": "He looked through the camera. There was cake. There was no Mrs Quill."
+    }
+   ],
+   "pics": "wall",
+   "bunting": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "photo",
+     "x": 540.0,
+     "y": 740.0
+    },
+    {
+     "kind": "thing",
+     "name": "caketable",
+     "x": 540.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "camera"
+    },
+    "quill": {
+     "x": -300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "to": 330,
+       "prop": "camera",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "van",
+       "x": 700,
+       "y": 1330,
+       "rider": 1
+      }
+     ],
+     "key": "van",
+     "text": "She was outside, sitting in his van."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "van",
+       "x": 700,
+       "y": 1330,
+       "rider": 1
+      }
+     ],
+     "speaker": "quill",
+     "key": "dark",
+     "text": "I've never seen the sea in the dark."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "face": -1,
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "van",
+       "x": 700,
+       "y": 1330,
+       "rider": 1
+      }
+     ],
+     "pause": 0.2,
+     "speaker": "hero",
+     "key": "picture",
+     "text": "They're waiting for the picture."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "face": 1,
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "van",
+       "x": 700,
+       "y": 1330,
+       "rider": 1
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "quill",
+     "key": "ninety-nine",
+     "text": "They've got ninety-nine."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "face": -1,
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 44,
+       "y": 440,
+       "hot": true,
+       "text": "NO PICTURE. NO PAY."
+      },
+      {
+       "kind": "thing",
+       "name": "van",
+       "x": 700,
+       "y": 1330,
+       "rider": 1
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 0.9,
+     "key": "step",
+     "text": "He put the camera down on the front step."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "van",
+     "x": 700.0,
+     "y": 1330.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "beach",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    },
+    "quill": {
+     "x": 330,
+     "act": "cheer",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "quill": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "hug",
+       "expr": "wide"
+      }
+     },
+     "card": "9:40 PM",
+     "key": "ankles",
+     "text": "The sea was freezing. She went in up to her ankles."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "quill": {
+       "act": "talk",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "speaker": "quill",
+     "key": "picture",
+     "text": "Did you take a picture?"
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.2,
+     "speaker": "hero",
+     "key": "camera",
+     "text": "I left the camera."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "quill": {
+       "act": "stand",
+       "expr": "happy",
+       "face": -1
+      },
+      "hero": {
+       "face": -1
+      }
+     },
+     "pause": 1.0,
+     "speaker": "quill",
+     "key": "Good",
+     "text": "Good."
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b29",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 360,
+       "y": 640,
+       "w": 180,
+       "h": 142,
+       "pic": "trophy"
+      }
+     ],
+     "card": "HIS WALL. WEDNESDAY.",
+     "y": 330.0,
+     "key": "left",
+     "text": "On Wednesday, Mr Stickman moved the state final a little to the left."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 360,
+       "y": 640,
+       "w": 180,
+       "h": 142,
+       "pic": "trophy"
+      },
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 548,
+       "y": 640,
+       "w": 180,
+       "h": 142,
+       "hot": 1
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 1.8,
+     "key": "straight",
+     "text": "Then he hung a new frame in the middle, and checked it was straight."
+    }
+   ],
+   "pics": "few"
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "quill": {
+   "name": "Mrs Quill",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    226,
+    226,
+    228
+   ],
+   "skin": [
+    214,
+    160,
+    122
+   ],
+   "cloth": [
+    120,
+    70,
+    130
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.95"
+  },
+  "owen": {
+   "name": "Owen",
+   "acc": [
+    "tie"
+   ],
+   "style": "bob",
+   "hair": [
+    70,
+    46,
+    36
+   ],
+   "skin": [
+    232,
+    186,
+    150
+   ],
+   "voice": "am_liam"
+  }
+ },
+ "episode_id": "BY-0003",
+ "title": "She Turned 100 and Hung an Empty Frame. He Thought She Forgot.",
+ "design": "RETRO",
+ "theme": "Personal growth",
+ "ending_type": "reversal",
+ "premise": "Hired to hang a hundred framed pictures for Mrs Quill's hundredth birthday, Mr Stickman finds the middle one empty and keeps trying to fill it, until she asks what hangs in the middle of his own wall.",
+ "hook_question": "Why would a woman turning one hundred hang an empty frame in the middle of her wall?",
+ "final_image": "Mr Stickman's own wall, his trophy photo moved to one side, a perfectly straight empty frame in the middle.",
+ "synopsis": "Mrs Quill wants ninety-nine photographs and one empty frame on the wall by six. Mr Stickman is sure she has forgotten one. He tries the wedding, the motorbike and the moon landing, and she takes every one of them out again.",
+ "closing_question": "What are you still leaving room for?",
+ "hero_object": "the empty picture frame",
+ "inspired_by": [
+  "https://www.service95.com/100th-issue-shirley-100-interview",
+  "https://www.cp24.com/news/world/2026/07/02/at-104-a-baltimore-centenarian-shares-the-mindset-she-credits-for-a-joyful-life/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "funny",
+  "birthday",
+  "growing older",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "99 PHOTOS.|1 EMPTY FRAME."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

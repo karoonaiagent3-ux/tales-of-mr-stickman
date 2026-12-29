@@ -36,9 +36,10 @@ storage:
   provider: google_drive         # private, within the sender account's free 15 GB
   root_folder_name: tales-of-mr-stickman-private
 writer:
+  series_prefix: "BY-"           # only Borrowed Years stories air (owner, 2026-12-29); "" = every story again
   provider: gemini               # bank + reserve + private Drive queue first; Gemini (free tier) restocks the queue
   gemini_model: gemini-3.8-flash
   gemini_models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-2.5-flash]  # tried in order
   similarity_threshold: 0.35
-  min_stock: 8                   # restock when fewer unused stories remain (8 = about 4 days)
+  min_stock: 6                   # alert (or restock) when fewer unused stories remain (6 = about 3 days)
   restock_batch: 4               # stories written per restock run (free-tier friendly)

@@ -348,6 +348,7 @@ def test_restock_writes_when_stock_low(env, monkeypatch):
     g.drive_list = lambda parent: []
     g.drive_upload = lambda path, parent, mime=None, name=None: uploads.append(json.loads(open(path).read())) or {"id": "x"}
     ctx.S["writer"]["min_stock"] = 100          # force a restock
+    ctx.S["writer"]["series_prefix"] = ""       # the free writer only runs when every series may air
     ctx.S["writer"]["restock_batch"] = 3
     # no key -> no writing
     assert cli.cmd_restock(ctx, DAY) == 0 and not uploads
@@ -413,3 +414,27 @@ def test_post_now_schedules_owner_approved_batch(env, monkeypatch):
     assert st["batches"]["2026-12-18"]["slots"]["1"]["decision"] == "approved"
     assert len(fb.uploads) == 2
     assert {p["state"] for p in st["posts"].values()} == {"scheduled"}
+
+
+def test_borrowed_years_go_first_and_keep_their_design():
+    from datetime import date, timedelta
+    from stickman.story import showrunner as SR
+    lib = SR.load_bank()
+    for k in range(3):  # whatever the rotation says that day
+        two = SR.pick_two(lib, [])
+        own = [m["design"] for m in two]
+        assert len(two) == 2 and all(m["episode_id"].startswith("BY-") for m in two)
+        assert SR.assign_designs(two, date(2026, 12, 29) + timedelta(days=k)) == own and len(set(own)) == 2
+    tms = [m for m in lib if m["episode_id"].startswith("TMS-")]
+    by = [m for m in lib if m["episode_id"].startswith("BY-")]
+    for k in range(3):
+        mixed = SR.assign_designs([by[0], tms[0]], date(2026, 12, 29) + timedelta(days=k))
+        assert mixed[0] == by[0]["design"] and mixed[1] != mixed[0]
+
+
+def test_only_borrowed_years_air(env):
+    from stickman import cli
+    ctx = env[0] if isinstance(env, tuple) else env
+    ctx.S["writer"]["series_prefix"] = "BY-"
+    pool, _ = cli._story_pool(ctx)
+    assert pool and all(m["episode_id"].startswith("BY-") for m in pool)

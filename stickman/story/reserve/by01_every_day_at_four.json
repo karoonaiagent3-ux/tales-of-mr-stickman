@@ -1,0 +1,1030 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "duplex",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "y": 830,
+     "scale": 0.98,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    },
+    "nell": {
+     "x": 300,
+     "y": 830,
+     "act": "stand",
+     "face": 1
+    },
+    "adler": {
+     "x": 640,
+     "scale": 1.1,
+     "act": "raise",
+     "face": 1,
+     "prop": "broom_jab"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "nell": {
+       "act": "jump",
+       "expr": "wide"
+      },
+      "adler": {
+       "act": "raise",
+       "prop": "broom_jab",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "crash",
+       "x": 300,
+       "y": 800
+      },
+      {
+       "kind": "thing",
+       "name": "dust",
+       "x": 690,
+       "y": 884
+      }
+     ],
+     "sfx": [
+      "clang",
+      "knock3"
+     ],
+     "fx": "shake",
+     "pause": 0.4,
+     "key": "broom",
+     "text": "Every day at four, the woman downstairs hit her ceiling with a broom."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      },
+      "nell": {
+       "act": "stand"
+      },
+      "adler": {
+       "prop": "broom_jab"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 64,
+       "y": 1400,
+       "hot": true,
+       "text": "KNOCK. KNOCK. KNOCK."
+      }
+     ],
+     "sfx": [
+      "knock3"
+     ],
+     "key": "coffee",
+     "text": "Three knocks. Hard enough to ripple Mr Stickman's coffee."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "face": -1,
+       "expr": "angry"
+      }
+     },
+     "pause": 0.2,
+     "speaker": "hero",
+     "key": "Feet",
+     "text": "Nell! Feet!"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "nell": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "pots",
+       "x": 200,
+       "y": 830
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "nell",
+     "key": "feet",
+     "text": "That wasn't feet."
+    }
+   ],
+   "dents": 5,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "laptop",
+     "x": 860.0,
+     "y": 830.0
+    },
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 860.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "duplex",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 770,
+     "y": 830,
+     "scale": 0.98,
+     "act": "stand",
+     "face": 1
+    },
+    "nell": {
+     "x": 300,
+     "y": 830,
+     "act": "stand",
+     "face": 1
+    },
+    "adler": {
+     "x": 640,
+     "scale": 1.1,
+     "act": "raise",
+     "face": 1,
+     "prop": "broom"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "card": "CLIENTS LEFT: 1",
+     "y": 1400.0,
+     "key": "apartment",
+     "text": "He had one client left, and the client hated background noise. No client, no apartment."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "adler": {
+       "prop": "broom_jab"
+      },
+      "hero": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rug",
+       "x": 360,
+       "y": 826
+      }
+     ],
+     "sfx": [
+      "knock3"
+     ],
+     "key": "rug",
+     "text": "So he bought a rug. (Knock, knock, knock.)"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "adler": {
+       "prop": "broom",
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rug2",
+       "x": 360,
+       "y": 826
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "first",
+     "text": "He bought another rug, and put it on top of the first one."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "face": -1,
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rug2",
+       "x": 360,
+       "y": 826
+      }
+     ],
+     "speaker": "hero",
+     "key": "asleep",
+     "text": "New game. The floor is asleep."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "nell": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rug2",
+       "x": 360,
+       "y": 826
+      }
+     ],
+     "pause": 0.2,
+     "speaker": "nell",
+     "key": "when",
+     "text": "Till when?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rug2",
+       "x": 360,
+       "y": 826
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "phone",
+     "text": "Till I'm off the phone."
+    }
+   ],
+   "dents": 5,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "laptop",
+     "x": 860.0,
+     "y": 830.0
+    },
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 860.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "duplex",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 770,
+     "y": 830,
+     "scale": 0.98,
+     "act": "phone",
+     "face": 1,
+     "prop": "phone"
+    },
+    "nell": {
+     "x": 230,
+     "y": 830,
+     "act": "stand",
+     "face": 1
+    },
+    "adler": {
+     "x": 640,
+     "scale": 1.1,
+     "act": "stand",
+     "face": -1,
+     "prop": "broom"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "nell": {
+       "to": 470,
+       "expr": "sad"
+      }
+     },
+     "card": "THURSDAY",
+     "y": 1400.0,
+     "key": "eggs",
+     "text": "By Thursday, Nell wore two pairs of socks, and put her toys down like eggs."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "nell": {
+       "act": "slump",
+       "expr": "closed"
+      },
+      "adler": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 1400,
+       "text": "4:00 ...  4:15 ...  4:40 ..."
+      }
+     ],
+     "pause": 1.0,
+     "key": "Nothing",
+     "text": "Four o'clock. Nothing. Quarter past. Nothing."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "expr": "happy"
+      },
+      "adler": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "key": "year",
+     "text": "It was his best workday all year."
+    }
+   ],
+   "dents": 5,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "rug2",
+     "x": 360.0,
+     "y": 826.0
+    },
+    {
+     "kind": "thing",
+     "name": "laptop",
+     "x": 860.0,
+     "y": 830.0
+    },
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 860.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "landing",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 770,
+     "act": "stand",
+     "face": -1
+    },
+    "adler": {
+     "x": 390,
+     "act": "stand",
+     "face": 1,
+     "prop": "broom_cane"
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "adler": {
+       "expr": "normal"
+      },
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "card": "FRIDAY, 3:55",
+     "sfx": [
+      "knock3_soft"
+     ],
+     "key": "door",
+     "text": "On Friday, the knocking came from the front door."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "adler": {
+       "expr": "sad"
+      }
+     },
+     "labels": {
+      "adler": "93 YEARS OLD. 22 STAIRS."
+     },
+     "key": "cane",
+     "text": "Mrs Adler was ninety-three. She'd used the broom as a cane."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "two",
+     "text": "We've been silent! I bought two rugs!"
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "adler": {
+       "act": "talk",
+       "expr": "sad",
+       "prop": "broom_cane"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "adler",
+     "key": "ill",
+     "text": "I know. That's why I came up. Is she ill?"
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "adler": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "MON   MARBLES",
+        "TUE   ? ? ?",
+        "WED   A HORSE?",
+        "THU"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "adler",
+     "key": "heard",
+     "text": "I write down what I think it was. Then I knock, so she knows I heard."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "MON   MARBLES",
+        "TUE   ? ? ?",
+        "WED   A HORSE?",
+        "THU"
+       ]
+      }
+     ],
+     "pause": 0.2,
+     "speaker": "hero",
+     "key": "complaining",
+     "text": "You're not complaining?"
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "adler": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "broom_cane"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "MON   MARBLES",
+        "TUE   ? ? ?",
+        "WED   A HORSE?",
+        "THU"
+       ]
+      }
+     ],
+     "speaker": "adler",
+     "key": "was",
+     "text": "I'm stuck on Tuesday. I've tried potatoes. I've tried a bowling ball. What was it?"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "labels": {
+      "hero": "TUESDAY: 11 FEET AWAY"
+     },
+     "pause": 1.1,
+     "key": "away",
+     "text": "Mr Stickman opened his mouth. On Tuesday, he'd been sitting eleven feet away."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "nell": {
+     "x": 330,
+     "scale": 0.95,
+     "act": "hold",
+     "face": 1,
+     "prop": "pot"
+    },
+    "hero": {
+     "x": 640,
+     "act": "stand",
+     "face": -1
+    },
+    "adler": {
+     "x": 880,
+     "act": "stand",
+     "face": -1,
+     "prop": "broom_cane"
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "Tuesday",
+     "text": "Nell? What was Tuesday?"
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "nell": {
+       "expr": "sad"
+      }
+     },
+     "pause": 1.5,
+     "speaker": "nell",
+     "key": "trouble",
+     "text": "Am I in trouble?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "asking",
+     "text": "No. Somebody's asking."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "nell": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 420,
+       "y": 720,
+       "text": "POTS = TURTLES"
+      }
+     ],
+     "pause": 0.3,
+     "speaker": "nell",
+     "key": "turtles",
+     "text": "It was a turtle race. The pots were the turtles."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "adler": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.2,
+     "speaker": "adler",
+     "key": "won",
+     "text": "Pots! Who won?"
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "nell": {
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "nell",
+     "key": "feet",
+     "text": "We didn't finish. Dad said feet."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      },
+      "nell": {
+       "act": "slump",
+       "expr": "closed",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "phone_ring",
+       "x": 520,
+       "y": 1262,
+       "front": true
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "card": "FRIDAY, 4:00",
+     "key": "higher",
+     "text": "His one client. Nobody said a word. Nell just pulled her socks up higher."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "hero": {
+       "act": "push",
+       "expr": "normal"
+      },
+      "nell": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rugroll",
+       "x": 560,
+       "y": 1290,
+       "front": true
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "pause": 1.0,
+     "key": "still on it",
+     "text": "Mr Stickman took the corner of the rug, and started rolling. The phone was still on it."
+    }
+   ],
+   "when": "now",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "rug2",
+     "x": 520.0,
+     "y": 1286.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "duplex",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "nell": {
+     "x": 250,
+     "y": 830,
+     "act": "cheer",
+     "face": 1
+    },
+    "hero": {
+     "x": 520,
+     "y": 830,
+     "scale": 0.98,
+     "act": "crouch",
+     "face": 1,
+     "prop": "pot"
+    },
+    "adler": {
+     "x": 640,
+     "scale": 1.1,
+     "act": "hold",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b30",
+     "actors": {
+      "nell": {
+       "act": "jump",
+       "expr": "happy"
+      },
+      "hero": {
+       "expr": "happy"
+      },
+      "adler": {
+       "expr": "happy",
+       "act": "hold",
+       "prop": "notebook"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "pots",
+       "x": 360,
+       "y": 830
+      },
+      {
+       "kind": "thing",
+       "name": "crash",
+       "x": 360,
+       "y": 800
+      }
+     ],
+     "sfx": [
+      "clang"
+     ],
+     "fx": "shake",
+     "speaker": "adler",
+     "key": "Turtles",
+     "text": "Friday, four-twenty. Turtles."
+    },
+    {
+     "id": "b31",
+     "actors": {
+      "hero": {
+       "act": "lie",
+       "expr": "happy"
+      },
+      "nell": {
+       "act": "jump"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 84,
+       "y": 1400,
+       "hot": true,
+       "text": "THUD."
+      },
+      {
+       "kind": "thing",
+       "name": "pots",
+       "x": 360,
+       "y": 830
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "fx": "shake",
+     "pause": 0.7,
+     "speaker": "adler",
+     "key": "large",
+     "text": "One of them quite large."
+    },
+    {
+     "id": "b32",
+     "actors": {
+      "adler": {
+       "act": "raise",
+       "face": 1,
+       "prop": "broom_sock",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "sit_floor",
+       "face": -1,
+       "expr": "happy"
+      },
+      "nell": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "pots",
+       "x": 360,
+       "y": 830
+      }
+     ],
+     "sfx": [
+      "knock3_soft"
+     ],
+     "hold": 4.2
+    }
+   ],
+   "dents": 5,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "laptop",
+     "x": 860.0,
+     "y": 830.0
+    },
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 860.0,
+     "y": 1290.0
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "nell": {
+   "name": "Nell",
+   "style": "pigtails",
+   "hair": [
+    110,
+    62,
+    36
+   ],
+   "skin": [
+    244,
+    202,
+    168
+   ],
+   "soft": "1",
+   "scale": "0.74",
+   "voice": "af_sky"
+  },
+  "adler": {
+   "name": "Mrs Adler",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "topbun",
+   "hair": [
+    186,
+    186,
+    194
+   ],
+   "skin": [
+    238,
+    196,
+    164
+   ],
+   "soft": "1",
+   "cloth": [
+    150,
+    84,
+    110
+   ],
+   "age": "old",
+   "voice": "bf_isabella",
+   "speed": "0.92"
+  }
+ },
+ "episode_id": "BY-0001",
+ "title": "Every Day at Four, She Hit the Ceiling",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "open choice",
+ "premise": "Mr Stickman works from home above a ninety-three-year-old who hits her ceiling with a broom every day at four, so he hushes his small daughter until the flat is silent, and then the neighbour climbs the stairs to ask what is wrong.",
+ "hook_question": "Why does the woman downstairs hit her ceiling at four every day?",
+ "final_image": "A broom handle wearing a child's wool sock, tapping softly on the ceiling under a father and daughter racing cooking pots.",
+ "synopsis": "Every day at four, the woman downstairs hits her ceiling with a broom. Mr Stickman has one client left and a noisy daughter, so he buys two rugs and makes the floor fall asleep. Then Mrs Adler, ninety-three, climbs twenty-two stairs to ask him a question he can't answer.",
+ "closing_question": "Who at home has learned to be quiet around you?",
+ "hero_object": "Mrs Adler's broom",
+ "inspired_by": [
+  "https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html",
+  "https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "family",
+  "parenting",
+  "neighbours",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "EVERY DAY AT FOUR|SHE HIT THE CEILING."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

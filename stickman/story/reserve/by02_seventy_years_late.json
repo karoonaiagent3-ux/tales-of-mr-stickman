@@ -1,0 +1,856 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "library",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    },
+    "bell": {
+     "x": 300,
+     "act": "hold",
+     "face": 1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "bell": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "ALGEBRA ONE",
+        "DUE BACK: 3 MAY 1956"
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "late",
+     "text": "The book was seventy years late."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "bell": {
+       "expr": "happy"
+      },
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "labels": {
+      "bell": "AGE 94"
+     },
+     "key": "closing",
+     "text": "Mr Bellamy was ninety-four. He got there ten minutes before closing."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "wide"
+      }
+     },
+     "card": "FINE: $2,500 +",
+     "sfx": [
+      "ding"
+     ],
+     "key": "dollars",
+     "text": "At ten cents a day, that came to more than two thousand five hundred dollars."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "me",
+     "text": "It's all right, sir. We can forget the fine. Just leave it with me."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "bell": {
+       "act": "stand",
+       "expr": "wide",
+       "prop": "book"
+      }
+     },
+     "pause": 1.0,
+     "speaker": "bell",
+     "key": "finished",
+     "text": "Leave it? I'm not finished."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      },
+      "bell": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "RETURN  X",
+        "RENEW  ?"
+       ]
+      }
+     ],
+     "key": "renew",
+     "text": "He hadn't come to return it. He'd come to renew it."
+    }
+   ],
+   "clock": 9,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "computer",
+     "x": 860.0,
+     "y": 1290.0
+    },
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1300.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "library",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    },
+    "bell": {
+     "x": 300,
+     "act": "hold",
+     "face": 1,
+     "prop": "ticket"
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "bell": {
+       "act": "hold",
+       "prop": "ticket"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PAGE 12",
+        "bus ticket, 1956"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "twelve",
+     "text": "An old bus ticket marked his place. Page twelve."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "bell": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PAGE 12",
+        "bus ticket, 1956"
+       ]
+      }
+     ],
+     "speaker": "bell",
+     "key": "Monday",
+     "text": "Night school. The baby came on a Thursday. I said I'd catch up by Monday."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "years",
+     "text": "Sir, that was seventy years ago."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "bell": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "bell",
+     "key": "busy",
+     "text": "I know. I've been busy."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "card": "8:52   LAST BUS: 9:10",
+     "key": "home",
+     "text": "Mr Stickman looked at the clock. He had one bus home."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "phone",
+     "text": "You could look up the answers on a phone, you know."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "bell": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "bell",
+     "key": "thirteen",
+     "text": "I don't want the answers. I want page thirteen."
+    }
+   ],
+   "cut": 1,
+   "clock": 9,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "computer",
+     "x": 860.0,
+     "y": 1290.0
+    },
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1300.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "library",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "type",
+     "face": 1
+    },
+    "bell": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "crouch",
+       "face": -1,
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 700,
+       "hot": true,
+       "text": "BOOK NOT FOUND"
+      }
+     ],
+     "key": "card",
+     "text": "The computer had never heard of it. So he reached under the counter for a paper card."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PARAMEDIC EXAM",
+        "STUDY GUIDE"
+       ]
+      }
+     ],
+     "key": "with",
+     "text": "And his own book slid out with it."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "bell": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "RENEWED",
+        "RENEWED",
+        "RENEWED",
+        "RENEWED x 104"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "speaker": "bell",
+     "key": "love",
+     "text": "Renewed. Renewed. Renewed. You must love this one."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "RENEWED",
+        "RENEWED",
+        "RENEWED",
+        "RENEWED x 104"
+       ]
+      }
+     ],
+     "key": "himself",
+     "text": "Every three weeks, for six years, he'd stamped it out to himself."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "bell": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "bell",
+     "key": "end",
+     "text": "How does it end?"
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "closed"
+      }
+     },
+     "labels": {
+      "hero": "PAGE 9"
+     },
+     "pause": 1.3,
+     "key": "nine",
+     "text": "Mr Stickman had got as far as page nine."
+    }
+   ],
+   "cut": 1,
+   "clock": 9,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "computer",
+     "x": 860.0,
+     "y": 1290.0
+    },
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1300.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": -300,
+     "act": "stand",
+     "face": 1
+    },
+    "bell": {
+     "x": -500,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "card": "9:10",
+     "show": [
+      {
+       "kind": "thing",
+       "name": "bus",
+       "x": 600,
+       "y": 1330
+      }
+     ],
+     "key": "doors",
+     "text": "Outside, the last bus opened its doors."
+    },
+    {
+     "id": "b21",
+     "show": [
+      {
+       "kind": "thing",
+       "name": "bus",
+       "x": 600,
+       "y": 1330,
+       "dx": 1300,
+       "delay": 0.9
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "pause": 1.2,
+     "key": "empty",
+     "text": "It waited a moment. Then it pulled away, empty."
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "library",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "bell": {
+     "x": 260,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 820,
+     "act": "sit_chair",
+     "face": -1,
+     "y": 1290
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "bell": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      }
+     ],
+     "key": "on",
+     "text": "One lamp was still on."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "bell": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      }
+     ],
+     "speaker": "bell",
+     "key": "letters",
+     "text": "Why are there letters in it?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "know",
+     "text": "I was hoping you'd know."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "bell": {
+       "act": "write",
+       "expr": "normal"
+      },
+      "hero": {
+       "act": "sit_chair"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "3x + 4 = 19",
+        "x = 7  X",
+        "x = 5  OK"
+       ]
+      }
+     ],
+     "key": "right",
+     "text": "It took them until eleven. It was wrong, and wrong again, and then it was right."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "bell": {
+       "act": "sit_chair",
+       "prop": "ticket",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PAGE 13"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.9,
+     "key": "page",
+     "text": "Mr Bellamy picked up the bus ticket, and moved it over one page."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "bell": {
+       "act": "sit_chair",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PAGE 13"
+       ]
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "bell",
+     "key": "turn",
+     "text": "Your turn."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 430,
+       "y": 1160,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "openbook",
+       "x": 660,
+       "y": 1160,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "PAGE 10"
+       ]
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "pause": 1.6,
+     "key": "new",
+     "text": "Mr Stickman opened his. After six years, the spine still cracked like a new one."
+    }
+   ],
+   "dark": 1,
+   "clock": 11,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 540.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "bell": {
+   "name": "Mr Bellamy",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "waves",
+   "hair": [
+    206,
+    200,
+    192
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "cloth": [
+    70,
+    104,
+    92
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.92"
+  }
+ },
+ "episode_id": "BY-0002",
+ "title": "The Book Was Seventy Years Late. He Didn't Come to Return It.",
+ "design": "NIGHT",
+ "theme": "Personal growth",
+ "ending_type": "second chance",
+ "premise": "Ten minutes before closing, a ninety-four-year-old brings a night-school algebra book back to the library seventy years late, and the clerk, Mr Stickman, finds out the old man wants to renew it.",
+ "hook_question": "Why would anyone bring a library book back after seventy years?",
+ "final_image": "Two open books under one lamp in a dark library, a 1956 bus ticket marking page thirteen.",
+ "synopsis": "Mr Bellamy borrowed an algebra book in 1956 and stopped at page twelve. Seventy years later he puts it on the counter ten minutes before closing. Mr Stickman has a last bus to catch, and a book of his own under the counter that he would rather not talk about.",
+ "closing_question": "What page did you stop on?",
+ "hero_object": "a 1956 bus ticket used as a bookmark",
+ "inspired_by": [
+  "https://www.simplemost.com/100-year-olds-talk-biggest-regrets-best-advice/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "second chance",
+  "library",
+  "never too late",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b05",
+  "text": "70 YEARS LATE.|NOT FINISHED."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}
