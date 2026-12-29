@@ -1,0 +1,46 @@
+// Borrowed Years sample 2. Kept out of bank/ and reserve/ so the daily pipeline never picks it.
+@ep BY-0002 | The Book Was Seventy Years Late. He Didn't Come to Return It. | NIGHT | Personal growth | second chance
+premise: Ten minutes before closing, a ninety-four-year-old brings a night-school algebra book back to the library seventy years late, and the clerk, Mr Stickman, finds out the old man wants to renew it.
+hook: Why would anyone bring a library book back after seventy years?
+final: Two open books under one lamp in a dark library, a 1956 bus ticket marking page thirteen.
+synopsis: Mr Bellamy borrowed an algebra book in 1956 and stopped at page twelve. Seventy years later he puts it on the counter ten minutes before closing. Mr Stickman has a last bus to catch, and a book of his own under the counter that he would rather not talk about.
+closing: What page did you stop on?
+object: a 1956 bus ticket used as a bookmark
+inspired: https://www.simplemost.com/100-year-olds-talk-biggest-regrets-best-advice/
+tags: stickman, animated story, second chance, library, never too late, borrowed years, short film
+thumb: b05 | 70 YEARS LATE.|NOT FINISHED.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast bell: Mr Bellamy; acc=cardigan; style=waves; hair=206,200,192; skin=206,154,116; cloth=70,104,92; age=old; voice=bm_lewis; speed=0.92
+# s01 library night clear quiet | clock=9 things=computer@860@1290,counter@700@1300@0.8@front | hero x=700 act=stand f=-1; bell x=300 act=hold f=1 p=book
+b01 [bell act=hold p=book e=normal] {note x=540 y=640 hot=1: ALGEBRA ONE / DUE BACK: 3 MAY 1956} (sfx thud) The book was seventy years ~late~.
+b02 [bell e=happy; hero e=wide] {lab bell=AGE 94} Mr Bellamy was ninety-four. He got there ten minutes before ~closing~.
+b03 [hero act=type e=wide] {card FINE: $2,500 +} (sfx ding) At ten cents a day, that came to more than two thousand five hundred ~dollars~.
+b04 [hero act=talk e=happy] @hero It's all right, sir. We can forget the fine. Just leave it with ~me~.
+b05 [bell act=stand e=wide p=book] (pause 1.0) @bell Leave it? I'm not ~finished~.
+b06 [hero act=stand e=wide; bell act=hold e=happy] {note x=540 y=640 hot=0: RETURN  X / RENEW  ?} He hadn't come to return it. He'd come to ~renew~ it.
+# s02 library night clear neutral | cut=1 clock=9 things=computer@860@1290,counter@700@1300@0.8@front | hero x=700 act=stand f=-1; bell x=300 act=hold f=1 p=ticket
+b07 [bell act=hold p=ticket] {note x=540 y=640 hot=0: PAGE 12 / bus ticket, 1956} (sfx paper) An old bus ticket marked his place. Page ~twelve~.
+b08 [bell act=talk e=normal] {note x=540 y=640 hot=0: PAGE 12 / bus ticket, 1956} @bell Night school. The baby came on a Thursday. I said I'd catch up by ~Monday~.
+b09 [hero act=talk e=wide] (pause 0.3) @hero Sir, that was seventy ~years~ ago.
+b10 [bell act=shrug e=normal] (pause 0.8) @bell I know. I've been ~busy~.
+b11 [hero act=think e=sad] {card 8:52   LAST BUS: 9:10} Mr Stickman looked at the clock. He had one bus ~home~.
+b12 [hero act=talk e=normal] @hero You could look up the answers on a ~phone~, you know.
+b13 [bell act=talk e=normal] (pause 0.7) @bell I don't want the answers. I want page ~thirteen~.
+# s03 library night clear tense | cut=1 clock=9 things=computer@860@1290,counter@700@1300@0.8@front | hero x=700 act=type f=1; bell x=300 act=stand f=1 p=book
+b14 [hero act=crouch f=-1 e=normal] (sfx buzz) {text size=60 y=700 hot: BOOK NOT FOUND} The computer had never heard of it. So he reached under the counter for a paper ~card~.
+b15 [hero act=hold p=notebook e=wide] (sfx thud) {note x=540 y=640 hot=0: PARAMEDIC EXAM / STUDY GUIDE} And his own book slid out ~with~ it.
+b16 [bell act=point e=happy] {note x=540 y=600 hot=3: RENEWED / RENEWED / RENEWED / RENEWED x 104} (sfx stamp) @bell Renewed. Renewed. Renewed. You must ~love~ this one.
+b17 [hero act=hold e=sad] {note x=540 y=600 hot=3: RENEWED / RENEWED / RENEWED / RENEWED x 104} Every three weeks, for six years, he'd stamped it out to ~himself~.
+b18 [bell act=talk e=normal] (pause 0.6) @bell How does it ~end~?
+b19 [hero act=slump e=closed] {lab hero=PAGE 9} (pause 1.3) Mr Stickman had got as far as page ~nine~.
+# s04 street night clear quiet | hero x=-300 act=stand f=1; bell x=-500 act=stand f=1
+b20 {card 9:10} {thing bus x=600 y=1330} Outside, the last bus opened its ~doors~.
+b21 {thing bus x=600 y=1330 dx=1300 delay=0.9} (sfx whoosh) (pause 1.2) It waited a moment. Then it pulled away, ~empty~.
+# s05 library night clear warm | dark=1 clock=11 things=table@540@1290@front,desklamp@540@1162@front | bell x=260 act=sit_chair f=1 y=1290; hero x=820 act=sit_chair f=-1 y=1290
+b22 [bell act=sit_chair e=normal] {thing openbook x=430 y=1160 front} One lamp was still ~on~.
+b23 [bell act=sit_chair e=sad] {thing openbook x=430 y=1160 front} @bell Why are there ~letters~ in it?
+b24 [hero act=sit_chair e=sad] {thing openbook x=430 y=1160 front} (pause 0.6) @hero I was hoping you'd ~know~.
+b25 [bell act=write e=normal; hero act=sit_chair] {thing openbook x=430 y=1160 front} {note x=540 y=640 hot=2: 3x + 4 = 19 / x = 7  X / x = 5  OK} It took them until eleven. It was wrong, and wrong again, and then it was ~right~.
+b26 [bell act=sit_chair p=ticket e=happy; hero act=sit_chair e=happy] {thing openbook x=430 y=1160 front} {note x=540 y=640 hot=0: PAGE 13} (sfx paper) (pause 0.9) Mr Bellamy picked up the bus ticket, and moved it over one ~page~.
+b27 [bell act=sit_chair e=happy p=none] {thing openbook x=430 y=1160 front} {note x=540 y=640 hot=0: PAGE 13} (pause 0.7) @bell Your ~turn~.
+b28 [hero act=write e=wide] {thing openbook x=430 y=1160 front} {thing openbook x=660 y=1160 front} {note x=540 y=640 hot=0: PAGE 10} (sfx crack) (pause 1.6) Mr Stickman opened his. After six years, the spine still cracked like a ~new~ one.

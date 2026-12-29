@@ -73,6 +73,24 @@ def sfx(name, rng):
     if name == "step":
         m = int(0.09 * SR); k = np.arange(m) / SR
         return 0.08 * _lp(rng.standard_normal(m), 2500) * np.exp(-k * 40)
+    if name in ("knock3", "knock3_soft"):  # broom handle on a wooden ceiling
+        out = np.zeros(int(1.6 * SR)); g = 0.6 if name == "knock3" else 0.28
+        for j in range(3):
+            k, e = env(0.25, 26); s0 = int((0.2 + j * 0.45) * SR)
+            out[s0:s0 + len(k)] += g * (np.sin(2 * np.pi * 140 * k) + 0.5 * np.sin(2 * np.pi * 310 * k) * np.exp(-k * 30)) * e
+        return out
+    if name == "clang":  # cooking pots hitting the floor
+        out = np.zeros(int(1.8 * SR))
+        for j, (t0, f) in enumerate(((0, 520), (0.12, 690), (0.27, 610), (0.5, 760), (0.62, 640))):
+            k, e = env(0.9, 7 + j); s0 = int(t0 * SR)
+            ring = sum(np.sin(2 * np.pi * f * r * k) / (i + 1) for i, r in enumerate((1, 2.32, 3.87)))
+            out[s0:s0 + len(k)] += 0.11 * ring * e + 0.35 * np.sin(2 * np.pi * 95 * k) * np.exp(-k * 28)
+        return out
+    if name == "stamp":
+        k, e = env(0.25, 30); return 0.45 * np.sin(2 * np.pi * 120 * k) * e + 0.08 * _lp(rng.standard_normal(len(k)), 2000) * e
+    if name == "shutter":
+        k, e = env(0.12, 50); a = 0.2 * _bp(rng.standard_normal(len(k)), 900, 4500) * e
+        return np.concatenate([a, np.zeros(int(0.05 * SR)), a * 0.7])
     if name == "chime":
         out = np.zeros(int(2.4 * SR))
         for j, f in enumerate((1046.5, 1318.5, 1568)):

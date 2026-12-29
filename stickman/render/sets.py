@@ -607,7 +607,120 @@ def loc_void(P, sc):
     return L
 
 
+def loc_duplex(P, sc):
+    """two flats, one above the other, cut open: floors at y=830 and y=GROUND."""
+    L = sky(P, 0, GY, seed=sc.get("seed", 5), skyline=True)
+    x0, x1 = 60, 1020
+    P.R(x0 - 26, 470, x1 + 26, GY + 40, (120, 74, 60))  # outer walls
+    for yy in range(484, GY + 30, 30):
+        for xs in (x0 - 24, x1 + 2):
+            P.LN([(xs, yy), (xs + 22, yy)], (90, 54, 44), 2)
+    P.PG([(x0 - 60, 474), (x1 + 60, 474), (x1 + 20, 440), (x0 - 20, 440)], (84, 60, 60))  # roof
+    P.R(x0, 486, x1, 830, (172, 150, 120), ol=False)
+    P.R(x0, 880, x1, GY, (120, 134, 128), ol=False)
+    if not P.retro:
+        for x in range(x0 + 16, x1 - 20, 46):
+            P.R(x, 486, x + 16, 830, (160, 138, 110), ol=False); P.R(x, 880, x + 16, GY, (110, 124, 118), ol=False)
+    P.R(x0, 830, x1, 880, (110, 78, 54))  # the floor between them
+    for x in range(x0 + 40, x1, 90):
+        P.LN([(x, 832), (x, 878)], (78, 54, 38), 3)
+    L += window(P, 120, 560, 130, 130, seed=3, curtain=None)
+    P.R(330, 560, 560, 572, WOOD_C); bx = 340  # toy shelf
+    for w, h, c in ((26, 40, (200, 90, 80)), (34, 28, (90, 150, 200)), (22, 50, (230, 190, 80)), (40, 34, (110, 170, 110))):
+        P.R(bx, 560 - h, bx + w, 560, c); bx += w + 12
+    P.LN([(700, 486), (700, 540)], (60, 60, 60), 3); P.PG([(664, 572), (736, 572), (718, 540), (682, 540)], (230, 190, 120))
+    P.R(120, 990, 300, GY, (110, 76, 52))  # downstairs: dresser with plates, clock
+    for yy in (1060, 1130, 1200):
+        P.LN([(126, yy), (294, yy)], (80, 54, 38), 4)
+    for k in range(3):
+        P.E(138 + k * 52, 1012, 178 + k * 52, 1052, (222, 222, 214))
+    clock(P, 420, 1010, 38, hour=sc.get("clock", 4))
+    for k in range(sc.get("dents", 0)):  # broom marks in the plaster
+        P.E(640 + (k * 47) % 130, 884 + (k * 5) % 9, 652 + (k * 47) % 130, 894 + (k * 5) % 9, (60, 60, 58), ol=False)
+    P.LN([(900, 960), (900, GY)], (90, 76, 60), 8); P.PG([(850, 990), (950, 990), (926, 930), (874, 930)], (236, 200, 140))
+    P.R(-10, GY, W + 10, H, (70, 64, 60))
+    P.R(-10, GY, W + 10, GY + 26, (100, 96, 92))
+    L += [("pool", 700, 620, 330, 200, WARM, 0.34), ("pool", 900, 1040, 300, 210, WARM, 0.36), ("pool", 420, 760, 300, 120, WARM, 0.12)]
+    P.LABEL(540, GY + 60, "two floors")
+    return L
+
+
+def loc_landing(P, sc):
+    """top of a stairwell, a front door standing open."""
+    L = []
+    wall(P, 470, (120, 124, 116), pattern="panel")
+    P.R(560, 660, 900, GY, (96, 66, 48)); P.R(584, 684, 876, GY, (236, 196, 130))  # doorway, lit room behind
+    P.R(600, 700, 860, GY, (206, 170, 120), ol=False)
+    P.PG([(876, 684), (1010, 720), (1010, GY + 40), (876, GY)], (130, 70, 56))  # open door
+    P.E(980, 980, 1000, 1000, (230, 200, 110))
+    P.R(940, 820, 972, 852, (230, 200, 110))
+    P.PG([(-10, GY), (330, GY), (240, GY + 90), (-10, GY + 90)], (60, 56, 54))  # stairs going down
+    for k in range(5):
+        P.LN([(20 + k * 62, GY - 190 + k * 8), (20 + k * 62, GY)], (90, 70, 56), 6)
+    P.LN([(-10, GY - 196), (330, GY - 150)], (150, 105, 70), 14)
+    floor(P, GY, "tiles", (130, 124, 116))
+    L += [("rect", 590, 690, 870, GY, WARM, 0.4), ("pool", 720, GY + 40, 300, 80, WARM, 0.3), ("pool", 220, 520, 240, 160, WARM, 0.2)]
+    P.LABEL(300, GY + 40, "landing")
+    return L
+
+
+def loc_library(P, sc):
+    L = []
+    wall(P, 460, (96, 84, 72))
+    for i, x in enumerate((20, 215, 690, 885)):
+        bookshelf(P, x, 180, 700, seed=4 + i + sc.get("seed", 0))
+    L += window(P, 440, 560, 200, 260, seed=sc.get("seed", 6), curtain=None)
+    clock(P, 540, 500, 36, hour=sc.get("clock", 9))
+    for x in (200, 540, 880):
+        if sc.get("dark"):
+            break
+        P.PG([(x - 44, 486), (x + 44, 486), (x + 24, 460), (x - 24, 460)], (60, 120, 90))
+        L.append(("cone", x, 486, x, GY, 30, 190, WARM, 0.32))
+    if sc.get("dark"):  # one lamp left on, over the table
+        L += [("pool", 540, GY - 190, 330, 220, WARM, 0.62), ("pool", 540, GY + 30, 360, 70, WARM, 0.3)]
+    floor(P, GY, "boards", (110, 78, 54))
+    P.LABEL(540, GY + 40, "library")
+    return L
+
+
+def loc_lounge(P, sc):
+    """a living room; pics=wall draws a crowded picture wall around one empty middle, pics=few a small one."""
+    from .things import picture
+    L = []
+    wall(P, 460, (128, 108, 100))
+    pics = sc.get("pics")
+    if pics == "wall":
+        r = _rng(12)
+        k = 0
+        for row in range(6):
+            for col in range(8):
+                x, y = 88 + col * 129, 512 + row * 104
+                if abs(x - 540) < 200 and abs(y - 740) < 140:
+                    continue
+                picture(P, x + r.uniform(-5, 5), y + r.uniform(-5, 5), r.uniform(92, 114), r.uniform(74, 92), f"snap{k}"); k += 1
+    elif pics == "few":
+        for k, (x, y) in enumerate(((190, 640), (880, 640), (190, 860), (880, 860))):
+            picture(P, x, y, 150, 120, f"snap{k + 1}")
+    elif not pics:
+        L += window(P, 130, 560, 240, 260, seed=sc.get("seed", 5))
+        picture(P, 860, 640, 150, 120, "snap2")
+        bookshelf(P, 850, 170, 340)
+    if sc.get("bunting"):
+        pts = [(-10, 470)] + [(x, 470 + 34 * math.sin(math.pi * (x % 360) / 360)) for x in range(0, W + 20, 30)]
+        P.LN(pts, (230, 230, 230), 3)
+        for j, x in enumerate(range(30, W, 60)):
+            yb = 470 + 34 * math.sin(math.pi * (x % 360) / 360)
+            P.PG([(x - 18, yb), (x + 18, yb), (x, yb + 40)], ((220, 90, 80), (240, 200, 90), (90, 150, 210))[j % 3])
+    floor(P, GY, "boards")
+    L += [("pool", 540, 700, 420, 260, WARM, 0.26)]
+    P.LABEL(540, GY + 40, "living room")
+    return L
+
+
+WOOD_C = (150, 105, 70)
+
 LOCATIONS = {
+    "duplex": loc_duplex, "landing": loc_landing, "library": loc_library, "lounge": loc_lounge,
     "bedroom": loc_bedroom, "apartment": loc_apartment, "office": loc_office, "classroom": loc_classroom,
     "hallway": loc_hallway, "stage": loc_stage, "cafe": loc_cafe, "street": loc_street, "park": loc_park,
     "rooftop": loc_rooftop, "station": loc_station, "gym": loc_gym, "hospital": loc_hospital,

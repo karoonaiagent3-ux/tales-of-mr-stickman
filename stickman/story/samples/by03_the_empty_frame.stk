@@ -1,0 +1,51 @@
+// Borrowed Years sample 3. Kept out of bank/ and reserve/ so the daily pipeline never picks it.
+@ep BY-0003 | She Turned 100 and Hung an Empty Frame. He Thought She Forgot. | RETRO | Personal growth | reversal
+premise: Hired to hang a hundred framed pictures for Mrs Quill's hundredth birthday, Mr Stickman finds the middle one empty and keeps trying to fill it, until she asks what hangs in the middle of his own wall.
+hook: Why would a woman turning one hundred hang an empty frame in the middle of her wall?
+final: Mr Stickman's own wall, his trophy photo moved to one side, a perfectly straight empty frame in the middle.
+synopsis: Mrs Quill wants ninety-nine photographs and one empty frame on the wall by six. Mr Stickman is sure she has forgotten one. He tries the wedding, the motorbike and the moon landing, and she takes every one of them out again.
+closing: What are you still leaving room for?
+object: the empty picture frame
+inspired: https://www.service95.com/100th-issue-shirley-100-interview, https://www.cp24.com/news/world/2026/07/02/at-104-a-baltimore-centenarian-shares-the-mindset-she-credits-for-a-joyful-life/
+tags: stickman, animated story, funny, birthday, growing older, borrowed years, short film
+thumb: b01 | 99 PHOTOS.|1 EMPTY FRAME.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast quill: Mrs Quill; acc=cardigan; style=curls; hair=226,226,228; skin=214,160,122; cloth=120,70,130; age=old; soft=1; voice=bf_emma; speed=0.95
+cast owen: Owen; acc=tie; style=bob; hair=70,46,36; skin=232,186,150; voice=am_liam
+# s01 lounge day clear warm | pics=wall things=photo@540@740 | hero x=790 act=stand f=-1; quill x=300 act=stand f=1
+b01 [hero act=point e=normal] {thing photo x=540 y=740 hot=1} For her hundredth birthday, Mrs Quill hung ninety-nine photographs. And one empty ~frame~.
+b02 [hero act=think e=sad] {thing photo x=540 y=740 hot=1} Mr Stickman was hired to hang them. He was sure she'd ~forgotten~ one.
+b03 [hero act=talk e=normal] {thing photo x=540 y=740 hot=1} (pause 0.3) @hero There's nothing in the ~middle~ one.
+b04 [quill act=talk e=happy] {thing photo x=540 y=740 hot=1} (pause 0.7) @quill I know. Is it ~straight~?
+b05 [hero act=slump e=sad] {card WALL: 99 / 100|y=330} The family was paying for a hundred pictures. No hundred, no ~money~.
+# s02 lounge day clear warm | cut=1 pics=wall | hero x=790 act=stand f=-1; quill x=300 act=stand f=1
+b06 [hero act=reach e=happy] {thing photo x=540 y=740 pic=wedding} (sfx pop) So he found her wedding, and slipped it ~in~.
+b07 [quill act=reach e=happy; hero act=stand] {thing photo x=540 y=740 pic=wedding} @quill Lovely day. It rained. Not ~there~.
+b08 [quill act=hold p=photo; hero act=reach e=normal] {thing photo x=540 y=740 pic=motorbike} (sfx pop) Out it came. He tried the ~motorbike~.
+b09 [quill act=reach e=happy p=none; hero act=stand e=wide] {thing photo x=540 y=740 pic=motorbike} @quill Lovely day. I broke my leg. Not ~there~.
+b10 [hero act=reach e=angry; quill act=stand] {thing photo x=540 y=740 pic=moon} {text size=40 y=330: BABY? NO. MOON LANDING? NO.} (sfx pop) He tried the baby. He tried the moon ~landing~.
+b11 [hero act=shrug e=sad] {thing photo x=540 y=740 hot=1} (pause 0.3) @hero Then which was your ~best~ day?
+b12 [quill act=shrug e=normal] {thing photo x=540 y=740 hot=1} (pause 1.0) @quill How should I know? It's only ~Tuesday~.
+# s03 lounge day clear quiet | cut=1 pics=wall things=photo@540@740 | hero x=790 act=stand f=-1; quill x=300 act=stand f=1
+b13 [quill act=talk e=normal] @quill What's in the middle of ~yours~?
+b14 [hero act=cheer e=happy] {thing photo x=540 y=740 pic=trophy} {text size=56 y=330 hot: AGE 17} (sfx applause) @hero Me. Winning the state final. I was ~seventeen~.
+b15 [quill act=think e=normal; hero act=stand e=happy] (pause 0.2) @quill And what did you hang ~next~ to it?
+b16 [hero act=reach e=sad] {thing photo x=540 y=740 hot=1} (pause 1.4) Mr Stickman straightened a frame that was already ~straight~.
+# s04 lounge night clear joy | pics=wall bunting=1 things=photo@540@740,caketable@540@1290 | hero x=850 act=hold f=-1 p=camera; owen x=250 act=stand f=1; quill x=-300 act=stand f=1
+b17 [owen act=talk e=happy] {card 6:00 PM|y=330} @owen Everybody in! This one's for the ~middle~!
+b18 [hero act=hold p=camera e=normal; owen act=wave] {text size=44 y=330: CANDLES. FLASH. FRAME. PAID.} (sfx shutter) His job was simple. Candles. Flash. Frame. Get ~paid~.
+b19 [hero e=wide; owen act=stand e=wide] {bubble x=540 y=960: WHERE IS SHE?} (pause 1.0) He looked through the camera. There was cake. There was no Mrs ~Quill~.
+# s05 street night clear neutral | things=van@700@1330 | hero x=-60 act=stand f=1 p=camera; quill x=-300 act=stand f=1
+b20 [hero to=330 p=camera e=wide] {thing van x=700 y=1330 rider=1} She was outside, sitting in his ~van~.
+b21 [hero act=stand] {thing van x=700 y=1330 rider=1} @quill I've never seen the sea in the ~dark~.
+b22 [hero act=point f=-1 e=sad] {thing van x=700 y=1330 rider=1} (pause 0.2) @hero They're waiting for the ~picture~.
+b23 [hero act=stand f=1 e=wide] {thing van x=700 y=1330 rider=1} (pause 0.9) @quill They've got ~ninety-nine~.
+b24 [hero act=slump f=-1 e=sad p=none] {text size=44 y=440 hot: NO PICTURE. NO PAY.} {thing van x=700 y=1330 rider=1} (sfx thud) (pause 0.9) He put the camera down on the front ~step~.
+# s06 beach night clear hope | hero x=720 act=stand f=-1; quill x=330 act=cheer f=1
+b25 [quill act=cheer e=happy; hero act=hug e=wide] {card 9:40 PM} The sea was freezing. She went in up to her ~ankles~.
+b26 [quill act=talk e=happy; hero act=stand e=happy] @quill Did you take a ~picture~?
+b27 [hero act=shrug e=happy] (pause 0.2) @hero I left the ~camera~.
+b28 [quill act=stand e=happy f=-1; hero f=-1] (pause 1.0) @quill ~Good~.
+# s07 lounge dusk clear hope | pics=few | hero x=760 act=stand f=-1
+b29 [hero act=reach e=normal] {thing photo x=360 y=640 w=180 h=142 pic=trophy} {card HIS WALL. WEDNESDAY.|y=330} On Wednesday, Mr Stickman moved the state final a little to the ~left~.
+b30 [hero act=stand e=happy] {thing photo x=360 y=640 w=180 h=142 pic=trophy} {thing photo x=548 y=640 w=180 h=142 hot=1} (sfx pop) (pause 1.8) Then he hung a new frame in the middle, and checked it was ~straight~.

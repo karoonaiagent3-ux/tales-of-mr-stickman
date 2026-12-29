@@ -6,13 +6,51 @@ from .style import font
 OUT = (20, 20, 26, 255)
 
 
-def draw_prop(dr, design, kind, info, face, s=1.0, text=None, t=0.0):
+def draw_prop(dr, design, kind, info, face, s=1.0, text=None, t=0.0, tb=0.0):
     """dr draws at 1x screen coords on an RGBA overlay. returns optional glow point."""
     h1, h2 = info["h1"], info["h2"]
     ol = OUT if design.outline else None
     retro = design.name == "RETRO"
     mono = lambda c: (235, 235, 235, 255) if retro else c
     hx, hy = h1
+    if kind and kind.startswith("broom"):
+        wood, straw, sock = mono((196, 150, 96, 255)), mono((226, 190, 104, 255)), mono((90, 150, 230, 255))
+        g = info["ground"]
+        if kind == "broom_cane":  # leaning on it: handle in the hand, bristles on the floor
+            top, bot, x0, x1 = hy - 34 * s, g - 4, hx, hx + 8 * face
+        else:  # pointing at the ceiling; three jabs at the start of the beat for broom_jab / broom_sock
+            j = 0.0
+            if kind != "broom" and tb < 1.35:
+                j = abs(math.sin(math.pi * tb / 0.45)) * (34 if kind == "broom_jab" else 16) * s
+            top, bot, x0, x1 = hy - 128 * s - j, hy + 74 * s - j, hx + 40 * face * s, hx + 40 * face * s
+        w = max(4, int(8 * s))
+        dr.line([(x0, top), (x1, bot - 34 * s)], fill=OUT, width=w + 5)
+        dr.line([(x0, top), (x1, bot - 34 * s)], fill=wood, width=w)
+        dr.polygon([(x1 - 10 * s, bot - 40 * s), (x1 + 10 * s, bot - 40 * s), (x1 + 28 * s, bot), (x1 - 28 * s, bot)], fill=straw, outline=OUT, width=3)
+        for k in (-1, 0, 1):
+            dr.line([(x1 + k * 4 * s, bot - 34 * s), (x1 + k * 14 * s, bot - 3)], fill=OUT, width=2)
+        if kind == "broom_sock":
+            dr.rounded_rectangle([x0 - 13 * s, top - 8 * s, x0 + 13 * s, top + 40 * s], radius=int(9 * s), fill=sock, outline=OUT, width=3)
+            dr.rounded_rectangle([x0 - 13 * s, top - 12 * s, x0 + 34 * s, top + 12 * s], radius=int(9 * s), fill=sock, outline=OUT, width=3)
+            dr.line([(x0 - 11 * s, top + 26 * s), (x0 + 11 * s, top + 26 * s)], fill=(245, 245, 245, 255), width=4)
+        return None
+    if kind in ("pot", "camera", "frame", "photo"):
+        mx, my = (h1[0] + h2[0]) / 2, (h1[1] + h2[1]) / 2
+        if kind == "pot":
+            dr.rounded_rectangle([mx - 34 * s, my - 34 * s, mx + 34 * s, my + 14 * s], radius=int(8 * s), fill=mono((206, 84, 70, 255)), outline=OUT, width=3)
+            dr.line([(mx - 40 * s, my - 34 * s), (mx + 40 * s, my - 34 * s)], fill=OUT, width=5)
+            dr.line([(mx + 34 * s, my - 22 * s), (mx + 56 * s, my - 22 * s)], fill=OUT, width=6)
+        elif kind == "camera":
+            dr.rectangle([mx - 30 * s, my - 34 * s, mx + 30 * s, my + 6 * s], fill=(70, 74, 86, 255), outline=(235, 235, 235, 255), width=3)
+            dr.ellipse([mx - 13 * s, my - 27 * s, mx + 13 * s, my - 1 * s], fill=(20, 24, 34, 255), outline=(235, 235, 235, 255), width=3)
+        else:
+            dr.rectangle([mx - 46 * s, my - 56 * s, mx + 46 * s, my + 12 * s], fill=mono((176, 124, 70, 255)), outline=OUT, width=3)
+            dr.rectangle([mx - 36 * s, my - 46 * s, mx + 36 * s, my + 2 * s], fill=(10, 10, 14, 255) if kind == "frame" else (236, 232, 220, 255), outline=OUT, width=2)
+            if kind == "photo":
+                for k in (-11, 11):
+                    dr.ellipse([mx + (k - 7) * s, my - 38 * s, mx + (k + 7) * s, my - 24 * s], fill=(60, 60, 70, 255))
+                    dr.line([(mx + k * s, my - 24 * s), (mx + k * s, my - 4 * s)], fill=(60, 60, 70, 255), width=5)
+        return None
     if kind == "phone":
         dr.rounded_rectangle([hx - 10 * s, hy - 18 * s, hx + 10 * s, hy + 12 * s], radius=3, fill=(150, 215, 255, 255), outline=ol, width=2)
         return (hx, hy - 4)

@@ -38,7 +38,7 @@ def synth_lines(m, cache_dir, log=print):
     for i, b in enumerate(beats):
         spk = b.get("speaker", "narrator")
         v = narrator if spk == "narrator" else cast.get(spk, {}).get("voice", narrator)
-        spd = m.get("speed", 1.08)
+        spd = round(m.get("speed", 1.08) * float(cast.get(spk, {}).get("speed", 1.0)), 3)  # an older character may speak slower
         key = hashlib.sha1(f"{v}|{spd}|{b['text']}".encode()).hexdigest()[:16]
         p = cache_dir / f"{key}.npy"
         if p.exists():
@@ -196,9 +196,13 @@ def metadata(m):
     desc = m.get("description") or m.get("synopsis", "")
     tags = m.get("tags", [])
     cq = (m.get("closing_question") or "").strip()
+    src = m.get("inspired_by") or []
+    fiction = ("An original animated short story. The characters and events are fiction, inspired by themes in published interviews with people aged 90 and over. "
+               "It does not tell the life of anyone interviewed.\n" + "".join(f"Inspired by: {u}\n" for u in src)
+               if src else "An original animated short story. This is a work of fiction; any resemblance to real people is coincidental.\n")
     body = ((f"{cq}\n\n" if cq else "") + f"{desc}\n\n"
             f"Tales of Mr Stickman — Simple lines. Complicated lives.\n"
-            f"An original animated short story. This is a work of fiction; any resemblance to real people is coincidental.\n"
+            + fiction +
             f"Narration voice is synthetic (Kokoro TTS). Music and sound are original and generated for this channel.\n\n"
             + " ".join("#" + t.replace(" ", "") for t in tags[:5]))
     return dict(title=m["title"][:100], description=body[:4900], tags=tags[:15], pinned_comment=cq or None)
