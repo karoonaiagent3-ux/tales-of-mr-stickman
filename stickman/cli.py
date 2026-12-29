@@ -111,8 +111,8 @@ def cmd_plan(ctx, day=None):
     cands, _ = _story_pool(ctx)  # bank + reserve + private Drive queue (unpublished scripts never live in the public repo)
     chosen = SR.pick_two(cands, hist, ctx.S["writer"]["similarity_threshold"])
     d1, d2 = SR.designs_for(day)
-    if len(chosen) < 2 and ctx.sec.gemini_api_key:  # last resort: write today's story now
-        example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
+    if len(chosen) < 2 and ctx.sec.gemini_api_key and not ctx.S["writer"].get("series_prefix"):  # last resort: write today's story now
+        example = SR.pick_example(cands, day.toordinal()) or json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
         recent = [h["premise"] for h in hist]
         for attempt in range(3):
             if len(chosen) >= 2:
@@ -121,15 +121,16 @@ def cmd_plan(ctx, day=None):
             theme = SR.THEMES[(day.toordinal() + len(chosen)) % len(SR.THEMES)]
             ending = SR.ENDINGS[(day.toordinal() * 2 + len(chosen)) % len(SR.ENDINGS)]
             try:
-                m = SR.gemini_write(ctx.sec.gemini_api_key, ctx.S["writer"].get("gemini_models") or ctx.S["writer"]["gemini_model"], theme, ending, recent, f"TMS-{day:%y%m%d}-{n}", d1, example)
+                m = SR.gemini_write(ctx.sec.gemini_api_key, ctx.S["writer"].get("gemini_models") or ctx.S["writer"]["gemini_model"], theme, ending, recent, f"TMS-{day:%y%m%d}-{n}", d1, example, library=cands)
                 chosen.append(m)
             except Exception as e:
                 log(f"writer attempt failed: {str(e)[:200]}")
     plan = {}
+    designs = SR.assign_designs(chosen, day)
     for i, slot in enumerate(("1", "2")):
         if i < len(chosen):
             m = chosen[i]
-            m["design"] = (d1, d2)[i]
+            m["design"] = designs[i]
             plan[slot] = {"episode_id": m["episode_id"], "design": m["design"], "manifest": m}
         else:
             plan[slot] = {"episode_id": None, "hold_reason": "no original QC-approved story available (reserve empty)"}
@@ -646,7 +647,8 @@ def _story_pool(ctx):
                 ctx.g.drive_download(f["id"], queue_dir / f["name"])
     except Exception as e:
         log(f"private queue unavailable ({type(e).__name__})")
-    return SR.load_bank([queue_dir]), qid
+    prefix = ctx.S["writer"].get("series_prefix") or ""  # owner's choice 2026-12-29: only the Borrowed Years stories air
+    return [m for m in SR.load_bank([queue_dir]) if m.get("episode_id", "").startswith(prefix)], qid
 
 
 def cmd_restock(ctx, day=None):
@@ -666,6 +668,10 @@ def cmd_restock(ctx, day=None):
     force = int(os.environ.get("STICKMAN_RESTOCK_FORCE") or 0)  # manual test: write this many regardless of stock
     if len(stock) >= min_stock and not force:
         return 0
+    if ctx.S["writer"].get("series_prefix"):  # these are written and staged by hand; the free writer only knows the old format
+        alert(ctx, "story stock is low", [f"Only {len(stock)} unused Borrowed Years stories left (about {len(stock) // 2} days).",
+                                          "Ask Claude in the project to write more; days without a story are held, nothing old is posted."])
+        return 0
     if not ctx.sec.gemini_api_key:
         if len(stock) < 4:
             alert(ctx, "story stock is low", [f"Only {len(stock)} unused stories left (about {len(stock) // 2} days).",
@@ -673,7 +679,7 @@ def cmd_restock(ctx, day=None):
         log("no GEMINI_API_KEY; cannot restock"); return 0
     if qid is None:
         log("private queue unavailable; not writing stories that could not be stored"); return 0
-    example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
+    fallback_example = json.loads((SR.BANK / "ep0001_the_torn_letter.json").read_text())
     want = force or min(batch, min_stock - len(stock))
     n = SR.next_episode_number(cands, hist_all)
     recent = [h.get("premise", "") for h in hist_all] + [m["premise"] for m in stock]
@@ -682,7 +688,7 @@ def cmd_restock(ctx, day=None):
         eid = f"TMS-{n:04d}"
         try:
             m = SR.gemini_write(ctx.sec.gemini_api_key, W.get("gemini_models") or W["gemini_model"], theme, ending, recent, eid,
-                                SR.DESIGNS[n % 3], example)
+                                SR.DESIGNS[n % 3], SR.pick_example(cands + stock, n) or fallback_example, library=cands + stock)
         except Exception as e:
             fails.append(f"{theme}/{ending}: {type(e).__name__}: {str(e)[:120]}")
             log(f"writer failed for {theme} / {ending}: {type(e).__name__}: {str(e)[:300]}")

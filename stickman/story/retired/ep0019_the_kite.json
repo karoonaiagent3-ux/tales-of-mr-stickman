@@ -1,0 +1,644 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "box"
+    },
+    "theo": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "kite"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "card": "WEEK 52",
+     "key": "ready",
+     "text": "Saturday, in the garage. The robot was ninety percent done. Mr Stickman had the screwdriver ready."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "theo": {
+       "to": 760,
+       "face": -1
+      }
+     },
+     "labels": {
+      "theo": "NEWSPAPER + TAPE"
+     },
+     "key": "tape",
+     "text": "Then Theo walked in holding a kite made of newspaper and tape."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "theo",
+     "key": "this",
+     "text": "Dad. I don't want to do the robot. I want to enter this."
+    },
+    {
+     "id": "b04",
+     "pause": 1.0,
+     "key": "ten",
+     "text": "The fair was tomorrow. To see why that kite hurt, you'd have to see Mr Stickman at ten."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "fx": "shake",
+     "show": [
+      {
+       "kind": "text",
+       "size": 84,
+       "y": 320,
+       "hot": true,
+       "text": "LAST PLACE"
+      }
+     ],
+     "key": "shoes",
+     "text": "His cardboard volcano exploded early, all over the judge's shoes."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "key": "reunions",
+     "text": "People still brought it up at reunions."
+    }
+   ],
+   "when": "past",
+   "card": "WHEN HE WAS TEN"
+  },
+  {
+   "id": "s03",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "type",
+     "face": 1,
+     "prop": "box"
+    },
+    "theo": {
+     "x": 760,
+     "act": "sit_floor",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "happy"
+      }
+     },
+     "card": "WEEK 6",
+     "key": "midnight",
+     "text": "So when Theo asked to build something together, his father ordered robot parts at midnight."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "theo": {
+       "act": "reach",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "wires",
+     "text": "Can I do the wires?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "screws",
+     "text": "Better let me. You hand me the screws."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "theo": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "card": "WEEK 30",
+     "bar": 0.6,
+     "key": "garage",
+     "text": "So Theo handed him screws. Week after week. Then he stopped coming to the garage."
+    }
+   ],
+   "when": "past",
+   "card": "ONE YEAR EARLIER"
+  },
+  {
+   "id": "s04",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "box"
+    },
+    "theo": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "kite"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "win",
+     "text": "A kite? Anyone can make a kite. This robot could win."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "theo",
+     "key": "screws",
+     "text": "I wanted to make something with you. But you make everything, and I hold the screws."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.2,
+     "labels": {
+      "hero": "EVERY WIRE: HIS"
+     },
+     "key": "his",
+     "text": "He looked at the robot. Every wire, every screw, every decision was his."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "theo": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "speaker": "theo",
+     "key": "made",
+     "text": "I made this by myself. It's not very good. But I made it."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "SCIENCE FAIR ENTRY",
+        "PROJECT: ROBOT",
+        "BY: THEO"
+       ]
+      }
+     ],
+     "key": "work",
+     "text": "That night the entry form sat beside the robot. One more hour on the arm motor and it would work."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "PROJECT: XXXXX KITE",
+        "BY: THEO"
+       ]
+      }
+     ],
+     "key": "kite",
+     "text": "He crossed out the word robot. He wrote kite."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "push",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "key": "corner",
+     "text": "Then he unplugged fifty-two weekends, and pushed them into the corner."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s06",
+   "location": "hilltop",
+   "time": "day",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "theo": {
+     "x": 420,
+     "act": "run",
+     "face": 1,
+     "prop": "kite"
+    },
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "theo": {
+       "act": "run",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "card": "CRASHES: 4",
+     "key": "times",
+     "text": "Before the fair, they took the kite up the hill. It crashed four times."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "theo": {
+       "act": "run",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "flew",
+     "text": "On the fifth, the wind caught it, and it flew."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "kite",
+       "expr": "wide"
+      },
+      "theo": {
+       "act": "talk",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "speaker": "theo",
+     "key": "hard",
+     "text": "Dad, take it! It's pulling so hard!"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "theo": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "falls",
+     "text": "Let it out a little! If you hold too tight, it falls."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "kite",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "key": "worked",
+     "text": "He let the string out. The kite climbed. His son was showing him how something worked."
+    }
+   ],
+   "when": "now",
+   "rays_at": [
+    760,
+    900
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "theo": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "kite"
+    },
+    "judge": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "theo": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "LIFT + DRAG",
+        "by Theo, age 10"
+       ]
+      }
+     ],
+     "key": "right",
+     "text": "At the fair, Theo explained lift and drag in his own words. He got most of them right."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "judge": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "judge",
+     "key": "this",
+     "text": "Did your parents help you build this?"
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "theo": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "theo",
+     "key": "part",
+     "text": "My dad helped me fly it. That's the hard part."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s08",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "box"
+    },
+    "theo": {
+     "x": 640,
+     "act": "sit_floor",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "theo": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 72,
+       "y": 320,
+       "hot": true,
+       "text": "KITE STRING, TIED TO THE ROBOT'S HAND"
+      }
+     ],
+     "key": "Badly",
+     "text": "The robot stands in the corner, unfinished, holding the kite. Theo is doing the wires. Slowly. Badly."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "pause": 1.0,
+     "key": "screws",
+     "text": "Mr Stickman hands him the screws."
+    }
+   ],
+   "when": "now",
+   "seed": 27
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "glasses"
+   ],
+   "voice": "am_michael"
+  },
+  "theo": {
+   "name": "Theo",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    255,
+    170,
+    40
+   ],
+   "scale": "1.0",
+   "voice": "am_puck"
+  },
+  "judge": {
+   "name": "Judge",
+   "acc": [
+    "tie",
+    "glasses"
+   ],
+   "tint": [
+    210,
+    210,
+    210
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0019",
+ "title": "He Spent a Year Building His Son a Robot. The Night Before the Fair, He Unplugged It.",
+ "design": "RETRO",
+ "theme": "Obsession vs Motivation",
+ "ending_type": "reconciliation",
+ "premise": "Mr Stickman spends every weekend for a year building a science-fair robot with his son, until the boy turns up with a newspaper kite he made alone, and the night before the fair Mr Stickman has to decide which project goes on the entry form.",
+ "hook_question": "Why would a boy walk away from a nearly finished robot for a kite made of newspaper?",
+ "final_image": "A half-finished robot in the garage with a newspaper kite's string tied to its hand, Theo doing the wires while his father passes him the screws.",
+ "synopsis": "Mr Stickman's volcano blew up at his own science fair when he was ten. When his son Theo asks to build something together, he builds a robot, and Theo ends up handing him screws for a year. The day before the fair Theo brings home a kite he made by himself, and his father has a pen, an entry form and one night to choose.",
+ "closing_question": "Parents: have you ever built a \"robot\" for your kid that was really for you?",
+ "hero_object": "Theo's newspaper kite",
+ "tags": [
+  "stickman",
+  "animated story",
+  "obsession",
+  "motivation",
+  "father and son",
+  "science fair",
+  "kite",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "52 WEEKENDS. 1 ROBOT.|HE WANTED A KITE."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

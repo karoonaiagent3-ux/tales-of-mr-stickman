@@ -1,0 +1,669 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "angry"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "key": "trash",
+     "text": "Midnight. Mr Stickman dropped a perfect cake into the trash."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "card": "CAKE 400",
+     "key": "taste",
+     "text": "Nine layers. Gold leaf. The cream was three degrees too warm, and only he could taste it."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "MS VALE",
+        "VISITS FRIDAY"
+       ]
+      }
+     ],
+     "key": "opened",
+     "text": "The critic was coming on Friday. On the counter sat a box from his sister that he hadn't opened."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.6,
+     "key": "shop",
+     "text": "He knew where all of this began. The day Ms Vale walked into his father's shop."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "dad": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    },
+    "critic": {
+     "x": 760,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "critic": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 1,
+       "lines": [
+        "TWO STARS",
+        "TIRED. FORGETTABLE."
+       ]
+      }
+     ],
+     "key": "disappeared",
+     "text": "Twenty years earlier, she gave that bakery two stars. The line outside disappeared."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "dad": {
+       "act": "slump",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "speaker": "dad",
+     "key": "hungry",
+     "text": "Don't bake for critics, son. Bake for whoever walks in hungry."
+    },
+    {
+     "id": "b07",
+     "key": "five",
+     "text": "The boy only heard the number. One day, he decided, she would write a five."
+    }
+   ],
+   "when": "past",
+   "card": "TWENTY YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1
+    },
+    "mina": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "mina": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "mina",
+     "key": "something",
+     "text": "There's a line out the door. Can I sell them something?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "cake",
+     "text": "Sell whatever. I need the big oven for the cake."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "mina": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 1,
+       "lines": [
+        "FINAL NOTICE",
+        "PAID - bread money"
+       ]
+      }
+     ],
+     "key": "rent",
+     "text": "So Mina baked plain loaves in the small oven at five every morning. Twice, the bread paid the rent."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "key": "once",
+     "text": "He didn't notice. He was weighing sugar to a tenth of a gram, for a woman who had eaten there once."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s04",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "HANA:",
+        "Will you bake",
+        "my wedding cake?"
+       ]
+      }
+     ],
+     "key": "thing",
+     "text": "Three weeks ago, his sister had asked him for one thing."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "HANA:",
+        "Stick?",
+        "Fine. I'll make it myself."
+       ]
+      }
+     ],
+     "key": "Saturday",
+     "text": "He kept meaning to answer. After Friday. The wedding was last Saturday."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "frosting",
+     "text": "He opened the box. One slice of wedding cake. Lopsided. Far too much frosting."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "cake",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "It leaned.",
+        "Everyone ate it anyway.",
+        "- H"
+       ]
+      }
+     ],
+     "key": "tucked",
+     "text": "There was a card tucked under it."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "expr": "closed",
+       "prop": null
+      }
+     },
+     "pause": 1.2,
+     "key": "crumb",
+     "text": "He sat on the kitchen floor and ate it. It was too sweet. He ate every crumb."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "critic": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "cake"
+    },
+    "mina": {
+     "x": 960,
+     "act": "stand",
+     "face": -1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "critic": {
+       "to": 420
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "one",
+     "text": "Friday, noon. Ms Vale sat down to cake four hundred and one."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "critic": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "critic",
+     "key": "afraid",
+     "text": "It's flawless. It tastes like it was made by someone who's very afraid."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "fx": "shake",
+     "sfx": [
+      "thud"
+     ],
+     "key": "air",
+     "text": "Then she sniffed the air."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "critic": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "mina": "FRESH BREAD"
+     },
+     "speaker": "critic",
+     "key": "Bread",
+     "text": "What's that? Bread?"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.2,
+     "key": "away",
+     "text": "He could say it was his. She'd never know. Five stars, one small lie away."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "normal"
+      },
+      "mina": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "Mina",
+     "text": "My assistant makes it. Her name is Mina."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "red",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    },
+    "mina": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 740,
+       "hot": 2,
+       "lines": [
+        "THREE STARS",
+        "The cake: flawless, frightened.",
+        "Come for Mina's bread."
+       ]
+      }
+     ],
+     "key": "it",
+     "text": "The review ran on Monday. Three stars. His name wasn't in it."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "mina": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "mina",
+     "key": "two",
+     "text": "Three. Your dad got two."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "line",
+     "text": "He'd have liked the bread line."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s07",
+   "location": "street",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "key": "anything",
+     "text": "That night he baked one small cake for Hana. No gold leaf. He didn't measure anything."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "FOR HANA.",
+        "IT LEANS."
+       ]
+      }
+     ],
+     "sfx": [
+      "door"
+     ],
+     "key": "door",
+     "text": "He carried it across town and knocked on his sister's door."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "cake",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.6,
+     "key": "door",
+     "text": "Inside, the music stopped. Footsteps came toward the door."
+    }
+   ],
+   "when": "now",
+   "seed": 22
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "mina": {
+   "name": "Mina",
+   "acc": [
+    "ponytail",
+    "headband"
+   ],
+   "tint": [
+    255,
+    200,
+    170
+   ],
+   "voice": "af_nicole"
+  },
+  "critic": {
+   "name": "Ms Vale",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    200,
+    200,
+    255
+   ],
+   "voice": "af_sarah"
+  },
+  "dad": {
+   "name": "Dad",
+   "acc": [
+    "tie"
+   ],
+   "tint": [
+    220,
+    210,
+    190
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0006",
+ "title": "He Baked 400 Perfect Cakes for One Critic. His Sister Baked Her Own.",
+ "design": "RETRO",
+ "theme": "Obsession vs Motivation",
+ "ending_type": "second chance",
+ "premise": "A baker spends a year perfecting one cake for the critic who closed his father's bakery, and never answers when his sister asks him to bake her wedding cake.",
+ "hook_question": "Why is a baker throwing a perfect cake in the trash at midnight, next to a box he can't bring himself to open?",
+ "final_image": "Mr Stickman at his sister's door at dusk, holding a small homemade cake that leans, the card on top reading FOR HANA. IT LEANS.",
+ "synopsis": "Mr Stickman wants five stars from the critic who gave his father's bakery two. His assistant Mina keeps the shop alive with plain bread. His sister Hana asked him for one cake, and got no answer. When the critic finally comes, he has to decide whose name goes on the bread, and then whose door to knock on.",
+ "closing_question": "He missed her wedding for a critic who gave him three stars. Should Hana open the door?",
+ "hero_object": "cake",
+ "tags": [
+  "stickman",
+  "animated story",
+  "obsession vs motivation",
+  "baking",
+  "siblings",
+  "work",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b14",
+  "text": "SHE BAKED|HER OWN"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

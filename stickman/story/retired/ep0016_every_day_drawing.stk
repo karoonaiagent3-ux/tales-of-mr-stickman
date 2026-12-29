@@ -1,0 +1,47 @@
+@ep TMS-0016 | He Drew Every Day for 12 Years. Nobody Had Seen a Page. | RETRO | Discipline vs Talent | open choice
+premise: Mr Stickman has drawn his own hand every day for twelve years and never shown anyone. When Talia, the gifted classmate who now draws logos for a living, offers him a job, he has to tear his best pages out of the notebooks to apply.
+hook: Why has a man drawn every day for twelve years and never shown a single page?
+final: Mr Stickman in a studio doorway, ten torn-out pages in one hand and a notebook with today's page still blank in the other.
+synopsis: In art school Talia drew a hand that looked alive in ten minutes; Mr Stickman's looked like a glove full of sausages. He has drawn every day since, forty notebooks that nobody has seen. Talia turned her gift into a steady job and stopped drawing for herself. Her offer means his pages will finally be seen, and will stop being only his.
+closing: Would you turn the thing you love into your job, or keep it just for you?
+object: the notebook of daily drawings
+tags: stickman, animated story, discipline vs talent, art, drawing, practice, career, short film
+thumb: b23 | 12 YEARS OF DRAWINGS.|NOBODY HAS SEEN ONE.
+cast hero: Mr Stickman; acc=scarf,beanie; cap=46,92,255; voice=am_michael
+cast talia: Talia; acc=hair,headband; hair=30,30,30; tint=255,200,150; voice=af_nicole
+cast prof: Professor Ode; acc=glasses,tie; tint=210,210,210; voice=am_onyx
+# s01 cafe day clear quiet | when=now seed=16 | hero x=380 act=sit_chair f=1 p=notebook; talia x=-60 act=stand f=1
+b01 [hero act=write e=normal] {note x=540 y=760 hot=1: DAY 4,380 / one hand} Lunch break. Mr Stickman drew his hand in a notebook, like he had every day for twelve ~years~.
+b02 [hero act=hold e=normal] {card NOTEBOOKS FILLED: 40} Forty notebooks. Not one person had ever seen a ~page~.
+b03 [talia to=720 f=-1 act=stand e=wide] (sfx door) Then the woman at the counter turned around. Talia. The best artist he had ever ~known~.
+b04 [talia act=talk e=happy] @talia Still drawing hands? You were so bad at ~hands~.
+b05 (pause 0.8) She was right. On the first day of art school, his was the worst hand in the ~room~.
+# s02 studio day clear neutral | when=past card=ART_SCHOOL | prof x=900 act=stand f=-1; talia x=360 act=stand f=1 p=brush; hero x=620 act=stand f=1 p=paper
+b06 [talia act=hold e=happy] {lab talia=10 MINUTES} Talia's drawing looked like it might ~move~.
+b07 [hero act=hold e=sad] {lab hero=2 HOURS} His looked like a glove. A glove full of ~sausages~.
+b08 [prof act=point e=happy] @prof Miss Talia, a gift. Mr Stickman, a lot of ~erasers~.
+# s03 bedroom night clear quiet | when=past | hero x=540 act=sit_chair f=1 p=notebook
+b09 [hero act=write e=normal] {note x=540 y=760 hot=1: DAY 1 / a glove of sausages} That night he made a rule. One drawing, every day. Nobody had to ~see~.
+b10 [hero act=write e=happy] {card DAY 365|bar=0.1} A year later, Professor Ode stopped at his desk and said ~hmm~. The best hmm of his ~life~.
+# s04 cafe day clear tense | when=now seed=16 | hero x=380 act=sit_chair f=1; talia x=700 act=sit_chair f=-1 p=notebook
+b11 [talia act=hold e=wide] (sfx paper) Talia flipped through one notebook. Then ~another~.
+b12 [talia act=talk e=wide] @talia These are really good. Who's seen ~them~?
+b13 [hero act=shrug e=normal] {text size=84 y=320: NOBODY} @hero Nobody. They're not ~ready~.
+b14 [talia act=talk e=normal] @talia Twelve years, and not ~ready~?
+b15 [hero act=talk e=normal] @hero You could draw anything. What do you draw ~now~?
+b16 [talia act=talk e=happy] {text size=72 y=320 hot: LOGOS. SMALLER. BLUER.} @talia Logos. Forty hours a week. It pays for my mum's ~flat~. I'm good at it.
+b17 [talia act=shrug e=normal] @talia People wanted my drawings from day one. So I gave them away. Nobody ever asked you. You got to keep ~yours~.
+# s05 cafe day clear tense | when=now seed=16 | hero x=380 act=sit_chair f=1 p=notebook; talia x=700 act=stand f=-1 p=paper
+b18 [talia act=hold e=normal] {note x=540 y=760 hot=1: JUNIOR ILLUSTRATOR / 10 PAGES / FRIDAY 9 AM} She slid a card across the table. Her studio needed an ~illustrator~.
+b19 [talia act=talk e=normal] @talia Send me ten pages. But once they're in, clients will want ~changes~. They won't just be yours ~anymore~.
+b20 [hero act=think e=wide] (pause 1.0) Twelve years of drawing for no one. Or a job drawing for ~everyone~.
+# s06 apartment night clear tense | when=now | hero x=540 act=sit_floor f=1 p=notebook
+b21 [hero act=sit_floor e=normal] {card THURSDAY 11 PM} He spread forty notebooks across the floor. Twelve years of ~hands~.
+b22 [hero act=hold e=sad] To send ten pages, he had to cut them out. He had never torn a page from one of these ~books~.
+b23 [hero act=hold e=closed] (sfx paper) {text size=80 y=320 hot: RIP} He tore out the first ~one~. It made a terrible ~sound~.
+b24 [hero act=hold p=paper e=sad] (sfx paper) {note x=540 y=760 hot=1: 10 PAGES / gaps in 10 notebooks} Then nine more. The notebooks had gaps now, like missing ~teeth~.
+# s07 office day clear tense | when=now | hero x=-60 act=stand f=1 p=paper; talia x=760 act=stand f=-1
+b25 [hero to=320] (sfx door) {card FRIDAY 8:58} Friday. Talia's studio. Rows of designers, making things smaller and ~bluer~.
+b26 [talia act=talk e=happy] @talia You came. Last chance to change your ~mind~.
+b27 [hero act=hold p=paper e=wide] He looked at the ten torn pages in his hand. Then at the notebook in his pocket, where today's page was still ~blank~.
+b28 [talia act=reach e=normal] (pause 1.2) {note x=540 y=760 hot=1: DAY 4,385 / (blank)} She held out her hand, and ~waited~.

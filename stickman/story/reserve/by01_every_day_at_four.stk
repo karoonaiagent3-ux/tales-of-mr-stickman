@@ -1,0 +1,52 @@
+// Borrowed Years, episode 1. Staged for its own design; the daily rotation does not change it.
+@ep BY-0001 | Every Day at Four, She Hit the Ceiling | SPOT | Relationships | open choice
+premise: Mr Stickman works from home above a ninety-three-year-old who hits her ceiling with a broom every day at four, so he hushes his small daughter until the flat is silent, and then the neighbour climbs the stairs to ask what is wrong.
+hook: Why does the woman downstairs hit her ceiling at four every day?
+final: A broom handle wearing a child's wool sock, tapping softly on the ceiling under a father and daughter racing cooking pots.
+synopsis: Every day at four, the woman downstairs hits her ceiling with a broom. Mr Stickman has one client left and a noisy daughter, so he buys two rugs and makes the floor fall asleep. Then Mrs Adler, ninety-three, climbs twenty-two stairs to ask him a question he can't answer.
+closing: Who at home has learned to be quiet around you?
+object: Mrs Adler's broom
+inspired: https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html, https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA
+tags: stickman, animated story, family, parenting, neighbours, borrowed years, short film
+thumb: b01 | EVERY DAY AT FOUR|SHE HIT THE CEILING.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast nell: Nell; style=pigtails; hair=110,62,36; skin=244,202,168; soft=1; scale=0.74; voice=af_sky
+cast adler: Mrs Adler; acc=cardigan,glasses; style=topbun; hair=186,186,194; skin=238,196,164; soft=1; cloth=150,84,110; age=old; voice=bf_isabella; speed=0.92
+# s01 duplex dusk clear neutral | dents=5 clock=4 things=laptop@860@830,armchair@860@1290 | hero x=700 y=830 s=0.98 act=stand f=1 p=cup; nell x=300 y=830 act=stand f=1; adler x=640 s=1.1 act=raise f=1 p=broom_jab
+b01 [nell act=jump e=wide; adler act=raise p=broom_jab e=wide] {thing crash x=300 y=800} {thing dust x=690 y=884} (sfx clang,knock3) (fx shake) (pause 0.4) Every day at four, the woman downstairs hit her ceiling with a ~broom~.
+b02 [hero e=wide; nell act=stand; adler p=broom_jab] {text size=64 y=1400 hot: KNOCK. KNOCK. KNOCK.} (sfx knock3) Three knocks. Hard enough to ripple Mr Stickman's ~coffee~.
+b03 [hero act=talk f=-1 e=angry] (pause 0.2) @hero Nell! ~Feet~!
+b04 [nell act=shrug e=normal] {thing pots x=200 y=830} (pause 0.6) @nell That wasn't ~feet~.
+# s02 duplex dusk clear tense | dents=5 clock=4 things=laptop@860@830,armchair@860@1290 | hero x=770 y=830 s=0.98 act=stand f=1; nell x=300 y=830 act=stand f=1; adler x=640 s=1.1 act=raise f=1 p=broom
+b05 [hero act=phone p=phone e=normal] {card CLIENTS LEFT: 1|y=1400} He had one client left, and the client hated background noise. No client, no ~apartment~.
+b06 [adler p=broom_jab; hero e=sad] {thing rug x=360 y=826} (sfx knock3) So he bought a ~rug~. (Knock, knock, knock.)
+b07 [adler p=broom act=stand] {thing rug2 x=360 y=826} (sfx thud) He bought another rug, and put it on top of the ~first~ one.
+b08 [hero act=talk f=-1 e=normal p=null] {thing rug2 x=360 y=826} @hero New game. The floor is ~asleep~.
+b09 [nell act=stand e=normal] {thing rug2 x=360 y=826} (pause 0.2) @nell Till ~when~?
+b10 [hero act=phone p=phone] {thing rug2 x=360 y=826} (pause 0.6) @hero Till I'm off the ~phone~.
+# s03 duplex dusk clear sad | dents=5 clock=4 things=rug2@360@826,laptop@860@830,armchair@860@1290 | hero x=770 y=830 s=0.98 act=phone f=1 p=phone; nell x=230 y=830 act=stand f=1; adler x=640 s=1.1 act=stand f=-1 p=broom
+b11 [nell to=470 e=sad] {card THURSDAY|y=1400} By Thursday, Nell wore two pairs of socks, and put her toys down like ~eggs~.
+b12 [nell act=slump e=closed; adler e=sad] {text size=60 y=1400: 4:00 ...  4:15 ...  4:40 ...} (pause 1.0) Four o'clock. Nothing. Quarter past. ~Nothing~.
+b13 [hero e=happy; adler act=slump e=sad] It was his best workday all ~year~.
+# s04 landing dusk clear quiet | when=now | hero x=770 act=stand f=-1; adler x=390 act=stand f=1 p=broom_cane
+b14 [adler e=normal; hero e=wide] {card FRIDAY, 3:55} (sfx knock3_soft) On Friday, the knocking came from the front ~door~.
+b15 [adler e=sad] {lab adler=93 YEARS OLD. 22 STAIRS.} Mrs Adler was ninety-three. She'd used the broom as a ~cane~.
+b16 [hero act=talk e=sad] (pause 0.3) @hero We've been silent! I bought ~two~ rugs!
+b17 [adler act=talk e=sad p=broom_cane] (pause 0.7) @adler I know. That's why I came up. Is she ~ill~?
+b18 [adler act=hold p=notebook e=normal] {note x=540 y=640 hot=1: MON   MARBLES / TUE   ? ? ? / WED   A HORSE? / THU} (sfx paper) @adler I write down what I think it was. Then I knock, so she knows I ~heard~.
+b19 [hero act=stand e=wide] {note x=540 y=640 hot=1: MON   MARBLES / TUE   ? ? ? / WED   A HORSE? / THU} (pause 0.2) @hero You're not ~complaining~?
+b20 [adler act=talk e=normal p=broom_cane] {note x=540 y=640 hot=1: MON   MARBLES / TUE   ? ? ? / WED   A HORSE? / THU} @adler I'm stuck on Tuesday. I've tried potatoes. I've tried a bowling ball. What ~was~ it?
+b21 [hero act=think e=sad] {lab hero=TUESDAY: 11 FEET AWAY} (pause 1.1) Mr Stickman opened his mouth. On Tuesday, he'd been sitting eleven feet ~away~.
+# s05 lounge dusk clear quiet | when=now things=rug2@520@1286 | nell x=330 s=0.95 act=hold f=1 p=pot; hero x=640 act=stand f=-1; adler x=880 act=stand f=-1 p=broom_cane
+b22 [hero act=talk e=normal] (pause 0.3) @hero Nell? What was ~Tuesday~?
+b23 [nell e=sad] (pause 1.5) @nell Am I in ~trouble~?
+b24 [hero act=kneel e=sad] (pause 0.4) @hero No. Somebody's ~asking~.
+b25 [nell act=hold e=happy] {bubble x=420 y=720: POTS = TURTLES} (pause 0.3) @nell It was a turtle race. The pots were the ~turtles~.
+b26 [adler act=talk e=happy] (pause 0.2) @adler Pots! Who ~won~?
+b27 [nell e=sad] (pause 0.8) @nell We didn't finish. Dad said ~feet~.
+b28 [hero e=wide; nell act=slump e=closed p=null] {thing phone_ring x=520 y=1262 front} (sfx buzz) {card FRIDAY, 4:00} His one client. Nobody said a word. Nell just pulled her socks up ~higher~.
+b29 [hero act=push e=normal; nell act=stand e=wide] {thing rugroll x=560 y=1290 front} (sfx whoosh) (pause 1.0) Mr Stickman took the corner of the rug, and started rolling. The phone was ~still on it~.
+# s06 duplex dusk clear joy | dents=5 clock=4 things=laptop@860@830,armchair@860@1290 | nell x=250 y=830 act=cheer f=1; hero x=520 y=830 s=0.98 act=crouch f=1 p=pot; adler x=640 s=1.1 act=hold f=-1 p=notebook
+b30 [nell act=jump e=happy; hero e=happy; adler e=happy act=hold p=notebook] {thing pots x=360 y=830} {thing crash x=360 y=800} (sfx clang) (fx shake) @adler Friday, four-twenty. ~Turtles~.
+b31 [hero act=lie e=happy; nell act=jump] {text size=84 y=1400 hot: THUD.} {thing pots x=360 y=830} (sfx thud) (fx shake) (pause 0.7) @adler One of them quite ~large~.
+b32 [adler act=raise f=1 p=broom_sock e=happy; hero act=sit_floor f=-1 e=happy; nell act=stand e=wide] {thing pots x=360 y=830} (sfx knock3_soft) (hold 4.2)

@@ -1,0 +1,720 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "landing",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 770,
+     "act": "stand",
+     "face": -1
+    },
+    "abbott": {
+     "x": 390,
+     "act": "hold",
+     "face": 1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "abbott": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "card": "6:00 PM",
+     "sfx": [
+      "knock3_soft"
+     ],
+     "key": "salt",
+     "text": "Every evening at six, the old man across the landing came to borrow salt."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "abbott": {
+       "act": "talk",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "abbott": "AGE 92"
+     },
+     "speaker": "abbott",
+     "key": "out",
+     "text": "Just a spoonful. I've run out again."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "pop"
+     ],
+     "speaker": "hero",
+     "key": "go",
+     "text": "There you go."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "abbott": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "abbott",
+     "key": "having",
+     "text": "Something smells good. What are you having?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "BEANS"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "Abbott",
+     "text": "Beans. Good night, Mr Abbott."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 760,
+     "act": "hold",
+     "face": 1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "DINNER FOR 1. STANDING UP."
+      }
+     ],
+     "key": "plate",
+     "text": "Mr Stickman ate over the sink. It saved washing a plate."
+    }
+   ],
+   "cut": 1,
+   "clock": 6
+  },
+  {
+   "id": "s03",
+   "location": "landing",
+   "time": "dusk",
+   "weather": "rain",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 770,
+     "act": "stand",
+     "face": -1
+    },
+    "abbott": {
+     "x": 390,
+     "act": "hold",
+     "face": 1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "abbott": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "MON  SALT",
+        "TUE  SALT",
+        "WED  SALT",
+        "THU  SALT + AN EGG"
+       ]
+      }
+     ],
+     "sfx": [
+      "knock3_soft"
+     ],
+     "key": "egg",
+     "text": "Monday. Tuesday. Wednesday. On Thursday, he also needed an egg."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "speaker": "hero",
+     "key": "downstairs",
+     "text": "Mr Abbott, they sell salt downstairs. A big box. It lasts a year."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "abbott": {
+       "act": "stand",
+       "prop": "cup",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.2,
+     "speaker": "abbott",
+     "key": "Goodness",
+     "text": "Do they? Goodness."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "abbott": {
+       "act": "stand",
+       "expr": "sad",
+       "face": -1,
+       "prop": "cup"
+      },
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "key": "while",
+     "text": "He went back across the landing. It was eleven steps. It took him a while."
+    }
+   ],
+   "clock": 6
+  },
+  {
+   "id": "s04",
+   "location": "apartment",
+   "time": "dusk",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "FRIDAY, 6:00",
+     "key": "hot",
+     "text": "The next night, six o'clock came. The beans were hot."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "face": -1
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "6:04 ...  6:10 ..."
+      }
+     ],
+     "pause": 1.6,
+     "key": "knocked",
+     "text": "Nobody knocked."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "stove",
+     "text": "It was what he'd wanted. He turned off the stove."
+    }
+   ],
+   "cut": 1,
+   "clock": 6
+  },
+  {
+   "id": "s05",
+   "location": "landing",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 400,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "sad"
+      }
+     },
+     "card": "6:15 PM",
+     "sfx": [
+      "knock3"
+     ],
+     "speaker": "hero",
+     "key": "me",
+     "text": "Mr Abbott? It's me. From across the way."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 700,
+       "y": 560,
+       "text": "IT'S OPEN..."
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "abbott",
+     "key": "open",
+     "text": "It's open. I've only got the flu. Don't come near me."
+    }
+   ],
+   "cut": 1,
+   "shut": 1
+  },
+  {
+   "id": "s06",
+   "location": "lounge",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "abbott": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "the",
+     "text": "I'll make you some soup. Where do you keep the..."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      },
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 560,
+       "hot": true,
+       "text": "SALT. SALT. SALT."
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 1.4,
+     "key": "cupboard",
+     "text": "He opened the cupboard."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide",
+       "face": -1
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      },
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 560,
+       "text": "41 JARS"
+      }
+     ],
+     "pause": 0.7,
+     "key": "each",
+     "text": "There were forty-one jars of it. One spoonful in each."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "abbott": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      }
+     ],
+     "pause": 1.2,
+     "speaker": "abbott",
+     "key": "asking start",
+     "text": "Joyce always did the asking. People in for supper. I never learned how you start."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "salt",
+     "text": "So you asked for salt."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "abbott": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      },
+      {
+       "kind": "text",
+       "size": 52,
+       "y": 560,
+       "text": "SALT IS SMALL"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "abbott",
+     "key": "salt",
+     "text": "It's a small thing. Nobody says no to salt."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "salt",
+       "x": 680,
+       "y": 900
+      }
+     ],
+     "pause": 1.4,
+     "key": "door",
+     "text": "Mr Stickman thought of all the evenings he had handed it over, and shut the door."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "landing",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 390,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "card": "NEXT FRIDAY, 6:00 PM",
+     "key": "landing",
+     "text": "A week later, at six o'clock, Mr Stickman crossed the landing. Eleven steps."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "knock3_soft"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "KNOCK. KNOCK. KNOCK."
+      }
+     ],
+     "pause": 0.8,
+     "key": "in",
+     "text": "He had a cup in his hand. There was nothing in it."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "salt",
+     "text": "I've run out of salt."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 700,
+       "y": 560,
+       "text": "HOW MUCH DO YOU NEED?"
+      }
+     ],
+     "sfx": [
+      "door"
+     ],
+     "pause": 1.8,
+     "speaker": "abbott",
+     "key": "much",
+     "text": "How much do you need?"
+    }
+   ],
+   "shut": 1
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "abbott": {
+   "name": "Mr Abbott",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "waves",
+   "hair": [
+    216,
+    214,
+    210
+   ],
+   "skin": [
+    236,
+    190,
+    154
+   ],
+   "cloth": [
+    150,
+    110,
+    60
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.94"
+  }
+ },
+ "episode_id": "BY-0012",
+ "title": "He Borrowed Salt Every Night. His Cupboard Was Full of It.",
+ "design": "SPOT",
+ "theme": "Friendship",
+ "ending_type": "bittersweet realization",
+ "premise": "Every evening at six a ninety-two-year-old neighbour knocks to borrow a spoon of salt from Mr Stickman, who eats alone over the sink and only wants to be left in peace, until the night nobody knocks.",
+ "hook_question": "Why does he need salt every single night?",
+ "final_image": "Mr Stickman at his neighbour's closed door at six o'clock, holding an empty cup.",
+ "synopsis": "At six every evening, Mr Abbott from across the landing needs a spoonful of salt. Mr Stickman gives it to him and closes the door. Then one evening it is ten past six, and the landing is quiet.",
+ "closing_question": "Whose door could you knock on tonight?",
+ "hero_object": "the cup for the salt",
+ "inspired_by": [
+  "https://bestlifeonline.com/90-somethings/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "neighbours",
+  "loneliness",
+  "dinner",
+  "friendship",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b11",
+  "text": "WHY SO|MUCH SALT?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

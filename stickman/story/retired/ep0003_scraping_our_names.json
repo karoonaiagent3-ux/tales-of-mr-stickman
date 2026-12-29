@@ -1,0 +1,589 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "dev": {
+     "x": 560,
+     "act": "kneel",
+     "face": -1,
+     "prop": "brush"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "x": 60,
+       "to": 300
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "key": "who",
+     "text": "Midnight in the park. Metal scraping old wood. Mr Stickman heard it before he saw who."
+    },
+    {
+     "id": "b02",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "strike": 1,
+       "lines": [
+        "DEV +",
+        "STICK"
+       ]
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "key": "His",
+     "text": "It was Dev, kneeling at their bench, scratching out one of the two names they carved at nine. His."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "dev": {
+       "act": "stand",
+       "expr": "angry"
+      }
+     },
+     "speaker": "dev",
+     "key": "sell",
+     "text": "The truck leaves at seven. Go home, Stick. There's nothing left here for you to sell."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad",
+       "prop": "paper"
+      }
+     },
+     "pause": 0.8,
+     "key": "see",
+     "text": "In his pocket was a folded receipt he had carried for ten years. Tonight he had to decide whether Dev would ever see it."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "red",
+     "x": 560
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 360,
+     "act": "stand",
+     "face": 1
+    },
+    "dev": {
+     "x": 640,
+     "act": "cheer",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "MRS RAO'S POTATO ROLLS",
+        "2 for $1"
+       ]
+      }
+     ],
+     "key": "recipe",
+     "text": "Ten years earlier, they ran a food cart on Dev's mother's recipe. Dev cooked. Stick counted."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "dev": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "speaker": "dev",
+     "key": "door",
+     "text": "One day, a restaurant. Both our names on the door."
+    },
+    {
+     "id": "b07",
+     "card": "HOSPITAL BILL $38,000",
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "decade",
+     "text": "Then Dev's mother collapsed. The surgery cost more than the cart could earn in a decade."
+    }
+   ],
+   "when": "past",
+   "card": "TEN YEARS EARLIER",
+   "seed": 8
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "buyer": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "buyer": {
+       "act": "talk"
+      }
+     },
+     "speaker": "buyer",
+     "key": "Friday",
+     "text": "The cart, the recipe, the name. Forty thousand, cash by Friday."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "pen"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "handwriting",
+     "text": "The cart was in his name, the recipe card in his handwriting. He signed alone."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "prop": null
+      }
+     },
+     "key": "owing",
+     "text": "He paid the hospital anonymously and decided never to tell. He couldn't stand Dev owing him."
+    }
+   ],
+   "when": "past"
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "grief",
+   "cast": {
+    "dev": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "dev": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "fx": "shake",
+     "sfx": [
+      "thud"
+     ],
+     "speaker": "dev",
+     "key": "bed",
+     "text": "You sold her recipe? While she was in a hospital bed?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "dev": {
+       "to": 1150
+      }
+     },
+     "labels": {
+      "hero": "SAID NOTHING"
+     },
+     "key": "away",
+     "text": "He said nothing. Dev walked away."
+    }
+   ],
+   "when": "past",
+   "seed": 8
+  },
+  {
+   "id": "s05",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "dev": {
+     "x": 560,
+     "act": "kneel",
+     "face": -1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "dev": {
+       "act": "kneel"
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "key": "villain",
+     "text": "Now Dev was scraping off the last letters. Mr Stickman could let him finish, and leave on the version of the story that made him the villain."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper"
+      }
+     },
+     "pause": 1.0,
+     "key": "receipt",
+     "text": "Instead, he held out the receipt."
+    },
+    {
+     "id": "b15",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 740,
+       "hot": 2,
+       "lines": [
+        "CITY HOSPITAL - RAO",
+        "SURGERY",
+        "PAID IN FULL",
+        "same day as the sale"
+       ]
+      }
+     ],
+     "actors": {
+      "dev": {
+       "act": "stand",
+       "expr": "wide",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "bench",
+     "text": "Dev read it twice. Then he looked at the bench."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "dev": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "speaker": "dev",
+     "key": "years",
+     "text": "Ten years. You let me hate you for ten years."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "speaker": "hero",
+     "key": "me",
+     "text": "I thought hating me would be easier for you than owing me."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "dev": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "labels": {
+      "dev": "EASIER FOR WHO?"
+     },
+     "speaker": "dev",
+     "key": "you",
+     "text": "Easier for me? Or for you?"
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "true",
+     "text": "Mr Stickman opened his mouth to say for you. It wasn't true."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "anybody",
+     "text": "For me. I didn't want to be thanked. I wanted to be the one who never needed anybody."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "dev": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "dev",
+     "key": "nobody",
+     "text": "Mom sends a card to that hospital every Christmas. To nobody."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "red",
+     "x": 560
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "park",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "dev": {
+     "x": 640,
+     "act": "stand",
+     "face": -1,
+     "prop": "brush"
+    },
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "dev": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "key": "grey",
+     "text": "They sat on the scratched bench until the sky turned grey. Nobody said sorry."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "dev": {
+       "act": "reach"
+      }
+     },
+     "speaker": "dev",
+     "key": "yourself",
+     "text": "You want your name back? Carve it yourself."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "prop": "brush"
+      },
+      "dev": {
+       "act": "stand",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "crack"
+     ],
+     "key": "scratches",
+     "text": "Mr Stickman knelt and carved it again, letter by letter, under the scratches."
+    },
+    {
+     "id": "b25",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 740,
+       "hot": 2,
+       "strike": 1,
+       "lines": [
+        "DEV +",
+        "STICK",
+        "STICK"
+       ]
+      }
+     ],
+     "key": "time",
+     "text": "It took twenty minutes. Dev watched the whole time."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "dev": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "dev",
+     "key": "it",
+     "text": "Cut it deeper. Mom will want to see it."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ],
+   "rays_at": [
+    540,
+    1000
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "dev": {
+   "name": "Dev",
+   "acc": [
+    "beanie"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ],
+   "tint": [
+    255,
+    190,
+    140
+   ],
+   "voice": "am_eric"
+  },
+  "buyer": {
+   "name": "Buyer",
+   "acc": [
+    "tie"
+   ],
+   "tint": [
+    180,
+    200,
+    255
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0003",
+ "title": "His Best Friend Was Scratching His Name Off Their Bench",
+ "design": "RETRO",
+ "theme": "Friendship",
+ "ending_type": "bittersweet realization",
+ "premise": "On his best friend's last night in the city, Mr Stickman finds him scratching his name off their childhood bench, and has to decide whether to show him the receipt he has hidden for ten years.",
+ "hook_question": "Why would Dev erase the only thing left of their friendship?",
+ "final_image": "The bench carving: DEV +, a scratched-out STICK, and STICK carved fresh beneath it, with Mr Stickman kneeling, scraper in hand.",
+ "synopsis": "Ten years ago, Mr Stickman sold the food cart he ran with his best friend Dev, and Dev's mother's recipe with it, without a word. Dev never forgave him. On Dev's last night in the city, Mr Stickman can let him leave hating him, or tell him the truth and admit what the silence was really protecting.",
+ "closing_question": "He paid for her surgery and let Dev hate him for ten years. Was the silence love, or pride?",
+ "hero_object": "the names carved in the bench",
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "secrets",
+  "pride",
+  "forgiveness",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "SCRATCHING OUT|HIS NAME"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

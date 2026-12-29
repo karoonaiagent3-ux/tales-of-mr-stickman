@@ -5,7 +5,7 @@ channel:
   language: en
 timezone: Asia/Bangkok          # UTC+7, no DST
 episodes_per_day: 2
-video: {width: 1080, height: 1920, fps: 30, min_seconds: 240, max_seconds: 420}
+video: {width: 1080, height: 1920, fps: 30, min_seconds: 100, max_seconds: 179}   # under 3:00 = YouTube Shorts
 designs: [SPOT, NIGHT, RETRO]   # the 3 locked designs; rotated daily
 schedule:                        # Bangkok times (UTC equivalents in docs/SCHEDULE.md)
   ready_by: "11:00"
@@ -36,9 +36,10 @@ storage:
   provider: google_drive         # private, within the sender account's free 15 GB
   root_folder_name: tales-of-mr-stickman-private
 writer:
+  series_prefix: "BY-"           # only Borrowed Years stories air (owner, 2026-12-29); "" = every story again
   provider: gemini               # bank + reserve + private Drive queue first; Gemini (free tier) restocks the queue
   gemini_model: gemini-3.8-flash
   gemini_models: [gemini-3.8-flash, gemini-3.6-flash, gemini-3.5-flash-lite, gemini-2.5-flash]  # tried in order
   similarity_threshold: 0.35
-  min_stock: 8                   # restock when fewer unused stories remain (8 = about 4 days)
+  min_stock: 6                   # alert (or restock) when fewer unused stories remain (6 = about 3 days)
   restock_batch: 4               # stories written per restock run (free-tier friendly)

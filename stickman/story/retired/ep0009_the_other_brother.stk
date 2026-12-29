@@ -1,0 +1,50 @@
+@ep TMS-0009 | His Little Brother Was a Chess Prodigy. He Was Just the Driver. | RETRO | Discipline vs Talent | reversal
+premise: For ten years Mr Stickman drove his genius little brother to chess tournaments and filled notebooks in parking lots. At the national final, his brother walks out, and Mr Stickman has the one notebook that could win it.
+hook: Why would a prodigy walk out of the biggest game of his life?
+final: A parking lot at night: Ari holding out an entry form for the City Open, Mr Stickman holding the pen over the empty name line.
+synopsis: Everyone called Ari a genius from the age of six. Mr Stickman was the big brother who drove the car and quietly studied the games in the parking lot. At the national final Ari confesses where his genius came from, and Mr Stickman has to decide whether to hand him one more page.
+closing: Should he have handed Ari the notebook and let him win the final?
+object: the notebooks
+tags: stickman, animated story, discipline vs talent, chess, brothers, family, short film
+thumb: b21 | THE WIN WAS|IN HIS BAG
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast ari: Ari; acc=hair,glasses; hair=40,30,30; s=1.2; voice=am_puck
+cast mom: Mom; acc=ponytail; tint=255,200,170; voice=af_sarah
+cast judge: Arbiter; acc=tie; tint=200,200,220; voice=am_onyx
+# s01 stage night clear tense | when=now mic=0 cones=red@540 | ari x=540 act=sit_chair f=1; judge x=860 act=stand f=-1
+b01 [ari act=stand e=sad] {card NATIONAL FINAL} The national chess final. Before the first move, Ari stood ~up~.
+b02 [ari x=540 to=-80] (sfx door) The boy everyone called a genius walked straight out of the ~hall~.
+b03 [judge act=talk e=wide] {text y=420 hot: 10:00} @judge Ten minutes. Then he ~forfeits~.
+b04 (pause 0.8) Only one person knew where Ari had gone, and why. The big brother who had spent ten years in parking ~lots~.
+# s02 apartment day clear warm | when=past card=TEN_YEARS_EARLIER | ari x=420 act=sit_floor f=1 s=1.0; mom x=760 act=cheer f=-1; hero x=620 act=stand f=-1
+b05 Ten years earlier, six-year-old Ari beat Grandpa at ~chess~.
+b06 [mom act=cheer e=happy] @mom He's a ~genius~!
+b07 [hero act=stand e=normal] {lab hero=AGE 19} Mr Stickman was nineteen. He had lost to Grandpa every Sunday since he was ~ten~.
+b08 [hero act=shrug e=normal] He had a licence and a car. So he drove Ari to every ~tournament~.
+b09 [mom act=talk e=happy] @mom Ari is lucky to have a big brother who doesn't ~compete~.
+b10 [hero act=stand e=sad] (pause 0.8) He smiled. He didn't say he wanted ~to~.
+# s03 street night clear neutral | when=past seed=51 | hero x=540 act=sit_floor f=1 p=notebook
+b11 [hero act=write p=notebook] {card PARKING LOTS: 300} In the parking lots, he studied Ari's games. Openings. Endgames. Mistakes, move by ~move~.
+b12 [hero act=hold p=paper e=normal] {note x=540 y=760 hot=1: GAME 112 / MOVE 23: KNIGHT, NOT BISHOP} When Ari lost, a page slid under his door. One move circled. A better one ~beside~ it.
+# s04 park night clear sad | when=now | ari x=540 act=hug_knees f=1 e=sad; hero x=-60 act=stand f=1 p=bag
+b13 [hero to=380 move=run] (sfx whoosh) He found Ari on the bench behind the hall. Exactly where he knew he'd ~be~.
+b14 [ari act=talk e=sad] @ari Everyone thinks I see the whole board. I don't. I see your ~notes~.
+b15 [ari act=cry e=sad] {text y=420 hot: 41 NOTEBOOKS} @ari Every hard game for six years, I played your notebooks. I'm not a genius. I'm a really good ~reader~.
+b16 [ari act=talk e=sad] @ari This guy plays an opening we've never seen. There are no ~notes~.
+b17 [hero act=hold p=notebook e=wide] (sfx heartbeat) {note x=540 y=760 hot=0: NOTEBOOK 42 / TONIGHT'S OPPONENT / HIS OPENING, MOVE BY MOVE} There were. He had watched the semifinal from the car. Notebook forty-two was in his ~bag~.
+# s05 park night clear tense | when=now | ari x=660 act=sit_floor f=-1; hero x=400 act=sit_floor f=1 p=notebook
+b18 [hero act=hold e=normal] One page, and Ari would walk back in and probably win. Another trophy with his handwriting ~inside~.
+b19 [hero act=think e=sad] (pause 1.2) {lab hero=HIS ONLY WIN} The closest thing to a national title he would ever ~have~.
+b20 [ari act=reach e=sad] @ari Please. Just the first ten ~moves~.
+b21 [hero act=hold p=bag e=normal] (sfx paper) He put the notebook in the bag, and zipped it ~shut~.
+b22 [hero act=talk e=normal] @hero You learned every line faster than I ever could. That part was always ~you~. Go find out what else ~is~.
+b23 [ari act=stand e=wide] @ari And if I lose?
+b24 [hero act=shrug e=normal] @hero Then it's the first game that was all ~yours~.
+# s06 stage night clear tense | when=now mic=0 | ari x=-60 act=stand f=1; judge x=860 act=stand f=-1
+b25 [ari to=480] (sfx door) {card 0:43 LEFT} Ari sat down with forty-three seconds to ~spare~.
+b26 [ari act=sit_chair e=sad] {card MOVE 31} He lost in thirty-one moves. Nobody stood up. Nobody ~clapped~.
+# s07 street night clear warm | when=now seed=52 | hero x=420 act=stand f=1 p=pen; ari x=640 act=stand f=-1 s=1.2 p=paper
+b27 [ari act=talk e=happy] @ari Thirty-one moves. Bad ones. Every single one of them was ~mine~.
+b28 [ari act=hold e=happy] {note x=540 y=760 hot=1: CITY OPEN - ADULTS WELCOME / NAME: ____________} In the parking lot, Ari held out a flyer and a ~pen~.
+b29 [ari act=talk e=happy] @ari Your turn. I'll carry the ~snacks~.
+b30 [hero act=hold p=pen e=wide] (pause 1.5) Mr Stickman looked at the empty line for a long ~time~.

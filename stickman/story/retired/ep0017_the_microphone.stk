@@ -1,0 +1,46 @@
+@ep TMS-0017 | He Froze on Stage at 12. At 38, His Daughter Asked Him to Speak. | NIGHT | Personal growth | reversal
+premise: A man who froze during a school speech and has turned down every microphone since is nominated by his daughter to give the parent speech at her graduation, and the speech he finally gives is not the one he prepared.
+hook: Why would a daughter sign up a father who hasn't spoken in public since he was twelve?
+final: A crumpled speech in Rosa's hand at the foot of the stage stairs, the microphone stand empty behind them.
+synopsis: At twelve, Mr Stickman forgot every word of a school speech in front of four hundred people, and has said no to every microphone since. Then his daughter Rosa nominates him to speak at her graduation. He writes the safest speech he can, freezes again on the day, and has to choose what to say without it.
+closing: Ninety seconds, no notes, five hundred graduates. What would you tell them?
+object: the speech on paper
+tags: stickman, animated story, personal growth, stage fright, father and daughter, courage, short film
+thumb: b19 | HE FROZE AT 12.|NOW IT'S HIS TURN.
+cast hero: Mr Stickman; acc=scarf,tie; voice=am_michael
+cast rosa: Rosa; acc=ponytail,cap; hair=60,40,30; cap=30,30,30; voice=af_bella
+cast young: Young Stickman; acc=scarf; scale=1.0; voice=am_puck
+cast teacher: Mrs Pell; acc=glasses,bow; tint=220,200,240; voice=af_sarah
+# s01 apartment night clear warm | when=now | rosa x=-60 act=stand f=1 p=letter; hero x=380 act=sit_chair f=1
+b01 [rosa to=700 f=-1 act=hold e=happy] (sfx door) {note x=540 y=760 hot=1: GRADUATION / PARENT SPEAKER: / MR STICKMAN} Rosa came home waving a ~letter~.
+b02 [rosa act=talk e=happy] @rosa One parent gives a speech at graduation. I nominated you. They said ~yes~.
+b03 [hero act=sit_chair e=wide] (sfx thud) {card SPEECHES DECLINED: 27} Mr Stickman dropped his ~fork~. He had said no to every microphone for twenty-six ~years~.
+b04 [hero act=talk e=wide] @hero Rosa. You know I don't do ~speeches~.
+b05 [rosa act=talk e=normal] @rosa I know. ~Once~. For me.
+b06 [hero act=slump e=sad] (pause 1.0) He said yes. Then he lay awake, twelve years old ~again~.
+# s02 stage day clear tense | when=past card=AGE_12 cones=white@540 | young x=540 act=stand f=1 p=paper; teacher x=920 act=stand f=-1
+b07 [young act=hold e=normal] {note x=540 y=760 hot=0: MY SPEECH / ABOUT RECYCLING} A school assembly. A speech about recycling. He looked up. Four hundred faces looked ~back~.
+b08 [young act=stand e=wide] (sfx buzz) (pause 1.5) {card 41 SECONDS} And every word left his ~head~.
+b09 [teacher act=talk e=sad] @teacher Take your time, ~dear~.
+b10 [young act=hug_knees e=sad] Someone laughed. Then everyone did. He walked off without saying a ~word~.
+# s03 bedroom night clear quiet | when=now | hero x=540 act=sit_chair f=1 p=pen
+b11 [hero act=write e=normal] {note x=540 y=760 hot=1: Hard work. / Bright futures. / Dream big.} He wrote the safest speech in the world. Hard work and bright ~futures~.
+b12 [hero act=think e=sad] Back in March, at two in the morning, he had written a different one. Nobody had asked. Nine drafts. He deleted the file the next ~day~.
+b13 [hero act=talk e=wide] (sfx ding) {card 3:00 AM} Now he practiced the safe one at the bathroom mirror. In the car. To the cat. The cat left the ~room~.
+# s04 stage day clear tense | when=now cones=gold@540 | hero x=-60 act=stand f=1 p=paper; rosa x=900 act=sit_chair f=-1
+b14 [hero to=540] (sfx applause) Graduation. They called his name. He walked to the microphone like it was the edge of a ~cliff~.
+b15 [hero act=hold e=wide] {note x=540 y=760 hot=1: Hard work. / Bright futures.} He looked down at the paper. Hard work and bright ~futures~.
+b16 [hero act=stand e=wide] (sfx buzz) (pause 1.5) He looked up. Five hundred faces looked ~back~. And every word left his ~head~.
+b17 (pause 1.2) {card 10 SECONDS|bar=0.3} Ten seconds. Twenty. Someone ~coughed~.
+b18 [rosa act=sit_chair e=normal] Then he saw Rosa in the third row. She wasn't embarrassed. She was nodding. Slowly. ~Go on~.
+# s05 stage day clear quiet | when=now cones=gold@540 | hero x=540 act=stand f=1 p=paper
+b19 [hero act=stand e=sad] (sfx paper) {text size=84 y=320 hot: CRUMPLE} He crumpled the speech, and let it fall to the ~floor~.
+b20 [hero act=talk e=normal] @hero Twenty-six years ago, I stood on a stage like this and forgot every word. So I made a ~promise~. Never again.
+b21 [hero act=talk e=normal] @hero I kept it. I let other people speak for me. I called it being ~quiet~.
+b22 [hero act=talk e=happy] {bubble x=540 y=420: YOU WILL FAIL IN FRONT OF PEOPLE.} @hero You will fail in front of people. You'll want to make a promise like mine. Please ~don't~.
+b23 [hero act=stand e=happy] (sfx applause) {card 90 SECONDS} Ninety seconds. Not one line came from the ~paper~.
+# s06 stage day clear joy | when=now rays=760,900 | hero x=540 act=stand f=1; rosa x=860 act=stand f=-1 p=paper
+b24 [rosa act=hug e=happy; hero act=hug] At the bottom of the stairs, Rosa hugged him so hard his tie came ~loose~. She was holding the crumpled ~speech~.
+b25 [rosa act=talk e=happy] @rosa Better than hard work and bright ~futures~.
+b26 [hero act=talk e=wide] @hero You read my ~speech~?
+b27 [rosa act=hold e=happy] {note x=540 y=760 hot=1: DRAFT 9 / For Rosa, if I ever had the nerve} @rosa Not that one. All nine drafts. You left them on the printer, Dad. That's why I nominated ~you~.

@@ -1,6 +1,6 @@
 """Facebook Page publishing through the official Graph API.
 
-Full 4-7 minute episodes cannot go through the Reels Publishing API (3-90 s limit per Meta's docs), so the
+Full 2-3 minute episodes (over 90 s) cannot go through the Reels Publishing API (3-90 s limit per Meta's docs), so the
 default path is the Page video endpoint: POST graph-video.facebook.com/{ver}/{page-id}/videos with the
 chunked upload_phase flow (start/transfer/finish), published=false + scheduled_publish_time (10 min to 6 months ahead).
 Requires a Page access token with pages_manage_posts, pages_read_engagement, pages_show_list (CREATE_CONTENT task).

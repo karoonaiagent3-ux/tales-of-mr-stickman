@@ -1,0 +1,47 @@
+@ep TMS-0015 | He Wrote Her a Song Every Year. Then Her Fiancé Asked Him to Play. | SPOT | Relationships | quiet loss
+premise: For ten years Mr Stickman writes a birthday song for the girl he loved in music class and never sends one. Then her fiancé books him to play at their engagement party, and he has one chance to sing the song she asked him for.
+hook: Will he finally sing her the song, in front of the man she is about to marry?
+final: A guitar case on a dark street, ten folded song sheets inside, the lid closing on song ten.
+synopsis: In music class Iris asked Mr Stickman to write her a song. He wrote it that night and never gave it to her, then wrote one every birthday for ten years. When her fiancé Nico asks him to play at their engagement party, song ten is on the music stand and eighty people are listening. He has to decide what those songs were for.
+closing: Song ten stayed unsung. Was keeping quiet the kind choice, or the cowardly one?
+object: song ten, the folded sheet called Borrowed Pencil
+tags: stickman, animated story, relationships, first love, music, unspoken feelings, short film
+thumb: b15 | TEN SONGS FOR HER.|HER FIANCE IS LISTENING.
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast iris: Iris; acc=ponytail,bow; hair=200,140,60; tint=255,215,180; voice=af_sky
+cast nico: Nico; acc=glasses,tie; tint=230,200,170; voice=am_eric
+# s01 cafe night clear warm | when=now seed=15 | hero x=380 act=stand f=1 p=guitar; nico x=720 act=stand f=-1
+b01 [nico act=wave e=happy] (sfx applause) {text size=84 y=300 hot: IRIS + NICO} An engagement party. Fairy lights, eighty guests, and one guitar player who wanted to be anywhere ~else~.
+b02 [nico act=talk e=happy] @nico Iris says you were the boy with the guitar in music class. Play something for her? It's a ~surprise~.
+b03 [hero act=hold e=wide] {note x=540 y=780 hot=1: SONG 10 / BORROWED PENCIL} In his guitar case were ten folded songs. Every one of them was for ~Iris~.
+b04 (pause 0.8) She had never heard a single one. That started with a borrowed ~pencil~.
+# s02 classroom day clear warm | when=past card=TEN_YEARS_EARLIER | hero x=360 act=sit_chair f=1 p=guitar; iris x=700 act=sit_chair f=-1 p=pen
+b05 [iris act=talk e=happy] Iris sat two desks ahead in music class. She hummed when she concentrated. She always borrowed his ~pencil~.
+b06 [iris act=talk e=happy] @iris You play guitar? Write me a song ~sometime~.
+b07 [hero act=write p=paper e=happy] {note x=540 y=760 hot=1: BORROWED PENCIL / for Iris} He wrote it that night. Six hours. It was ~terrible~. He loved ~it~.
+b08 [hero act=slump e=sad; iris x=700 to=1150] He never gave it to her. Then she moved away, still holding his ~pencil~.
+# s03 bedroom night clear quiet | when=past | hero x=540 act=sit_chair f=1 p=paper
+b09 [hero act=write e=normal] {card YEAR 2} Every birthday after that, he wrote her another song, and put it in a ~drawer~.
+b10 [hero act=think e=sad] {card YEAR 8|bar=0.8} The year he heard she was engaged, he wrote the best one of ~all~.
+# s04 hallway night clear tense | when=now | hero x=380 act=stand f=1 p=guitar; iris x=-60 act=stand f=1
+b11 [iris to=700 f=-1 act=wave e=happy] Backstage, someone tapped his shoulder. Iris. Ten years older. Same ~laugh~.
+b12 [iris act=talk e=happy] @iris Nico says you still write. Did you ever write the one for ~me~?
+b13 [hero act=hold e=wide] (pause 0.8) The true answer was folded in his case. Ten ~times~.
+b14 [hero act=talk e=normal] @hero You'll have to ~listen~.
+# s05 stage night clear tense | when=now cones=gold@540 | hero x=540 act=sit_chair f=1 p=guitar; iris x=860 act=sit_chair f=-1; nico x=980 act=sit_chair f=-1
+b15 [hero act=sit_chair e=wide] {note x=540 y=760 hot=1: BORROWED PENCIL / verse 1} He unfolded song ten on the music stand. Eighty faces. One of them was ~hers~.
+b16 [hero act=sit_chair e=closed] (sfx ding) He played the first four chords. Iris tilted her head. He used to hum those chords in ~class~.
+b17 [nico act=sit_chair e=happy] {bubble x=900 y=520: THANK YOU} Next to her, Nico squeezed her hand and mouthed, thank ~you~.
+b18 (pause 1.2) One more bar and the words would start. Ten years of them. In front of the man she was ~marrying~.
+b19 [hero act=sit_chair e=sad] (sfx paper) He folded the sheet. He changed key. And he played the silly song their whole class used to murder every ~Friday~.
+b20 [iris act=cheer e=happy; nico act=cheer e=happy] (sfx applause) Iris laughed until she cried. Everyone sang. Nobody heard the song he didn't ~sing~.
+# s06 cafe night clear quiet | when=now seed=15 | hero x=380 act=stand f=1 p=guitar; iris x=700 act=stand f=-1 p=pen
+b21 [iris act=hold e=happy] {lab iris=HIS PENCIL} Later, Iris found him packing up. She held out an old yellow ~pencil~.
+b22 [iris act=talk e=happy] @iris I've had this for ten years. I always meant to give it ~back~.
+b23 [hero act=talk e=normal] @hero Keep it. You might want to write something ~sometime~.
+b24 [iris act=talk e=sad] (pause 1.0) {bubble x=700 y=420: THOSE FOUR CHORDS?} @iris Those first chords. What was ~that~?
+b25 [hero act=shrug e=normal] @hero Just something I never ~finished~.
+b26 [iris x=700 to=1150] Nico called her name. She looked back once. Then she ~went~.
+# s07 street night clear quiet | when=now | hero x=540 act=kneel f=1 p=guitar
+b27 [hero act=hold p=paper e=sad] {note x=540 y=760 hot=1: SONG 10 / BORROWED PENCIL / for Iris} Outside, under a streetlight, he unfolded song ten one last ~time~.
+b28 [hero act=kneel e=closed] (sfx thud) {text size=96 y=320 hot: 10 / 10} He laid it in the case with the other nine, and closed the ~lid~.

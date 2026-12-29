@@ -1,0 +1,51 @@
+@ep TMS-0010 | He Was 41. Everyone Else in His Swim Class Was 7. | SPOT | Personal growth | second chance
+premise: A forty-one-year-old man who never learned to swim secretly joins a class of seven-year-olds, and the reason only surfaces when he walks to the edge of the deep end on a Saturday morning.
+hook: Why is a grown man standing in the kiddie lane, shaking?
+final: Mr Stickman and his son Rafi side by side in the deep end, the lifeguard watching from her chair.
+synopsis: Mr Stickman stands shaking in the shallow end of a beginner class full of seven-year-olds, tells work he's at the dentist, and tells no one at home. Two years ago, his son stopped asking him to come to the pool. On a Saturday at nine, he has to let his son see the thing he hid.
+closing: What do you keep saying "not today" to, and who stopped asking?
+object: the swim bag
+tags: stickman, animated story, personal growth, swimming, father and son, courage, fear, short film
+thumb: b03 | 41 YEARS OLD.|KIDS' CLASS.
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast rafi: Rafi; acc=cap; cap=46,92,255; scale=1.0; voice=am_puck
+cast coach: Coach Bea; acc=ponytail,headband; tint=255,200,150; voice=af_nicole
+cast kid: Pip; acc=beanie; cap=200,60,70; scale=1.0; voice=af_sky
+# s01 gym day clear tense | when=now banner=SHALLOW_END | hero x=540 act=stand f=1; kid x=820 act=stand f=-1; coach x=240 act=stand f=1
+b01 [hero act=stand e=wide] (sfx heartbeat) {card BEGINNERS: AGE 7} The beginner swimming class had eight students. Seven of them were seven years ~old~.
+b02 [hero act=crouch e=sad] {lab hero=AGE 41} The eighth was Mr Stickman. Standing in the shallow end. ~Shaking~.
+b03 [kid act=point e=happy] @kid Mister, the water only comes up to your ~knees~.
+b04 [hero act=talk e=wide] @hero I know. I'm working up to ~it~.
+# s02 gym day clear warm | when=now banner=SHALLOW_END | coach x=760 act=stand f=-1; hero x=420 act=stand f=1; kid x=620 act=stand f=-1
+b05 [coach act=talk e=happy] {card WEEK 1} @coach Faces in the water. Blow ~bubbles~.
+b06 [kid act=jump e=happy] Pip put his whole head under and came up ~laughing~.
+b07 [hero act=crouch e=wide] (sfx heartbeat) Mr Stickman put his chin in. Then his mouth. Then he stood up so fast he slipped and sat ~down~.
+b08 [kid act=talk e=normal] @kid It's okay. I was scared on my first day too. When I was ~five~.
+b09 [hero act=walk p=bag e=normal] {popup hot=2: TO: WORK / TUE + THU 5PM / DENTIST} Twice a week, he told work he had a dentist. At home, he told ~nobody~.
+b10 [coach act=talk e=normal] @coach Most adults quit after one class. So why ~you~? Why ~now~?
+b11 [hero act=think e=sad] (pause 0.8) He didn't answer. The answer was two years old, and it carried a swim ~bag~.
+# s03 apartment day clear warm | when=past card=TWO_YEARS_EARLIER | rafi x=380 act=stand f=1 p=bag; hero x=720 act=sit_chair f=-1 p=book
+b12 [rafi act=talk e=happy] @rafi Dad, come to the pool! The slide goes all the way ~around~!
+b13 [hero act=talk e=normal] {bubble x=720 y=420: NOT TODAY. WORK.} @hero Not today, buddy. ~Work~.
+b14 [hero act=sit_chair e=sad] It was never work. At nine, he had nearly drowned in a lake. He hadn't been in deep water ~since~.
+b15 [rafi act=slump e=sad] {card SATURDAY 9:00} Every Saturday at nine, Rafi asked. Then one Saturday, he just picked up his bag and ~left~.
+b16 [rafi x=380 to=-80] (sfx door) After that, he never asked ~again~.
+# s04 gym day clear tense | when=now banner=DEEP_END_-_3M | coach x=820 act=stand f=-1; hero x=360 act=stand f=1
+b17 [hero act=stand e=sad] {card WEEK 10} In week ten, the kids moved to the deep end. Mr Stickman stayed in the ~shallow~ end.
+b18 [coach act=talk e=normal] @coach Your body's ready. It's your head that keeps ~stopping~.
+b19 [hero act=talk e=sad] @hero My head has a very good ~memory~.
+b20 [coach act=point e=happy] {note x=540 y=760 hot=1: OPEN SWIM / SATURDAY 9:00 / DEEP END - LIFEGUARD: BEA} @coach Then give it a new one. Saturday, nine. Open swim. I'll be on the ~chair~.
+b21 [hero act=think e=wide] (pause 1.0) Saturday at nine was when Rafi swam. With his ~friends~.
+# s05 gym day clear tense | when=now banner=DEEP_END_-_3M cones=gold@540 | hero x=540 act=stand f=1 p=bag; coach x=200 act=sit_chair f=1; rafi x=1150 act=stand f=-1 p=bag
+b22 [rafi to=880] (sfx door) On Saturday, Rafi walked in with his friends and stopped. His father was standing at the edge of the deep ~end~.
+b23 [rafi act=stand e=wide] @rafi Dad? What are you doing ~here~?
+b24 [hero act=talk e=sad] @hero Something I should've done two years ~ago~.
+b25 [coach act=raise e=normal] {lab coach=LIFEGUARD} Bea stood up on her chair, float in hand, and ~nodded~.
+b26 [hero act=jump e=wide] (sfx crack) (fx shake) He jumped. Badly. Arms out, like a dropped ironing ~board~. Rafi's friends ~laughed~.
+b28 [hero act=breathe e=happy] (pause 1.0) Three long seconds of noise, and blue, and that old ~lake~. Then his head came up. He kicked. He reached. He touched the ~wall~.
+# s06 gym day clear joy | when=now banner=DEEP_END_-_3M rays=760,900 | hero x=400 act=stand f=1; rafi x=640 act=stand f=-1; kid x=880 act=cheer f=-1; coach x=200 act=sit_chair f=1
+b29 [rafi act=talk e=wide] {text y=420 hot: DEEP END} @rafi You can't swim. You never ~could~.
+b30 [hero act=talk e=happy] @hero I couldn't. I've been taking lessons. With some very short ~classmates~.
+b31 [rafi act=jump e=happy; kid act=cheer] (sfx whoosh) Rafi dropped his bag and jumped in right next to ~him~.
+b32 [rafi act=talk e=happy] @rafi You swim like a shopping cart with one bad ~wheel~.
+b33 [hero act=talk e=happy] @hero Thank you. I've been ~practicing~.

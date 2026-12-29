@@ -59,7 +59,7 @@ are all present. Then run `produce` → `approval` manually and reply to the ema
 1. YouTube: approve one episode in a dry-run day with `STICKMAN_LIVE=1` for that run only. Check that the upload is
    scheduled and becomes **public** at the slot. If it stays private, the API project needs Google's API Services
    audit (free form: https://support.google.com/youtube/contact/yt_api_form). A private upload does not pass.
-2. Facebook: same run. Confirm the full 4–7 minute video posts on the Page through `/{page-id}/videos`
+2. Facebook: same run. Confirm the full 2–3 minute video posts on the Page through `/{page-id}/videos`
    and becomes public. The Reels API is not used because Meta limits API reels to 3–90 seconds.
 3. Measure `FB_BUFFER_MIN` from the run log (upload time + poll interval + 10 min scheduling lead) and set it as a
    repo variable if it differs from 22.

@@ -1,0 +1,48 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0005 | He Filmed Every School Play. He'd Never Seen One. | SPOT | Relationships | second chance
+premise: Mr Stickman films every one of his daughter's school shows so he will never miss a moment, until a ninety-six-year-old in the next seat keeps laughing at things his phone did not catch.
+hook: How can you film every show and still miss all of them?
+final: Father and daughter under a street light, swaying left, left, right, with nobody filming.
+synopsis: Mr Stickman has two hundred and twelve videos of his daughter. Tonight she is a tree, and he has the best seat for filming. The old man beside him has no phone, terrible eyesight and is having a wonderful time.
+closing: When did you last watch something you loved without recording it?
+object: Mr Stickman's phone
+inspired: https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA
+tags: stickman, animated story, parenting, fatherhood, school play, being present, borrowed years, short film
+thumb: b01 | 212 VIDEOS.|0 MEMORIES.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast posy: Posy; style=pigtails; hair=214,150,70; skin=244,202,168; soft=1; scale=0.74; voice=af_sky
+cast webb: Mr Webb; acc=cardigan,glasses; style=thin; hair=214,214,216; skin=226,182,146; cloth=120,86,60; age=old; voice=bm_lewis; speed=0.94
+# s01 hallway dusk clear warm | | hero x=700 act=phone f=-1 p=phone; posy x=380 act=stand f=1
+b01 [hero act=phone p=phone e=happy] {popup hot=2: MY DAUGHTER / 212 VIDEOS} Mr Stickman had filmed every show his daughter was ever ~in~.
+b02 [posy act=talk e=happy] @posy What was I in the ~last~ one?
+b03 [hero act=phone e=wide] (pause 1.2) {text size=60 y=640: ...} @hero You were... ~great~.
+b04 [posy act=stand e=sad] (pause 0.7) @posy I was a ~potato~.
+b05 [posy act=talk e=normal] {card TONIGHT: TREE NO. 2} @posy Tonight I'm a tree. I do a thing. It's really ~quick~.
+# s02 stage night clear warm | | hero x=580 act=raise f=-1 p=phone; webb x=880 act=sit_chair f=-1; posy x=250 act=stand f=1
+b06 [hero act=raise p=phone e=normal] {popup hot=1: REC 00:04 / ZOOM 3X} (sfx ding) He got the best seat in the hall for filming. He held his breath, and he held very ~still~.
+b07 [webb act=sit_chair e=happy] {lab webb=AGE 96} (pause 0.4) Beside him, an old man burst out ~laughing~.
+b08 [hero act=raise e=angry] {popup hot=1: REC 02:31 / BACKGROUND NOISE} @hero Sorry. You're on my ~video~.
+b09 [webb e=wide] (pause 0.5) @webb Oh! Will I be ~good~?
+b10 [webb e=happy] {text size=56 y=640: HA!} (sfx pop) Then he did it again. At nothing. At a ~tree~, as far as anyone could tell.
+# s03 hallway night clear neutral | cut=1 | hero x=340 act=phone f=1 p=phone; webb x=740 act=stand f=-1
+b11 [hero act=phone p=phone e=normal] {card INTERVAL} @hero Which one's ~yours~?
+b12 [webb act=shrug e=happy] (pause 0.7) @webb None of them. I just come for the ~trees~.
+b13 [hero e=wide] {popup hot=2: YOUR KIDS? / GROWN. 71 AND 68.} (pause 0.4) @webb I was a dentist. I worked late. I never saw a show, but I paid for all the ~costumes~.
+b14 [webb act=stand e=sad] (pause 0.8) @webb My wife used to tell me about them at ~breakfast~.
+b15 [hero act=talk e=normal] (pause 0.4) @hero Well, that's why I film it. So I don't ~miss~ anything.
+b16 [webb act=talk e=normal] (pause 0.9) @webb Good. And what did the tree do just ~now~?
+b17 [hero act=phone e=wide] {popup hot=2: PLAY 14:22 / OUT OF FRAME} (sfx buzz) He checked. He had fourteen minutes of the girl next to ~her~.
+# s04 stage night clear tense | cut=1 | hero x=580 act=raise f=-1 p=phone; webb x=880 act=sit_chair f=-1; posy x=250 act=stand f=1
+b18 [hero act=raise p=phone e=sad] {popup hot=1: STORAGE FULL / DELETE SOMETHING?} (sfx buzz) The second half began. The trees came on, and the phone wanted ~room~.
+b19 [hero act=think e=sad p=phone] {popup hot=2: DELETE? / POTATO.MP4} (pause 1.0) It suggested the ~potato~.
+b20 [hero act=stand e=normal p=none] {popup hot=1: RECORDING STOPPED} (sfx pop) (pause 0.9) He put it face down on the seat. For a moment his hands didn't know where to ~go~.
+b21 [hero act=stand e=wide; posy act=stand] And there she was. She was much ~bigger~ than on the phone.
+# s05 stage night clear joy | cut=1 | hero x=580 act=stand f=-1; webb x=880 act=sit_chair f=-1; posy x=250 act=stand f=1
+b22 [posy act=wave e=happy] {text size=52 y=640: ONE SECOND} (sfx chime) When the wind blew, every tree swayed left. Tree number two swayed ~right~, and waved.
+b23 [hero act=wave e=happy; posy e=wide] (pause 1.0) He waved ~back~.
+b24 [webb e=happy; posy act=jump e=happy] {text size=60 y=640 hot: HA!} (pause 0.4) @posy You ~saw~!
+# s06 street night clear warm | | hero x=640 act=stand f=-1; posy x=420 act=stand f=1
+b25 [posy act=talk e=normal] {card 9:20 PM} @posy Can I see the ~video~?
+b26 [hero act=kneel e=happy] (pause 1.2) @hero There isn't ~one~.
+b27 [posy act=stand e=normal] (pause 0.8) @posy Then how will we ~remember~?
+b28 [hero act=wave e=happy; posy act=wave e=happy] {text size=52 y=640: LEFT, LEFT, RIGHT} (sfx chime) (pause 1.6) So he showed her. Left. Left. ~Right~.

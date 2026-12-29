@@ -1,0 +1,822 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lake",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "pike": {
+     "x": 330,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1260
+    },
+    "hero": {
+     "x": 740,
+     "act": "sit_chair",
+     "face": -1,
+     "y": 1260
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "pike": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rod",
+       "x": 340,
+       "y": 1080,
+       "d": -1,
+       "front": true
+      },
+      {
+       "kind": "text",
+       "size": 60,
+       "x": 640,
+       "y": 640,
+       "text": "2,600 SUNDAYS"
+      }
+     ],
+     "key": "years",
+     "text": "Mrs Pike had gone fishing every Sunday for fifty years."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "pike": {
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rod",
+       "x": 340,
+       "y": 1080,
+       "d": -1,
+       "front": true
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "pike",
+     "key": "hate",
+     "text": "I'll tell you a secret. I hate fishing."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rod",
+       "x": 340,
+       "y": 1080,
+       "d": -1,
+       "front": true
+      }
+     ],
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "go",
+     "text": "Then why did you go?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "pike": {
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "pike": "AGE 93"
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "rod",
+       "x": 340,
+       "y": 1080,
+       "d": -1,
+       "front": true
+      }
+     ],
+     "speaker": "pike",
+     "key": "face",
+     "text": "Harold loved it. Every Sunday, up at five. You should have seen his face."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "WREN",
+        "SALSA AT 7! CAN'T WAIT"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "away",
+     "text": "His own phone buzzed. He sighed, and put it away."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "pike": {
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "pike",
+     "key": "news",
+     "text": "Bad news?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "x": 640,
+       "y": 640,
+       "text": "3 YEARS OF SALSA"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "loves",
+     "text": "Salsa, with my girlfriend. Every week. She loves it."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "boat",
+     "x": 540.0,
+     "y": 1290.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lake",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "pike": {
+     "x": 330,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1260,
+     "prop": "notebook"
+    },
+    "hero": {
+     "x": 740,
+     "act": "sit_chair",
+     "face": -1,
+     "y": 1260
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "pike": {
+       "act": "sit_chair",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "HAROLD'S DIARY",
+        "KEEP OUT, JOAN"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "open",
+     "text": "She had brought his diary. She'd waited a year to be brave enough to open it."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "pike": {
+       "prop": "notebook",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SUNDAY, 1974",
+        "COLD. WET. NO FISH."
+       ]
+      }
+     ],
+     "speaker": "pike",
+     "key": "fish",
+     "text": "Sunday. Cold. Wet. No fish."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "pike": {
+       "prop": "notebook",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SUNDAY, 1981",
+        "LOST A BOOT."
+       ]
+      }
+     ],
+     "speaker": "pike",
+     "key": "cheerful",
+     "text": "Sunday. Lost a boot. Joan very cheerful."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "pike": {
+       "prop": "notebook",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SUNDAY, 1988",
+        "I HATE THIS BOAT."
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 1.2,
+     "speaker": "pike",
+     "key": "boat",
+     "text": "Sunday. I hate this boat."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "pause": 1.0,
+     "key": "jumped",
+     "text": "Nobody said anything. A fish jumped."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "pike": {
+       "prop": "notebook",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "I HATE THIS BOAT.",
+        "BUT JOAN LOVES IT SO.",
+        "YOU SHOULD SEE HER FACE."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.0,
+     "speaker": "pike",
+     "key": "face",
+     "text": "But Joan loves it so. You should see her face."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "pike": {
+       "expr": "wide",
+       "prop": "notebook"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "50 YEARS"
+      }
+     ],
+     "pause": 1.6,
+     "speaker": "pike",
+     "key": "idiot",
+     "text": "Oh, you idiot."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "Him",
+     "text": "Him?"
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "pike": {
+       "expr": "happy"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "pike",
+     "key": "Both",
+     "text": "Both."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "boat",
+     "x": 540.0,
+     "y": 1290.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "lake",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "pike": {
+     "x": 330,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1260
+    },
+    "hero": {
+     "x": 740,
+     "act": "sit_chair",
+     "face": -1,
+     "y": 1260
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "Sundays",
+     "text": "Were they wasted, then? All those Sundays?"
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "pike": {
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "x": 640,
+       "y": 640,
+       "text": "50 YEARS, COLD FEET"
+      }
+     ],
+     "pause": 1.1,
+     "speaker": "pike",
+     "key": "warm",
+     "text": "No. I'd sit in any boat with that man. But we could have been warm."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "pike": {
+       "act": "raise",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "crash",
+       "x": 130,
+       "y": 1230
+      },
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "hot": true,
+       "text": "SPLASH."
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "pause": 0.8,
+     "key": "lake",
+     "text": "And with that, she stood up and threw fifty years of fishing into the lake."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "boat",
+     "x": 540.0,
+     "y": 1290.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "wren": {
+     "x": 380,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "wren": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "card": "7:00 PM",
+     "speaker": "wren",
+     "key": "spin",
+     "text": "You came! I've been looking forward to it all day. Ready for the double spin?"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 640,
+       "y": 720,
+       "text": "SAY IT."
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 0.8,
+     "key": "face",
+     "text": "She had such a happy face."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "salsa",
+     "text": "Wren. I hate salsa."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "wren": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.6,
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "..."
+      }
+     ],
+     "key": "them",
+     "text": "For a while, the music played on without them."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "wren": {
+       "act": "slump",
+       "expr": "closed"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "wren",
+     "key": "March",
+     "text": "I've been dancing on a bad knee since March."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "hero",
+     "key": "coming",
+     "text": "Then why do you keep coming?"
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "wren": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 430,
+       "y": 720,
+       "text": "YOUR FACE!"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "wren",
+     "key": "happy",
+     "text": "You always look so happy!"
+    }
+   ],
+   "piano": true,
+   "piano_x": 0
+  },
+  {
+   "id": "s05",
+   "location": "studio",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "wren": {
+     "x": 400,
+     "act": "sit_floor",
+     "face": 1,
+     "expr": "happy"
+    },
+    "hero": {
+     "x": 690,
+     "act": "sit_floor",
+     "face": -1,
+     "expr": "happy"
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "actors": {
+      "wren": {
+       "expr": "happy"
+      },
+      "hero": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "SALSA, WEEK 157",
+        "CHIPS, WEEK 1"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.5,
+     "speaker": "wren",
+     "key": "like",
+     "text": "So what do you actually like?"
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "SALSA, WEEK 157",
+        "CHIPS, WEEK 1"
+       ]
+      }
+     ],
+     "pause": 1.6,
+     "speaker": "hero",
+     "key": "This",
+     "text": "This."
+    }
+   ],
+   "cut": 1,
+   "piano": true,
+   "piano_x": 0
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "pike": {
+   "name": "Mrs Pike",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "curls",
+   "hair": [
+    216,
+    212,
+    214
+   ],
+   "skin": [
+    240,
+    200,
+    170
+   ],
+   "cloth": [
+    70,
+    110,
+    150
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.95"
+  },
+  "wren": {
+   "name": "Wren",
+   "style": "bob",
+   "hair": [
+    150,
+    70,
+    44
+   ],
+   "skin": [
+    244,
+    204,
+    172
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "BY-0009",
+ "title": "They Fished Every Sunday for 50 Years. Both of Them Hated It.",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "reversal",
+ "premise": "A ninety-three-year-old widow asks Mr Stickman to row her out for one last Sunday of fishing, reads her late husband's diary aloud in the boat, and finds out why he went.",
+ "hook_question": "Why would anyone spend fifty years doing something they hate?",
+ "final_image": "Mr Stickman and Wren sitting on the floor of the empty dance hall eating chips, two dance cards torn in half.",
+ "synopsis": "Mrs Pike never liked fishing. She did it every Sunday for fifty years because Harold loved it. Now Harold's diary is in the boat, and Mr Stickman, who has salsa at seven, is the only one there to hear what it says.",
+ "closing_question": "What are you still pretending to enjoy for someone you love?",
+ "hero_object": "Harold's diary",
+ "inspired_by": [
+  "https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "love",
+  "marriage",
+  "funny",
+  "fishing",
+  "honesty",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "50 YEARS OF|FISHING. WHY?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

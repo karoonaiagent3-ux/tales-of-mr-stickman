@@ -1,0 +1,687 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "to": 540,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "be",
+     "text": "Mile twenty of the city marathon. Mr Stickman was exactly where he had planned to be."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "run"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 72,
+       "y": 700,
+       "hot": 1,
+       "text": "3:02:41 / SUB-4 PACE"
+      }
+     ],
+     "key": "hours",
+     "text": "Three years of mornings had come down to one number. Under four hours."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "card": "MILE 20",
+     "key": "stopped",
+     "text": "Then, fifty meters past a runner sitting on the curb, he stopped."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "key": "column",
+     "text": "The reason was in the notebook he carried everywhere. Not the times. The other column."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "gym",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "kai": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "kai": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "card": "5K 17:40",
+     "key": "nothing",
+     "text": "Three years earlier, Kai ran his first club five K like it was nothing."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "card": "5K 34:12",
+     "key": "end",
+     "text": "Mr Stickman ran his in thirty-four minutes and threw up at the end."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "kai": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "kai",
+     "key": "chess",
+     "text": "Maybe running isn't your thing, man. Try chess."
+    }
+   ],
+   "when": "past",
+   "card": "THREE YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "park",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hopeful",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "to": 1150,
+       "move": "run"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "hot": 2,
+       "lines": [
+        "DAY 1",
+        "5K 34:12",
+        "KAI: SKIPPED"
+       ]
+      }
+     ],
+     "key": "down",
+     "text": "So he ran at five thirty every morning, and wrote it all down."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "x": -60,
+       "to": 1150,
+       "move": "run"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "hot": 2,
+       "lines": [
+        "DAY 900",
+        "5K 25:58",
+        "KAI: SKIPPED"
+       ]
+      }
+     ],
+     "key": "changed",
+     "text": "Nine hundred mornings. The times kept falling. The other column never changed."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "key": "right",
+     "text": "He never showed anyone that column. He just liked being right."
+    }
+   ],
+   "when": "past",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 400
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "kai": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1,
+     "expr": "sad"
+    },
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "to": 860,
+       "move": "run"
+      }
+     },
+     "key": "quit",
+     "text": "The runner on the curb was Kai. He had started at a three-hour pace on three weeks of training. At mile twenty, his legs simply quit."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "kai": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "key": "write",
+     "text": "Mr Stickman ran past him without slowing down. It was the page he had waited three years to write."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "face": -1,
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 64,
+       "y": 700,
+       "hot": 1,
+       "text": "3:04:10 / STILL ON PACE"
+      }
+     ],
+     "key": "now",
+     "text": "His watch said he could still make it. If he left right now."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "face": -1
+      }
+     },
+     "pause": 1.2,
+     "key": "move",
+     "text": "Runners streamed past him on both sides. He didn't move."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "to": 640,
+       "move": "walk"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "curb",
+     "text": "Then he walked back to the curb."
+    }
+   ],
+   "when": "now",
+   "seed": 14,
+   "cones": [
+    {
+     "color": "red",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "kai": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1
+    },
+    "hero": {
+     "x": 640,
+     "act": "crouch",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "kai": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "kai",
+     "key": "pace",
+     "text": "What are you doing? You're on pace."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 700,
+       "hot": 0,
+       "lines": [
+        "KAI: SKIPPED",
+        "KAI: SKIPPED",
+        "KAI: SKIPPED"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "this",
+     "text": "Three years, I wrote down every morning you skipped. I wanted to see you like this."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "kai": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "speaker": "kai",
+     "key": "am",
+     "text": "Well. Here I am."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "labels": {
+      "hero": "3:09 AND COUNTING"
+     },
+     "speaker": "hero",
+     "key": "it",
+     "text": "It's worse than I thought. Get up. We'll walk it."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "kai": {
+       "act": "stand"
+      },
+      "hero": {
+       "act": "stand"
+      }
+     },
+     "sfx": [
+      "pop"
+     ],
+     "key": "walked",
+     "text": "Kai took his hand. They walked."
+    }
+   ],
+   "when": "now",
+   "seed": 14
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 320,
+     "act": "walk",
+     "face": 1
+    },
+    "kai": {
+     "x": 520,
+     "act": "walk",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "to": 600
+      },
+      "kai": {
+       "to": 800
+      }
+     },
+     "card": "MILE 24",
+     "key": "beeped",
+     "text": "At mile twenty-four, his watch beeped."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "stand"
+      },
+      "kai": {
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 88,
+       "y": 700,
+       "hot": 1,
+       "text": "4:00:00"
+      }
+     ],
+     "key": "walking",
+     "text": "Four hours. The number he'd chased for nine hundred mornings went by while he was walking."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.2,
+     "key": "watch",
+     "text": "He looked at it for a second. Then he pulled his sleeve down over the watch."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "kai": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "kai",
+     "key": "part",
+     "text": "I don't know how to do this part. The slow part."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "alone",
+     "text": "Me neither. I've only ever done it alone."
+    }
+   ],
+   "when": "now",
+   "seed": 16
+  },
+  {
+   "id": "s07",
+   "location": "stage",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    },
+    "kai": {
+     "x": -200,
+     "act": "stand",
+     "face": 1
+    },
+    "fan": {
+     "x": 900,
+     "act": "cheer",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "to": 480
+      },
+      "kai": {
+       "to": 620
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "card": "FINISH 4:41:07",
+     "key": "home",
+     "text": "They crossed the line at four forty-one. Most of the crowd had gone home."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "notebook"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "new",
+     "text": "Mr Stickman took out the notebook and wrote the time. Then, in the other column, he wrote something new."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "hot": 2,
+       "lines": [
+        "RACE DAY",
+        "4:41:07",
+        "KAI: FINISHED"
+       ]
+      }
+     ],
+     "hold": 3.0
+    }
+   ],
+   "when": "now",
+   "mic": 0,
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ],
+   "rays_at": [
+    540,
+    800
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "headband"
+   ],
+   "voice": "am_michael"
+  },
+  "kai": {
+   "name": "Kai",
+   "acc": [
+    "hair",
+    "cap"
+   ],
+   "cap": [
+    46,
+    92,
+    255
+   ],
+   "tint": [
+    150,
+    190,
+    255
+   ],
+   "voice": "am_liam"
+  },
+  "fan": {
+   "name": "Fan",
+   "acc": [
+    "beanie"
+   ],
+   "cap": [
+    200,
+    60,
+    70
+   ]
+  }
+ },
+ "episode_id": "TMS-0004",
+ "title": "He Trained Three Years for One Number. At Mile 20, He Stopped.",
+ "design": "SPOT",
+ "theme": "Discipline vs Talent",
+ "ending_type": "reversal",
+ "premise": "Three years into chasing a sub-four-hour marathon, Mr Stickman is on pace at mile twenty when he runs past the gifted clubmate he has quietly wanted to see fail.",
+ "hook_question": "Why would he stop at mile twenty, on pace for the time he trained three years to run?",
+ "final_image": "His running notebook open at the finish line: the time 4:41:07, and in the column where he always wrote KAI: SKIPPED, the words KAI: FINISHED.",
+ "synopsis": "Kai ran fast without trying. Mr Stickman ran slowly every morning for three years and wrote it all in a notebook, including every morning Kai skipped. At mile twenty of the city marathon, with his goal finally in reach, he passes Kai sitting on the curb.",
+ "closing_question": "He gave up the time he trained three years for. Would you have stopped for Kai?",
+ "hero_object": "running notebook",
+ "tags": [
+  "stickman",
+  "animated story",
+  "discipline vs talent",
+  "running",
+  "marathon",
+  "rivalry",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b15",
+  "text": "ON PACE.|THEN HE TURNED BACK."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

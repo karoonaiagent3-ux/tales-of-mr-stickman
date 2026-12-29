@@ -1,0 +1,45 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0004 | She Kept 70 Years of Worries in a Shoebox. One Was Missing. | NIGHT | Setbacks | bittersweet realization
+premise: Unable to sleep before a hearing that could cost him his shop, Mr Stickman is handed a shoebox by his ninety-one-year-old landlady, full of every worry she has written down since 1956 and what became of each one.
+hook: What did she find when she checked seventy years of worries?
+final: Mr Stickman asleep in a chair at dawn, his own slip of paper on the lid of the shoebox, still unmarked.
+synopsis: It is three in the morning and Mr Stickman is pacing over a letter from the bank. His landlady, Mrs Doyle, comes down with a shoebox. Inside is every worry she has had since 1956, each one marked with what really happened. He looks for the big one. It isn't there.
+closing: What are you losing sleep over that you won't remember in a year?
+object: the shoebox of worries
+inspired: https://hdtoday.human.cornell.edu/2013/05/13/the-most-surprising-regret-of-the-very-old-and-how-you-can-avoid-it, https://bestlifeonline.com/90-somethings/
+tags: stickman, animated story, worry, overthinking, sleepless, borrowed years, short film
+thumb: b05 | 70 YEARS|OF WORRIES.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast doyle: Mrs Doyle; acc=cardigan,glasses; style=topbun; hair=214,212,208; skin=238,196,164; cloth=86,96,150; age=old; soft=1; voice=bf_isabella; speed=0.94
+# s01 apartment night rain tense | clock=3 | hero x=300 act=stand f=1 p=letter
+b01 [hero to=760 act=walk p=letter e=sad] {card 3:07 AM} (sfx step) At seven minutes past three, Mr Stickman was still walking up and ~down~.
+b02 [hero act=stand f=-1 p=letter e=sad] {note x=540 y=640 hot=1: BANK HEARING / TOMORROW, 9:00} (sfx paper) In the morning, the bank would decide whether he got to keep his ~shop~.
+b03 [hero act=think e=sad] {text size=56 y=640: WHAT IF?  WHAT IF?  WHAT IF?} (sfx heartbeat) He'd already lost it eleven times ~tonight~.
+# s02 apartment night rain quiet | cut=1 clock=3 | hero x=780 act=stand f=-1; doyle x=300 act=hold f=1 p=box
+b04 [doyle act=hold p=box e=normal; hero e=wide] (sfx knock3_soft) @doyle I live under your ~feet~, you know.
+b05 [doyle act=hold p=box e=happy] {lab doyle=AGE 91} Mrs Doyle, his landlady, was ninety-one. She had come up in her slippers, and she had brought a ~shoebox~.
+b06 [doyle act=talk p=box e=normal] {note x=540 y=640 hot=0: WORRIES / 1956 TO NOW} (pause 0.7) @doyle Every one I ever had. I write it down, and later I write what ~happened~.
+# s03 apartment night rain neutral | cut=1 clock=3 things=table@540@1290@0.9@front,shoebox@460@1162@1@front,desklamp@610@1162@front | hero x=820 act=sit_chair f=-1; doyle x=270 act=sit_chair f=1
+b07 [hero act=sit_chair e=normal] {note x=540 y=640 hot=2: 1958 / THE ROOF WILL GO / IT DIDN'T} (sfx paper) Nineteen fifty-eight. The roof will go. It ~didn't~.
+b08 [doyle e=happy] {note x=540 y=640 hot=2: 1963 / EVERYONE WILL HATE THE HAT / THEY DID} (sfx paper) (pause 0.7) Nineteen sixty-three. Everybody will hate the hat. They ~did~.
+b09 [hero e=happy] {note x=540 y=640 hot=2: 1971 / THE LUMP / NOTHING} (sfx paper) There were hundreds of them. Didn't. Didn't. Nothing. Didn't. Can't remember what this one ~was~.
+b10 [hero act=sit_chair e=wide] (pause 0.4) @hero So none of it ever came ~true~?
+b11 [doyle e=normal] {text size=64 y=640: ABOUT 1 IN 10} (pause 0.8) @doyle Oh, some did. I was usually at the ~shops~.
+# s04 apartment night rain sad | cut=1 clock=3 things=table@540@1290@0.9@front,shoebox@460@1162@1@front,desklamp@610@1162@front | hero x=820 act=sit_chair f=-1 e=normal; doyle x=270 act=sit_chair f=1
+b12 [hero e=wide] {note x=540 y=640 hot=1: MARCH 1984 / THE GAS BILL} (sfx paper) Then he found March, nineteen eighty-four. The gas ~bill~.
+b13 [doyle e=closed] (pause 1.2) @doyle That was the week Tom ~died~.
+b14 [hero e=sad] {note x=540 y=640 hot=1: MARCH 1984 / THE GAS BILL} (pause 0.9) He looked through the whole month. He looked twice. Tom wasn't in the ~box~.
+b15 [doyle e=sad] (pause 0.6) @doyle He asked me to come and look at the moon. I said, not now, I'm ~counting~.
+b16 [hero e=closed] {text size=56 y=640: £14.20} (pause 1.3) @doyle Fourteen pounds ~twenty~.
+# s05 apartment night clear quiet | cut=1 clock=4 things=table@540@1290@0.9@front,shoebox@460@1162@1@front,desklamp@610@1162@front | hero x=820 act=sit_chair f=-1; doyle x=270 act=sit_chair f=1
+b17 [doyle e=normal] (sfx paper) She pushed a blank slip across the ~table~.
+b18 [hero act=write e=normal] {note x=540 y=640 hot=1: TONIGHT / I WILL LOSE THE SHOP} He wrote it down. On paper, it looked smaller than it had ~sounded~.
+b19 [hero act=sit_chair e=wide] (pause 0.3) @hero And what if it ~happens~?
+b20 [doyle e=happy] (pause 0.8) @doyle Then you'll want to have ~slept~.
+# s06 rooftop night clear hope | cut=1 | hero x=700 act=stand f=-1; doyle x=360 act=stand f=1
+b21 [hero act=stand e=wide; doyle act=point e=happy] {card 4:15 AM} The rain had stopped. She made him come up and look at the ~moon~.
+b22 [hero act=breathe e=normal] (pause 1.3) @hero It's just the ~moon~.
+b23 [doyle act=stand e=happy] (pause 0.9) @doyle ~Yes~.
+# s07 apartment dawn clear hope | clock=7 things=table@540@1290@0.9@front,shoebox@540@1162@1@front,slip@540@1096@front | hero x=800 act=sit_chair f=-1 e=closed
+b24 [hero act=sit_chair e=closed] {card 7:00 AM} The hearing was in two hours. The shop was still in trouble. Nothing about it had ~changed~.
+b25 [hero act=sit_chair e=closed] {note x=540 y=640 hot=2: TONIGHT / I WILL LOSE THE SHOP / ...} (sfx chime) (pause 1.8) Mr Stickman was ~asleep~.

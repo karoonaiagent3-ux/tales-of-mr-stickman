@@ -1,0 +1,663 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "Tuesday",
+     "text": "Rejection number two hundred came on a rainy Tuesday."
+    },
+    {
+     "id": "b02",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "NOT FOR US AT THIS TIME.",
+        "in pen: Lose the porch light verse.",
+        "Make it upbeat. Send it again."
+       ]
+      }
+     ],
+     "key": "pen",
+     "text": "The usual printed no. But underneath, someone had written one line in pen."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "box"
+      }
+     },
+     "card": "REJECTIONS 200",
+     "key": "maybe",
+     "text": "Six years. Two hundred letters in a shoebox. And the first one that said maybe."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "pen"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 720,
+       "hot": 2,
+       "strike": 1,
+       "lines": [
+        "SONG 41",
+        "You left the porch light on",
+        "We're burning up tonight"
+       ]
+      }
+     ],
+     "key": "verse",
+     "text": "It was song forty-one. By midnight he had already rewritten the verse."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "CITY HOSPITAL",
+        "Your grandmother",
+        "is asking for you"
+       ]
+      }
+     ],
+     "key": "Nana",
+     "text": "Then his phone buzzed. It was about Nana."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": null
+      }
+     },
+     "pause": 0.6,
+     "key": "version",
+     "text": "Nana had heard song forty-one before anyone. The first version."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "bedroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "nana": {
+     "x": 320,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "box"
+    },
+    "hero": {
+     "x": 700,
+     "act": "sit_floor",
+     "face": -1,
+     "prop": "guitar"
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "guitar"
+      }
+     },
+     "key": "strings",
+     "text": "Six years earlier, his songs had an audience of one, and a guitar with five working strings."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "nana": {
+       "act": "cheer"
+      }
+     },
+     "speaker": "nana",
+     "key": "good",
+     "text": "That one goes in the box. The good box."
+    },
+    {
+     "id": "b09",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 740,
+       "hot": 1,
+       "lines": [
+        "SONG 41",
+        "You left the porch light on"
+       ]
+      }
+     ],
+     "key": "favorite",
+     "text": "She kept every recording in a cookie tin, dated by hand. Forty-one was her favorite."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "nana": {
+       "act": "point"
+      }
+     },
+     "speaker": "nana",
+     "key": "original",
+     "text": "The labels can keep the radio. I've got the original."
+    }
+   ],
+   "when": "past",
+   "card": "SIX YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1
+    },
+    "nurse": {
+     "x": 980,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 1150,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "to": 760,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "hallway",
+     "text": "He ran from the bus stop. Nurse Priya met him in the hallway."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "nurse": {
+       "act": "talk"
+      }
+     },
+     "speaker": "nurse",
+     "key": "tonight",
+     "text": "It's her heart. It could be days. It could be tonight."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "nana": {
+       "act": "lie"
+      }
+     },
+     "labels": {
+      "nana": "NANA"
+     },
+     "speaker": "nana",
+     "key": "one",
+     "text": "No guitar? Then hum. I'll know which one."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s04",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1
+    },
+    "hero": {
+     "x": 740,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "card": "SONG 1",
+     "key": "bed",
+     "text": "So he hummed, softly, so he wouldn't wake the man in the next bed."
+    },
+    {
+     "id": "b15",
+     "card": "SONG 20",
+     "bar": 0.5,
+     "key": "fashioned",
+     "text": "The slow ones. The sad ones. The ones the labels called old fashioned."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "think"
+      }
+     },
+     "card": "SONG 41",
+     "bar": 1.0,
+     "key": "asked",
+     "text": "He hummed forty-one the new way. The way the letter asked."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "nana": {
+       "act": "lie"
+      }
+     },
+     "speaker": "nana",
+     "key": "better",
+     "text": "You changed the second verse. The first was better."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "slump"
+      }
+     },
+     "pause": 1.0,
+     "key": "note",
+     "text": "Two hundred strangers had listened for thirty seconds. She had listened to every note."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "hospital",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "grief",
+   "cast": {
+    "nana": {
+     "x": 330,
+     "y": 1172,
+     "act": "lie",
+     "face": 1
+    },
+    "hero": {
+     "x": 740,
+     "act": "slump",
+     "face": -1
+    },
+    "nurse": {
+     "x": 980,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "kneel"
+      }
+     },
+     "pause": 1.2,
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "sunrise",
+     "text": "Nana died a little after sunrise."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box"
+      },
+      "nurse": {
+       "prop": null
+      }
+     },
+     "card": "RECORDINGS 212",
+     "key": "hand",
+     "text": "Nurse Priya gave him the cookie tin. Two hundred and twelve recordings, each dated in her hand."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "box"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 740,
+       "hot": 1,
+       "lines": [
+        "FOR WHEN THE LETTERS",
+        "GET HEAVY. - NANA"
+       ]
+      }
+     ],
+     "key": "note",
+     "text": "Taped inside the lid was a note."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "hug_knees",
+       "prop": null
+      }
+     },
+     "pause": 1.2,
+     "key": "yes",
+     "text": "He had kept a box of every no. She had kept a box of every yes."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 700,
+       "hot": 1,
+       "text": "SONG 41 - NEW VERSION"
+      }
+     ],
+     "key": "envelope",
+     "text": "The new version was on the table, ready to post. One stamp and an envelope."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "key": "come",
+     "text": "The only maybe in six years. The closest he had ever come."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "box"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.2,
+     "key": "lid",
+     "text": "He folded the letter, put it in the shoebox with the other hundred and ninety-nine, and closed the lid."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s07",
+   "location": "station",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hopeful",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "kid": {
+     "x": 1150,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "to": 420
+      }
+     },
+     "sfx": [
+      "train"
+     ],
+     "key": "now",
+     "text": "On Friday night he took his guitar to the station. Six strings now."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "guitar"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 700,
+       "hot": 2,
+       "strike": 1,
+       "lines": [
+        "SONG 41",
+        "We're burning up tonight",
+        "You left the porch light on"
+       ]
+      }
+     ],
+     "key": "version",
+     "text": "He propped the lyric sheet against the case and played forty-one. The first version."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "kid": {
+       "to": 700
+      }
+     },
+     "key": "song",
+     "text": "Most people walked past. One kid stayed for the whole song."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "kid": {
+       "act": "talk"
+      }
+     },
+     "speaker": "kid",
+     "key": "radio",
+     "text": "Is that on the radio?"
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "prop": "guitar"
+      }
+     },
+     "speaker": "hero",
+     "key": "original",
+     "text": "No. It's the original."
+    }
+   ],
+   "when": "now",
+   "board": "PLATFORM 2 - LAST TRAIN 23:40"
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "beanie"
+   ],
+   "cap": [
+    60,
+    70,
+    110
+   ],
+   "voice": "am_michael"
+  },
+  "nana": {
+   "name": "Nana Odette",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    255,
+    210,
+    190
+   ],
+   "voice": "af_sarah"
+  },
+  "nurse": {
+   "name": "Nurse Priya",
+   "acc": [
+    "ponytail"
+   ],
+   "tint": [
+    180,
+    230,
+    220
+   ],
+   "voice": "af_nicole"
+  },
+  "kid": {
+   "name": "Kid",
+   "acc": [
+    "cap"
+   ],
+   "cap": [
+    230,
+    180,
+    60
+   ],
+   "voice": "af_sky"
+  }
+ },
+ "episode_id": "TMS-0005",
+ "title": "His 200th Rejection Had One Handwritten Line",
+ "design": "NIGHT",
+ "theme": "Setbacks",
+ "ending_type": "quiet loss",
+ "premise": "The night his two hundredth rejection arrives with one handwritten line asking him to cut a verse, a songwriter sits with the grandmother who has kept every song he ever made.",
+ "hook_question": "What did the one handwritten line on rejection number 200 say, and would he do it?",
+ "final_image": "Mr Stickman playing on a train platform, the lyric sheet of Song 41 beside him with the label-friendly verse crossed out and the first version restored.",
+ "synopsis": "For six years Mr Stickman mailed songs to labels and kept every rejection in a shoebox. The two hundredth is another no, but someone has added one line in pen: lose the second verse and send it again. That same night he sits with his Nana, who has been keeping a box of her own.",
+ "closing_question": "He let go of the only maybe in six years. Would you have cut the verse?",
+ "hero_object": "the lyric sheet of Song 41",
+ "tags": [
+  "stickman",
+  "animated story",
+  "setbacks",
+  "music",
+  "rejection",
+  "grandmother",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "200 NOS.|ONE LINE IN PEN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

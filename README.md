@@ -3,7 +3,7 @@
 *Simple lines. Complicated lives.*
 
 A zero-cost cloud pipeline that writes, animates, voices, checks, emails for approval, and publishes two original
-English 2D stickman episodes a day (9:16, 1080×1920, 30 fps, H.264/AAC, 4–7 minutes) to YouTube and a Facebook Page.
+English 2D stickman episodes a day (9:16, 1080×1920, 30 fps, H.264/AAC, 2:00–2:59 so YouTube treats them as Shorts; story rules in `stickman/story/lint.py`) to YouTube and a Facebook Page.
 It runs on free GitHub-hosted runners in this public repository. The owner's only routine task is replying to one email.
 
 ## How a day works

@@ -1,0 +1,663 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "ticket"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "ticket",
+     "text": "Midnight. The envelope had no return address. Inside was a train ticket."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "SAT 9:40",
+        "TO HILLBROOK",
+        "ONE WAY"
+       ]
+      }
+     ],
+     "key": "up",
+     "text": "One way. Saturday. To Hillbrook, the town where he grew up."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "there years",
+     "text": "No note. There didn't need to be. Only Ben would send him a ticket there. And they hadn't spoken in ten years."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "sandwich",
+     "text": "The answer to why started on a hill, with one sandwich."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "hilltop",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_floor",
+     "face": 1
+    },
+    "ben": {
+     "x": 680,
+     "act": "sit_floor",
+     "face": -1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "ben": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "key": "them",
+     "text": "Every Friday, two boys climbed the hill above Hillbrook with one sandwich between them."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "ben": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ben",
+     "key": "sandwich",
+     "text": "When we're rich, we'll each get our own sandwich."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "card": "FRIDAYS ON THE HILL: 20 YEARS",
+     "bar": 0.7,
+     "key": "sandwich",
+     "text": "They never got rich. They always split the sandwich."
+    }
+   ],
+   "when": "past",
+   "card": "TWENTY YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "ben": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "ben": {
+       "act": "hold",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "I.O.U. 2,000",
+        "- BEN"
+       ]
+      }
+     ],
+     "key": "Again",
+     "text": "A week before Ben's wedding, he asked to borrow money. Again."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "speaker": "hero",
+     "key": "stop",
+     "text": "You already owe me two thousand. When does this stop?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "ben": {
+       "x": 700,
+       "to": 1150
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "wedding",
+     "text": "Ben left. Mr Stickman kept the IOU. He did not go to the wedding."
+    }
+   ],
+   "when": "past",
+   "card": "TEN YEARS EARLIER"
+  },
+  {
+   "id": "s04",
+   "location": "apartment",
+   "time": "day",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "I.O.U. 2,000",
+        "- BEN"
+       ]
+      }
+     ],
+     "key": "yellow",
+     "text": "The IOU was still in his desk drawer. Ten years yellow."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "company",
+     "text": "He had been right about the money. Being right turned out to be very lonely company."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "station",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "ticket"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "sfx": [
+      "train"
+     ],
+     "card": "SATURDAY 9:38",
+     "key": "home",
+     "text": "Saturday. He stood on the platform, telling himself he could still go home."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 320,
+       "hot": true,
+       "text": "PUNCHED"
+      }
+     ],
+     "key": "on",
+     "text": "The guard punched his ticket. He got on."
+    }
+   ],
+   "when": "now",
+   "train": true
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 320,
+       "text": "HILLBROOK BAKERY"
+      }
+     ],
+     "key": "hill",
+     "text": "Hillbrook hadn't changed. The bakery was still there. He bought one sandwich, and walked up the hill."
+    }
+   ],
+   "when": "now",
+   "seed": 18
+  },
+  {
+   "id": "s07",
+   "location": "hilltop",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ben": {
+     "x": 700,
+     "act": "sit_floor",
+     "face": -1
+    },
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "to": 380
+      }
+     },
+     "key": "spoke",
+     "text": "Ben was sitting exactly where they used to sit. He stood up. Neither of them spoke."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "did",
+     "text": "I should have come to your wedding. I should have called. Ten times a year, for ten years, I nearly did."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "ben": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "speaker": "ben",
+     "key": "born",
+     "text": "You didn't even send a card when Lily was born."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "it",
+     "text": "He let that land. He had earned it."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "I.O.U. 2,000",
+        "- BEN"
+       ]
+      }
+     ],
+     "key": "bill",
+     "text": "He took out the IOU. Ben went stiff. He thought it was a bill."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "fx": "shake",
+     "show": [
+      {
+       "kind": "text",
+       "size": 96,
+       "y": 320,
+       "hot": true,
+       "text": "DEBT: 0"
+      }
+     ],
+     "key": "again",
+     "text": "Mr Stickman tore it in half. Then in half again."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "ben": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.0,
+     "speaker": "ben",
+     "key": "pounds",
+     "text": "That's two thousand pounds."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "now",
+     "text": "I know. Why the ticket, Ben? Why now?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "ben": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 700,
+       "y": 420,
+       "text": "WHO USED TO SHARE SANDWICHES?"
+      }
+     ],
+     "speaker": "ben",
+     "key": "past tense",
+     "text": "Lily asked who used to share sandwiches with me. And I didn't want to answer in the past tense."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s08",
+   "location": "hilltop",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "bag"
+    },
+    "ben": {
+     "x": 680,
+     "act": "sit_floor",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 860,
+       "hot": 1,
+       "lines": [
+        "SAT 9:40",
+        "TO HILLBROOK",
+        "ONE WAY",
+        "punched"
+       ]
+      }
+     ],
+     "key": "sandwich",
+     "text": "He set the ticket under a stone and took out the sandwich."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "ben": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ben",
+     "key": "own",
+     "text": "We said when we were rich, we'd each get our own."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "morning",
+     "text": "I'm two thousand pounds poorer than this morning."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "ben": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "pop"
+     ],
+     "key": "half",
+     "text": "Ben laughed, for the first time in ten years. Mr Stickman cut the sandwich in half."
+    }
+   ],
+   "when": "now",
+   "rays_at": [
+    760,
+    900
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "ben": {
+   "name": "Ben",
+   "acc": [
+    "cap",
+    "glasses"
+   ],
+   "cap": [
+    46,
+    140,
+    90
+   ],
+   "tint": [
+    255,
+    210,
+    170
+   ],
+   "voice": "am_eric"
+  }
+ },
+ "episode_id": "TMS-0018",
+ "title": "He Missed His Best Friend's Wedding. 10 Years Later, a Ticket Arrived.",
+ "design": "SPOT",
+ "theme": "Friendship",
+ "ending_type": "second chance",
+ "premise": "Ten years after a fight over money kept him away from his best friend's wedding, Mr Stickman receives a one-way train ticket to their hometown with no note, and has to decide what he is willing to give up to use it.",
+ "hook_question": "Why would his old friend send a ticket now, after ten years of silence?",
+ "final_image": "Two men on a hilltop at dusk, a sandwich cut in half between them and a punched one-way ticket held down by a stone.",
+ "synopsis": "Mr Stickman and Ben shared one sandwich on a hill every Friday for twenty years, until Ben asked to borrow money the week of his wedding and Mr Stickman said no and stayed home. Ten years later a one-way ticket arrives. Mr Stickman still has the IOU Ben wrote him. On the hill, he has to choose between being right and being there.",
+ "closing_question": "He was right about the money, and it cost him ten years. Was he still right?",
+ "hero_object": "the one-way train ticket",
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "second chance",
+  "apology",
+  "money",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "NO NOTE.|JUST A TICKET."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

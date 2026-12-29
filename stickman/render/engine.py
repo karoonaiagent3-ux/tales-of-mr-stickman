@@ -18,6 +18,7 @@ from .style import DESIGNS, W, H, FPS, SS, GROUND, Painter, font, seg, clamp, ea
 from .sets import LOCATIONS
 from .figure import draw_figure, action_pose, lerp_pose, POSES
 from .props import draw_prop
+from .things import draw_thing
 
 Z = 1.045               # camera zoom factor for the slow pan
 CY = int(GROUND * (Z - 1))
@@ -248,6 +249,9 @@ def fade_alpha(img, a):
 
 
 # --------------------------------------------------------------------------- the renderer
+OUTDOORS = {"street", "park", "rooftop", "hilltop", "beach", "lake", "void"}
+
+
 class Renderer:
     def __init__(self, manifest):
         self.m = manifest
@@ -257,6 +261,7 @@ class Renderer:
         self.cast = manifest["characters"]
         self._art = {}
         self._cap_cache = {}
+        self._things = {}
         self._build_tracks()
         yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
         vig = (1 - 0.45 * (((xx - W / 2) / (W * 0.75)) ** 2 + ((yy - H / 2) / (H * 0.7)) ** 2)).clip(0.3, 1)
@@ -310,6 +315,34 @@ class Renderer:
             self._art[si] = SceneArt(self.D, self.scenes[si], si)
         return self._art[si]
 
+    def things(self, si, bi, front):
+        """set pieces that change between beats (a rug, a picture in a frame): painted like the set, cached per beat."""
+        sc = self.scenes[si]
+        beat = [s for s in (sc["beats"][bi].get("show") or []) if s.get("kind") == "thing"]
+        items = [s for s in (sc.get("things") or []) + beat if bool(s.get("front")) == front]
+        out = []
+        for it in items:
+            key = (si, repr(sorted(it.items(), key=str)))
+            if key not in self._things:
+                if len(self._things) > 14:
+                    self._things.pop(next(iter(self._things)))
+                im = Image.new("RGBA", (W * SS, H * SS), (0, 0, 0, 0))
+                P = Painter(self.D, ImageDraw.Draw(im), sc.get("time", "night"), sc.get("weather", "clear"), sc.get("mood", "neutral"))
+                draw_thing(P, it)
+                box = im.getbbox() or (0, 0, 2, 2)
+                k = Z / SS
+                small = im.crop(box).resize((max(1, int((box[2] - box[0]) * k)), max(1, int((box[3] - box[1]) * k))), Image.LANCZOS)
+                self._things[key] = (small, box[0] * k, box[1] * k)
+            out.append((it,) + self._things[key])
+        return out
+
+    def _paste_things(self, frame, si, bi, front, t, cx):
+        b = self.scenes[si]["beats"][bi]
+        for it, im, x, y in self.things(si, bi, front):
+            u = clamp((t - b["t0"] - it.get("delay", 0)) / max(0.1, it.get("dur", b["t1"] - b["t0"])))
+            x += it.get("dx", 0) * u * u * Z
+            frame.paste(im, (int(x - cx), int(y - CY)), im)
+
     def locate(self, t):
         for si, sc in enumerate(self.scenes):
             if sc["t0"] <= t < sc["t1"] or si == len(self.scenes) - 1:
@@ -354,8 +387,11 @@ class Renderer:
             frame = src.crop(box)
         world = lambda x, y: (x * Z - cx - jx, y * Z - CY)
 
+        self._paste_things(frame, si, bi, False, t, int(cx) + jx)
         # weather
         wth = sc.get("weather", "clear")
+        if sc["location"] not in OUTDOORS:  # rain and snow stay behind the window glass
+            wth = "clear"
         if wth in ("rain", "snow") or D.name == "SPOT":
             d = ImageDraw.Draw(frame)
             r = np.random.default_rng(si * 7 + 1)
@@ -390,17 +426,18 @@ class Renderer:
                 continue
             st0 = tr["start"].get(aid, st_end)
             x, face, act = st_end["x"], st_end["face"], st_end["act"]
+            elder = str(self.cast.get(aid, {}).get("age", "")) == "old"
             mv = tr["moves"].get(aid)
             tt = t - b["t0"]
             if mv:
                 x0, x1, kind, delay = mv
-                dur = abs(x1 - x0) / (WALK_SPEED * (2.0 if kind == "run" else 1.0))
+                dur = abs(x1 - x0) / (WALK_SPEED * (2.0 if kind == "run" else 0.55 if elder else 1.0))
                 dur = min(dur, max(0.4, b["t1"] - b["t0"] - delay - 0.1))
                 p = clamp((tt - delay) / max(0.05, dur))
                 if 0 < p < 1 or (p <= 0 and False):
                     x = x0 + (x1 - x0) * p
                     face = 1 if x1 >= x0 else -1
-                    pose, dy = action_pose(kind, p, t)
+                    pose, dy = action_pose(kind, p, t * (0.6 if elder else 1))
                 elif p <= 0:
                     x = x0
                     pose, dy = action_pose(st0.get("act", "stand"), 0, t)
@@ -411,7 +448,8 @@ class Renderer:
                 pose, dy = self._settle(st0, st_end, act, tt, t)
             ch = self.cast.get(aid, {})
             look = dict(acc=list(ch.get("acc", [])), tint=ch.get("tint"), hair=tuple(ch.get("hair", (60, 40, 30))) + (255,),
-                        cap=tuple(ch.get("cap", (46, 92, 255))) + (255,), expr=st_end.get("expr", "normal"), t=t, seed=hash(aid) % 7)
+                        cap=tuple(ch.get("cap", (46, 92, 255))) + (255,), expr=st_end.get("expr", "normal"), t=t, seed=sum(map(ord, aid)) % 7,
+                        elder=elder, style=ch.get("style"), skin=ch.get("skin"), soft_brow=bool(ch.get("soft")), cloth=tuple(ch.get("cloth", (150, 90, 90))) + (255,))
             sx, sy = world(x, st_end.get("y", GROUND) + dy)
             img, left, top, info = draw_figure(D, sx, sy, pose, face, st_end.get("scale", 1.35) * Z, look)
             if left + img.width <= 0 or left >= layer.width or top + img.height <= 0 or top >= layer.height:
@@ -420,7 +458,7 @@ class Renderer:
             heads[aid] = info["head"][1] - info["r"]
             prop = st_end.get("prop")
             if prop:
-                gp = draw_prop(ImageDraw.Draw(layer), D, prop, info, face, Z, text=st_end.get("prop_text"), t=t)
+                gp = draw_prop(ImageDraw.Draw(layer), D, prop, info, face, Z, text=st_end.get("prop_text"), t=t, tb=tt)
                 if gp and prop == "phone":
                     glow_pts.append((gp, (90, 170, 255), 0.9))
                 elif gp:
@@ -443,6 +481,7 @@ class Renderer:
                     arr[ya:yb, xa:xb] += m * np.array(col, np.float32) * k
             frame = Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8))
         frame.paste(layer, (0, 0), layer)
+        self._paste_things(frame, si, bi, True, t, int(cx) + jx)
 
         # overlays: labels, popups, state cards, captions
         ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -461,7 +500,7 @@ class Renderer:
         card = b.get("card") or sc.get("card")
         if card:
             ca = la if b.get("card") else seg(t, sc["t0"], sc["t0"] + 0.4) * (1 - seg(t, sc["t1"] - 0.4, sc["t1"]))
-            cy = 700 if D.name != "RETRO" else 420
+            cy = b.get("y") or (700 if D.name != "RETRO" else 420)
             self._text(o, W / 2, cy, card, 70, D.key, ca)
             if b.get("bar") is not None:
                 p = b["bar"]
@@ -486,9 +525,9 @@ class Renderer:
         frame = ImageChops.multiply(frame, self.vig)
         # dip to black between scenes + global fade
         k = 1.0
-        if si > 0:
+        if si > 0 and not sc.get("cut"):  # cut=1: straight cut, no dip to black
             k = min(k, seg(t, sc["t0"], sc["t0"] + 0.35))
-        if si < len(self.scenes) - 1:
+        if si < len(self.scenes) - 1 and not self.scenes[si + 1].get("cut"):
             k = min(k, 1 - seg(t, sc["t1"] - 0.3, sc["t1"]))
         k = min(k, seg(t, 0, 0.25), 1 - seg(t, self.duration - 0.8, self.duration))
         if k < 0.999:
@@ -526,12 +565,15 @@ class Renderer:
         kind = sh.get("kind")
         D = self.D
         if kind == "popup":  # phone-screen card
-            x0, y0, iw, ih = sh.get("x", 560), sh.get("y", 640), 300, 460
+            f, L_ = font(D.lab_font, 30), sh.get("lines", [])  # a banner sized to its text, above the heads
+            iw = int(max([300] + [f.getlength(l.upper() if D.caps_upper else l) + 90 for l in L_]))
+            ih = 118 + 64 * len(L_)
+            x0, y0 = sh.get("x", 540 - iw // 2), sh.get("y", 545)
             o.rounded_rectangle([x0, y0, x0 + iw, y0 + ih], radius=28, fill=(14, 16, 22, int(245 * a)), outline=(200, 220, 240, int(255 * a)), width=4)
-            o.rounded_rectangle([x0 + 16, y0 + 40, x0 + iw - 16, y0 + ih - 40], radius=12, fill=(30, 40, 60, int(255 * a)) if D.name != "RETRO" else (25, 25, 25, int(255 * a)))
+            o.rounded_rectangle([x0 + 16, y0 + 28, x0 + iw - 16, y0 + ih - 28], radius=12, fill=(30, 40, 60, int(255 * a)) if D.name != "RETRO" else (25, 25, 25, int(255 * a)))
             for j, ln in enumerate(sh.get("lines", [])):
                 col = D.key if j == sh.get("hot", -1) else (232, 236, 242)
-                self._text(o, x0 + iw / 2, y0 + 100 + j * 64, ln.upper() if D.caps_upper else ln, 30, col, a, D.lab_font, stroke=False)
+                self._text(o, x0 + iw / 2, y0 + 90 + j * 64, ln.upper() if D.caps_upper else ln, 30, col, a, D.lab_font, stroke=False)
         elif kind == "note":
             x, y = sh.get("x", 540), sh.get("y", 760)
             f = font(D.lab_font, 30)
@@ -596,9 +638,30 @@ class Renderer:
     def _endcard(self, o, dt):
         D = self.D
         a = seg(dt, 0.0, 0.6)
+        o.rectangle([0, 0, W, H], fill=(4, 6, 12, int(205 * a)))  # dim the last scene so the end card reads cleanly
         self._text(o, W / 2, 880, "TALES OF MR STICKMAN", 50, D.key, a)
         self._text(o, W / 2, 950, "Simple lines. Complicated lives." if not D.caps_upper else "SIMPLE LINES. COMPLICATED LIVES.", 34, D.txt, a, D.lab_font)
-        self._text(o, W / 2, 1440, "A work of fiction. Animated story." if not D.caps_upper else "A WORK OF FICTION.", 24, (170, 170, 180), a, D.lab_font, stroke=False)
+        q = (self.m.get("closing_question") or "").strip()
+        if q:
+            qa = seg(dt, 0.5, 1.1)
+            if D.caps_upper:
+                q = q.upper()
+            f = font(D.cap_font, 46)
+            lines, cur = [], ""
+            for w in q.split():
+                if f.getlength((cur + " " + w).strip()) > 860:
+                    lines.append(cur); cur = w
+                else:
+                    cur = (cur + " " + w).strip()
+            lines.append(cur)
+            y0 = 1170 - (len(lines) - 1) * 31
+            for j, ln in enumerate(lines[:4]):
+                self._text(o, W / 2, y0 + j * 62, ln, 46, D.key if j == len(lines[:4]) - 1 else D.txt, qa)
+        fic = "A work of fiction. Animated story." if not D.caps_upper else "A WORK OF FICTION."
+        if self.m.get("inspired_by"):
+            fic = "Fiction, inspired by interviews with people aged 90 and over"
+            fic = fic.upper() if D.caps_upper else fic
+        self._text(o, W / 2, 1440, fic, 24, (170, 170, 180), a, D.lab_font, stroke=False)
 
 
 # --------------------------------------------------------------------------- parallel encode

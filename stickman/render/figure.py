@@ -5,8 +5,10 @@ Mr Stickman (the hero) always wears his signature orange scarf.
 import math
 from PIL import Image, ImageDraw
 from .style import SS, SCARF, clamp, ease
+from . import toon
 
 L = dict(torso=78, neck=16, head=40, thigh=50, shin=50, up=40, fore=38, w=16)
+HEAD_TOON = 50   # illustrated heads are a little larger so faces read on a phone
 OUTL = (20, 20, 26, 255)
 
 P_STAND = dict(t=0, th1=4, sh1=0, th2=-4, sh2=0, a1=8, f1=4, a2=-8, f2=-4, hd=0)
@@ -53,6 +55,19 @@ def walk_pose(ph, run=False):
     return p
 
 
+def elder_pose(p):
+    """age lives in the silhouette: a stooped back and soft knees on top of any standing or sitting pose."""
+    if p.get("rot"):
+        return p
+    q = dict(p)
+    if p.get("hip") or p.get("th1", 0) > 60:
+        q["t"] += 14; q["hd"] -= 4
+        return q
+    q["t"] += 22; q["hd"] -= 8
+    q["th1"] += 16; q["sh1"] -= 26; q["th2"] += 8; q["sh2"] -= 22
+    return q
+
+
 def action_pose(action, u, t, prev=None, dur=1.0):
     """pose for an action at local progress u in [0,1] and global time t (seconds)."""
     base = POSES.get(action)
@@ -97,6 +112,8 @@ def action_pose(action, u, t, prev=None, dur=1.0):
 def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
     """Render one figure. Returns (RGBA image, left, top, info dict with hand/head screen coords)."""
     look = look or {}
+    if look.get("elder"):
+        pose = elder_pose(pose)
     rot = math.radians(pose.get("rot", 0)) * face
 
     def dirv(a, up=False):
@@ -109,7 +126,7 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
     hip = (0.0, 0.0)
     tv = dirv(pose["t"], up=True)
     neck = add(hip, tv, L["torso"]); sh = add(hip, tv, L["torso"] - 8)
-    head = add(neck, dirv(pose["t"] + pose["hd"], up=True), L["neck"] + L["head"] * 0.85)
+    head = add(neck, dirv(pose["t"] + pose["hd"], up=True), (L["neck"] + L["head"] * 0.85) if not look.get("style") else 10 + HEAD_TOON * 0.92)
 
     def limb(b, a, c, l1, l2):
         j = add(b, dirv(a), l1)
@@ -132,7 +149,7 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
     off = (x, ground - low * sc)
     scr = {k: (off[0] + v[0] * sc, off[1] + v[1] * sc) for k, v in pts.items()}
     xs = [p[0] for p in scr.values()]; ys = [p[1] for p in scr.values()]
-    pad = int(L["head"] * sc * 1.6 + 40)
+    pad = int((L["head"] * 1.6 if not look.get("style") else HEAD_TOON * 2.15) * sc + 40)
     left, top = int(min(xs) - pad), int(min(ys) - pad)
     right, bot = int(max(xs) + pad), int(max(ys) + pad)
     Wc, Hc = right - left, bot - top
@@ -165,6 +182,15 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
     if "ponytail" in acc:
         px, py = hx - face * r * 0.9, hy - r * 0.2
         dr.ellipse([px - r * 0.45, py - r * 0.3, px + r * 0.45, py + r * 0.6], fill=look.get("hair", (60, 40, 30, 255)))
+    hair = look.get("hair", (60, 40, 30, 255))
+    if "bun" in acc:  # drawn behind the head: a hair rim plus a bun at the back
+        dr.ellipse([hx - face * r * 0.16 - r * 1.08, hy - r * 1.12, hx - face * r * 0.16 + r * 1.08, hy + r * 0.8], fill=hair)
+        bx, by = hx - face * r * 0.75, hy - r * 1.0
+        dr.ellipse([bx - r * 0.42, by - r * 0.42, bx + r * 0.42, by + r * 0.42], fill=hair)
+    if "tufts" in acc:  # bald on top, hair over the ears
+        for k in (-1, 1):
+            tx = hx + k * r * 0.98
+            dr.ellipse([tx - r * 0.3, hy - r * 0.42, tx + r * 0.3, hy + r * 0.38], fill=hair)
     if "scarf" in acc:
         nx, ny = P(scr["neck"])
         flap = math.sin(look.get("t", 0) * 6) * 8 * SS
@@ -174,7 +200,7 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
         dr.line(tail, fill=SCARF + (255,), width=int(12 * sc * SS), joint="curve")
     lim([scr["hip"], scr["k2"], scr["f2"]], back)
     lim([scr["sh"], scr["e2"], scr["h2"]], back)
-    lim([scr["hip"], scr["neck"]], body, w * 1.9)
+    lim([scr["hip"], scr["neck"]], look.get("cloth", body) if "cardigan" in acc else body, w * 1.9)
     lim([scr["hip"], scr["k1"], scr["f1"]], body)
     if "tie" in acc:
         nx, ny = P(scr["neck"]); hx2, hy2 = P(scr["hip"])
@@ -185,6 +211,23 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
         if ol:
             dr.ellipse([nx - 24 * sc * SS, ny - 12 * sc * SS, nx + 24 * sc * SS, ny + 14 * sc * SS], fill=OUTL)
         dr.ellipse([nx - 21 * sc * SS, ny - 9 * sc * SS, nx + 21 * sc * SS, ny + 11 * sc * SS], fill=SCARF + (255,))
+    if look.get("style"):  # illustrated head (toon.py) on the same stick body
+        lim([scr["sh"], scr["e1"], scr["h1"]], body)
+        small = im.resize((Wc, Hc), Image.LANCZOS)
+        expr = look.get("expr", "normal")
+        if expr not in ("closed", "happy") and (look.get("t", 0) * 0.7 + look.get("seed", 0)) % 4.0 < 0.1:
+            expr = "closed"
+        tilt = int(round(clamp((pose["t"] + pose["hd"]) * 0.45, -16, 20) / 2) * 2) * face + int(round(math.degrees(rot) / 3) * 3)
+        R = int(round(HEAD_TOON * sc))
+        hd = toon.head(design.name, R, 1 if face > 0 else -1, expr, tuple(look.get("skin") or (240, 196, 158)), look["style"], tuple(look["hair"][:3]),
+                       "glasses" in acc, bool(look.get("elder")), tilt, bool(look.get("soft_brow")))
+        small_hd = Image.new("RGBA", small.size, (0, 0, 0, 0))
+        px, py = int(scr["head"][0] - left - hd.width / 2), int(scr["head"][1] - top - hd.height / 2)
+        small_hd.paste(hd, (px, py))
+        # a raised or folded front arm passes over the face; otherwise the head sits over the shoulders
+        small.alpha_composite(small_hd)
+        info = dict(h1=scr["h1"], h2=scr["h2"], head=scr["head"], neck=scr["neck"], r=R, ground=ground, sc=sc)
+        return small, left, top, info
     if ol:
         dr.ellipse([hx - r - 3 * sc * SS, hy - r - 3 * sc * SS, hx + r + 3 * sc * SS, hy + r + 3 * sc * SS], fill=OUTL)
     dr.ellipse([hx - r, hy - r, hx + r, hy + r], fill=body)
@@ -243,5 +286,5 @@ def draw_figure(design, x, ground, pose, face=1, scale=1.15, look=None):
             dr.ellipse([cx - 11 * sc * SS, ey - 10 * sc * SS, cx + 11 * sc * SS, ey + 10 * sc * SS], outline=(70, 90, 120, 255), width=int(3 * sc * SS))
     lim([scr["sh"], scr["e1"], scr["h1"]], body)
     small = im.resize((Wc, Hc), Image.LANCZOS)
-    info = dict(h1=scr["h1"], h2=scr["h2"], head=scr["head"], neck=scr["neck"], r=L["head"] * sc)
+    info = dict(h1=scr["h1"], h2=scr["h2"], head=scr["head"], neck=scr["neck"], r=L["head"] * sc, ground=ground, sc=sc)
     return small, left, top, info

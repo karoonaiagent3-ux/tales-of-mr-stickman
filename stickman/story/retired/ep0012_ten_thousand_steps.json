@@ -1,0 +1,708 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "watch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "to": 540,
+       "move": "walk"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "again",
+     "text": "Outside the concert hall, a man was walking in circles. Around the fountain. Again. And again."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 96,
+       "y": 700,
+       "hot": true,
+       "text": "9,412 / 10,000"
+      }
+     ],
+     "key": "steps",
+     "text": "His watch said nine thousand four hundred and twelve. Five hundred and eighty-eight steps to go."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "TONIGHT 7:00",
+        "IVY - MOONLIGHT SONATA"
+       ]
+      }
+     ],
+     "key": "people",
+     "text": "Inside, his daughter was about to play the piano in front of three hundred people."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "help",
+     "text": "Three years ago, that watch was a birthday present. It was supposed to help."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "slump",
+     "face": 1
+    },
+    "wife": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 420,
+       "text": "SEDENTARY"
+      }
+     ],
+     "key": "Sedentary",
+     "text": "His doctor had used a word he didn't like. Sedentary."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "wife": {
+       "act": "hold",
+       "prop": "watch",
+       "expr": "happy"
+      }
+     },
+     "key": "nudge",
+     "text": "Della gave him a fitness watch. A nudge."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "cheer",
+       "prop": "watch",
+       "expr": "happy"
+      }
+     },
+     "card": "DAY 10 / GOLD BADGE",
+     "key": "eight",
+     "text": "On day ten, the watch gave him a little gold badge. Nobody had given him a badge since he was eight."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "wife": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "wife",
+     "key": "man",
+     "text": "Look at you. A new man."
+    }
+   ],
+   "when": "past",
+   "card": "THREE YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "walk",
+     "face": 1,
+     "prop": "watch"
+    },
+    "ivy": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "ivy": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ivy",
+     "key": "swing",
+     "text": "Dad, push me on the swing!"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "hero": "8,000"
+     },
+     "speaker": "hero",
+     "key": "instead",
+     "text": "Can't stand still, sweetheart. Daddy's at eight thousand. Walk with me instead?"
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "ivy": {
+       "act": "walk",
+       "expr": "sad"
+      }
+     },
+     "key": "swing",
+     "text": "Ivy walked with him. She did not like walking. She liked the swing."
+    }
+   ],
+   "when": "past",
+   "card": "DAY 300"
+  },
+  {
+   "id": "s04",
+   "location": "studio",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "ivy": {
+     "x": 470,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 860,
+     "act": "stand",
+     "face": -1,
+     "prop": "watch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "ivy": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "key": "time",
+     "text": "Day nine hundred and ninety-nine. Before school, Ivy played the moonlight one, one last time."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "ivy": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "ivy",
+     "key": "there",
+     "text": "Seven o'clock. You'll be there?"
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "anything",
+     "text": "Wouldn't miss it for anything."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "ivy": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "key": "him",
+     "text": "He glanced at his wrist while he said it. Ivy watched the watch, not him."
+    }
+   ],
+   "when": "now",
+   "card": "DAY 999",
+   "piano": true,
+   "piano_x": 470
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "type",
+     "face": 1,
+     "prop": "watch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "type",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 420,
+       "hot": true,
+       "text": "6:04 PM / 3,211 STEPS"
+      }
+     ],
+     "key": "seven",
+     "text": "Work ran long. By six he had barely three thousand steps. The recital was at seven."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "to": 1150,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "both",
+     "text": "So he walked there. Five kilometers. If he hurried, he could have both."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "walk",
+     "face": 1,
+     "prop": "watch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 96,
+       "y": 700,
+       "hot": true,
+       "text": "9,412 / 10,000"
+      }
+     ],
+     "key": "circling",
+     "text": "He arrived with five hundred and eighty-eight to go, and started circling."
+    },
+    {
+     "id": "b19",
+     "sfx": [
+      "applause"
+     ],
+     "key": "one",
+     "text": "Through the doors, applause. Then a few soft notes. The moonlight one."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "KEEP MOVING!",
+        "588 TO GO"
+       ]
+      }
+     ],
+     "key": "wrist",
+     "text": "He stopped. The watch buzzed on his wrist."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.4,
+     "key": "doors",
+     "text": "Nine hundred and ninety-eight days. He looked at the number. Then at the doors."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "x": 540,
+       "to": 1150,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "inside check",
+     "text": "He ran inside. It was not enough steps. He didn't check."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s07",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "ivy": {
+     "x": 470,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 1000,
+     "act": "stand",
+     "face": -1,
+     "prop": "watch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "ivy": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "key": "closed",
+     "text": "He got there for the last thirty seconds. Ivy was playing with her eyes closed."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "key": "circles",
+     "text": "Three minutes she had practiced all year. He had walked past most of them in circles."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "ivy": {
+       "act": "bow",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "key": "him",
+     "text": "When she bowed, her eyes went past the front rows, all the way to the back, until they found him."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 470
+    }
+   ],
+   "piano": true,
+   "piano_x": 470
+  },
+  {
+   "id": "s08",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "watch"
+    },
+    "ivy": {
+     "x": 640,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "key": "bench",
+     "text": "Afterwards, in the empty hall, they sat on the piano bench."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "ivy": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "ivy",
+     "key": "steps",
+     "text": "Did you hit your steps?"
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 420,
+       "text": "9,496 / 10,000"
+      }
+     ],
+     "speaker": "hero",
+     "key": "year",
+     "text": "No. And I missed the best part of the whole year."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "ivy": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ivy",
+     "key": "still",
+     "text": "I can play it again. Just for you. If you sit still."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "STREAK: 998 DAYS",
+        "ENDS AT MIDNIGHT"
+       ]
+      }
+     ],
+     "key": "bench",
+     "text": "He took off the watch and laid it face down on the bench."
+    },
+    {
+     "id": "b31",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": null,
+       "expr": "happy"
+      },
+      "ivy": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 1.6,
+     "key": "still",
+     "text": "Ivy started again from the first note. He sat completely still."
+    }
+   ],
+   "when": "now",
+   "piano": true,
+   "piano_x": 470
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "cap"
+   ],
+   "cap": [
+    60,
+    60,
+    60
+   ],
+   "voice": "am_michael"
+  },
+  "ivy": {
+   "name": "Ivy",
+   "acc": [
+    "bow",
+    "ponytail"
+   ],
+   "hair": [
+    90,
+    50,
+    30
+   ],
+   "scale": "1.0",
+   "voice": "af_sky"
+  },
+  "wife": {
+   "name": "Della",
+   "acc": [
+    "hair",
+    "glasses"
+   ],
+   "hair": [
+    60,
+    40,
+    30
+   ],
+   "tint": [
+    255,
+    210,
+    170
+   ],
+   "voice": "af_sarah"
+  }
+ },
+ "episode_id": "TMS-0012",
+ "title": "He Hit 10,000 Steps for 998 Days Straight. Then Came Her Recital.",
+ "design": "RETRO",
+ "theme": "Obsession vs Motivation",
+ "ending_type": "bittersweet realization",
+ "premise": "On the night of his daughter's piano recital, Mr Stickman is 588 steps short of a 999-day streak and circling the fountain outside instead of going in.",
+ "hook_question": "Why is a father pacing in circles outside a concert hall instead of going in?",
+ "final_image": "A fitness watch lying face down on a piano bench while a father sits completely still beside his daughter.",
+ "synopsis": "A fitness watch was supposed to be a nudge from his doctor. Three years later the number runs his life. On day nine hundred and ninety-nine, Mr Stickman has to choose between the streak and the three minutes his daughter Ivy has practiced all year.",
+ "closing_question": "What number in your life started out helping you and ended up in charge?",
+ "hero_object": "the fitness watch",
+ "tags": [
+  "stickman",
+  "animated story",
+  "obsession",
+  "motivation",
+  "fitness",
+  "streak",
+  "father and daughter",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "588 STEPS SHORT.|SHE'S ON STAGE."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

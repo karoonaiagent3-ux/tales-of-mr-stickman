@@ -1,0 +1,47 @@
+@ep TMS-0004 | He Trained Three Years for One Number. At Mile 20, He Stopped. | SPOT | Discipline vs Talent | reversal
+premise: Three years into chasing a sub-four-hour marathon, Mr Stickman is on pace at mile twenty when he runs past the gifted clubmate he has quietly wanted to see fail.
+hook: Why would he stop at mile twenty, on pace for the time he trained three years to run?
+final: His running notebook open at the finish line: the time 4:41:07, and in the column where he always wrote KAI: SKIPPED, the words KAI: FINISHED.
+synopsis: Kai ran fast without trying. Mr Stickman ran slowly every morning for three years and wrote it all in a notebook, including every morning Kai skipped. At mile twenty of the city marathon, with his goal finally in reach, he passes Kai sitting on the curb.
+closing: He gave up the time he trained three years for. Would you have stopped for Kai?
+object: running notebook
+tags: stickman, animated story, discipline vs talent, running, marathon, rivalry, short film
+thumb: b15 | ON PACE.|THEN HE TURNED BACK.
+cast hero: Mr Stickman; acc=scarf,headband; voice=am_michael
+cast kai: Kai; acc=hair,cap; cap=46,92,255; tint=150,190,255; voice=am_liam
+cast fan: Fan; acc=beanie; cap=200,60,70
+# s01 street day clear tense | when=now cones=gold@540 | hero x=-60 act=stand f=1
+b01 [hero to=540 move=run] (sfx whoosh) Mile twenty of the city marathon. Mr Stickman was exactly where he had planned to ~be~.
+b02 [hero act=run] {text size=72 y=700 hot=1: 3:02:41 / SUB-4 PACE} Three years of mornings had come down to one number. Under four ~hours~.
+b03 [hero act=stand e=wide] (sfx heartbeat) {card MILE 20} Then, fifty meters past a runner sitting on the curb, he ~stopped~.
+b04 [hero act=think e=normal] (pause 0.6) The reason was in the notebook he carried everywhere. Not the times. The other ~column~.
+# s02 gym day clear neutral | when=past card=THREE_YEARS_EARLIER | hero x=300 act=stand f=1; kai x=700 act=stand f=-1
+b05 [kai act=cheer e=happy] {card 5K 17:40} Three years earlier, Kai ran his first club five K like it was ~nothing~.
+b06 [hero act=slump e=sad] {card 5K 34:12} Mr Stickman ran his in thirty-four minutes and threw up at the ~end~.
+b07 [kai act=talk e=happy] @kai Maybe running isn't your thing, man. Try ~chess~.
+# s03 park dawn clear hopeful | when=past cones=gold@400 | hero x=-60 act=stand f=1 p=notebook
+b08 [hero to=1150 move=run] {note x=540 y=720 hot=2: DAY 1 / 5K 34:12 / KAI: SKIPPED} So he ran at five thirty every morning, and wrote it all ~down~.
+b09 [hero x=-60 to=1150 move=run] {note x=540 y=720 hot=2: DAY 900 / 5K 25:58 / KAI: SKIPPED} Nine hundred mornings. The times kept falling. The other column never ~changed~.
+b10 [hero act=stand e=normal] He never showed anyone that column. He just liked being ~right~.
+# s04 street day clear tense | when=now seed=14 cones=red@540 | kai x=540 act=sit_floor f=1 e=sad; hero x=-60 act=stand f=1
+b11 [hero to=860 move=run] The runner on the curb was Kai. He had started at a three-hour pace on three weeks of training. At mile twenty, his legs simply ~quit~.
+b12 [kai act=hug_knees e=sad] Mr Stickman ran past him without slowing down. It was the page he had waited three years to ~write~.
+b13 [hero act=stand f=-1 e=normal] {text size=64 y=700 hot=1: 3:04:10 / STILL ON PACE} His watch said he could still make it. If he left right ~now~.
+b14 [hero act=think f=-1] (pause 1.2) Runners streamed past him on both sides. He didn't ~move~.
+b15 [hero to=640 move=walk] (sfx whoosh) Then he walked back to the ~curb~.
+# s05 street day clear warm | when=now seed=14 | kai x=540 act=sit_floor f=1; hero x=640 act=crouch f=-1 p=notebook
+b16 [kai act=talk e=wide] @kai What are you doing? You're on ~pace~.
+b17 [hero act=hold p=notebook e=normal] {note x=540 y=700 hot=0: KAI: SKIPPED / KAI: SKIPPED / KAI: SKIPPED} @hero Three years, I wrote down every morning you skipped. I wanted to see you like ~this~.
+b18 [kai act=slump e=sad] @kai Well. Here I ~am~.
+b19 [hero act=reach e=sad p=null] {lab hero=3:09 AND COUNTING} @hero It's worse than I thought. Get up. We'll walk ~it~.
+b20 [kai act=stand; hero act=stand] (sfx pop) Kai took his hand. They ~walked~.
+# s06 street dusk clear neutral | when=now seed=16 | hero x=320 act=walk f=1; kai x=520 act=walk f=1
+b21 [hero to=600; kai to=800] {card MILE 24} At mile twenty-four, his watch ~beeped~.
+b22 [hero act=stand; kai act=stand] {text size=88 y=700 hot=1: 4:00:00} Four hours. The number he'd chased for nine hundred mornings went by while he was ~walking~.
+b23 [hero act=hold e=normal] (pause 1.2) He looked at it for a second. Then he pulled his sleeve down over the ~watch~.
+b24 [kai act=talk e=sad] @kai I don't know how to do this part. The slow ~part~.
+b25 [hero act=talk e=normal] @hero Me neither. I've only ever done it ~alone~.
+# s07 stage dusk clear warm | when=now mic=0 cones=gold@540 rays=540,800 | hero x=-60 act=stand f=1; kai x=-200 act=stand f=1; fan x=900 act=cheer f=-1
+b26 [hero to=480; kai to=620] (sfx applause) {card FINISH 4:41:07} They crossed the line at four forty-one. Most of the crowd had gone ~home~.
+b27 [hero act=write p=notebook] (sfx paper) Mr Stickman took out the notebook and wrote the time. Then, in the other column, he wrote something ~new~.
+b28 [hero act=hold p=notebook] {note x=540 y=720 hot=2: RACE DAY / 4:41:07 / KAI: FINISHED} (hold 3.0)

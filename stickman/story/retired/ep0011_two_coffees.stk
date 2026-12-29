@@ -1,0 +1,43 @@
+@ep TMS-0011 | He Ordered Two Coffees Every Morning. One Always Went Cold. | NIGHT | Friendship | quiet loss
+premise: Mr Stickman orders his best friend's coffee every morning after she moves across the world, until the night she asks him to tell her to come home.
+hook: Who is the second coffee for, if nobody ever comes to drink it?
+final: One black coffee in his hand at the counter, and an order slip that says 1 BLACK.
+synopsis: For eleven years, Mr Stickman and Nora met at the same café before work. Since she left for Melbourne, he keeps ordering her coffee and letting it go cold. When a barista's story about a bike hits home and Nora asks him to tell her to come back, he has to decide what the friendship is worth to her, not to him.
+closing: She asked him to tell her to come home. He told her to stay. Was that love, or giving up?
+object: the second coffee (oat milk, extra hot)
+tags: stickman, animated story, friendship, moving away, long distance, coffee, letting go, short film
+thumb: b02 | TWO COFFEES.|ONE GOES COLD.
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast nora: Nora; acc=ponytail,glasses; hair=120,70,40; tint=255,210,170; voice=af_sarah
+cast barista: Sam; acc=cap; cap=200,60,70; voice=am_eric
+# s01 cafe day clear quiet | when=now | hero x=380 act=sit_chair f=1 p=cup; barista x=820 act=stand f=-1
+b01 [hero act=sit_chair] (sfx ding) {note x=540 y=420: 1 BLACK / 1 OAT MILK, EXTRA HOT} Every morning at seven fifteen, Mr Stickman ordered two coffees. One black. One oat milk, extra ~hot~.
+b02 [hero act=hold] {card DAY 63} He drank the black one. The other sat across the table, untouched, until it went ~cold~.
+b03 [barista act=talk] @barista Sixty-three days. I have to ask. Who's the second one ~for~?
+b04 [hero act=slump] (pause 1.2) @hero My best friend. She's not ~coming~.
+b05 [barista act=stand] (pause 0.6) The second cup started with a spill, eleven years ago. He had been paying for it ever ~since~.
+# s02 cafe day clear warm | when=past card=ELEVEN_YEARS_EARLIER | hero x=360 act=sit_chair f=1 p=cup; nora x=700 act=sit_chair f=-1 p=notebook
+b06 [hero act=reach] (sfx thud) He knocked a black coffee across a stranger's ~sketchbook~.
+b07 [nora act=hold] @nora That was four hours of ~work~.
+b08 [hero act=talk] @hero I'll buy you a new one. And a coffee. What do you ~drink~?
+b09 [nora act=point] @nora Oat milk. Extra hot. And you're buying for a ~week~.
+b10 [nora act=talk; hero act=talk] {card 11 YEARS} The week became eleven years. Breakups, promotions, two funerals, one terrible haircut. All of it at this ~table~.
+# s03 cafe day clear quiet | when=now | hero x=380 act=sit_chair f=1 p=phone; barista x=700 act=stand f=-1
+b11 [barista act=talk] @barista I'm so sorry. When did she...
+b12 [hero act=talk] @hero Oh, no. She's fine. She's in ~Melbourne~. That's sort of the ~problem~.
+b13 [hero act=phone] {popup hot=3: CALLS WITH NORA / MAY: 31 / JUNE: 9 / JULY: 2} At first his morning was her evening, and they called every day. Then came a new city, new friends, new work. Nobody did anything ~wrong~.
+b14 [barista act=talk] @barista My brother moved to Canada. For a year I kept his bike in my hallway. I tripped over it every ~night~.
+b15 [barista act=shrug] @barista He was never coming back for the bike. I just liked tripping over something of ~his~.
+b16 [hero act=hold p=cup] (pause 1.2) {text size=64 y=420: COLD} Mr Stickman looked at the cold oat milk. It was a very expensive ~bike~.
+# s04 apartment night clear quiet | when=now | hero x=540 act=sit_chair f=1 p=phone
+b17 [hero act=phone] (sfx chime) Late that night, his phone lit up. It was morning in ~Melbourne~.
+b18 {popup hot=2: NORA: / ROUGH WEEK. I MISS OUR TABLE. / TELL ME TO COME HOME?} [hero act=stand] Eleven years of mornings, back by ~Christmas~. All he had to do was ~ask~.
+b19 [hero act=type] {popup hot=1: YOU: / COME HOME.} He typed two ~words~.
+b20 [hero act=think] (pause 1.4) Then he thought about her studio, the job she had wanted since art school, and the bike in Sam's ~hallway~.
+b21 [hero act=type] {popup hot=1: YOU: / STAY. YOU'D HATE YOURSELF. / I'LL STOP ORDERING YOURS.} He deleted them. He typed ~three lines~ instead, and sent them before he could ~change~ them.
+b22 [hero act=slump] (pause 1.0) {popup hot=2: NORA: / OKAY. / I KNOW WHAT THAT COST.} Her answer took four ~minutes~.
+# s05 cafe day clear quiet | when=now | hero x=380 act=stand f=1; barista x=760 act=stand f=-1 p=cup
+b23 [hero act=stand] {card DAY 64} The next morning, at seven fifteen, he stood at the ~counter~.
+b24 [barista act=hold] Sam already had the oat milk steaming. He looked at it. Then at ~him~.
+b25 [barista act=talk] @barista Just the ~one~?
+b26 [hero act=hold p=cup] (pause 1.2) {note x=540 y=420: 1 BLACK} @hero Just the ~one~.

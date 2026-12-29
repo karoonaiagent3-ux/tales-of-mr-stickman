@@ -1,0 +1,47 @@
+@ep TMS-0019 | He Spent a Year Building His Son a Robot. The Night Before the Fair, He Unplugged It. | RETRO | Obsession vs Motivation | reconciliation
+premise: Mr Stickman spends every weekend for a year building a science-fair robot with his son, until the boy turns up with a newspaper kite he made alone, and the night before the fair Mr Stickman has to decide which project goes on the entry form.
+hook: Why would a boy walk away from a nearly finished robot for a kite made of newspaper?
+final: A half-finished robot in the garage with a newspaper kite's string tied to its hand, Theo doing the wires while his father passes him the screws.
+synopsis: Mr Stickman's volcano blew up at his own science fair when he was ten. When his son Theo asks to build something together, he builds a robot, and Theo ends up handing him screws for a year. The day before the fair Theo brings home a kite he made by himself, and his father has a pen, an entry form and one night to choose.
+closing: Parents: have you ever built a "robot" for your kid that was really for you?
+object: Theo's newspaper kite
+tags: stickman, animated story, obsession, motivation, father and son, science fair, kite, short film
+thumb: b02 | 52 WEEKENDS. 1 ROBOT.|HE WANTED A KITE.
+cast hero: Mr Stickman; acc=scarf,glasses; voice=am_michael
+cast theo: Theo; acc=cap; cap=255,170,40; scale=1.0; voice=am_puck
+cast judge: Judge; acc=tie,glasses; tint=210,210,210; voice=am_onyx
+# s01 studio day clear tense | when=now | hero x=420 act=stand f=1 p=box; theo x=-60 act=stand f=1 p=kite
+b01 [hero act=hold e=happy] {card WEEK 52} Saturday, in the garage. The robot was ninety percent done. Mr Stickman had the screwdriver ~ready~.
+b02 [theo to=760 f=-1] {lab theo=NEWSPAPER + TAPE} Then Theo walked in holding a kite made of newspaper and ~tape~.
+b03 [theo act=talk e=normal] @theo Dad. I don't want to do the robot. I want to enter ~this~.
+b04 (pause 1.0) The fair was tomorrow. To see why that kite hurt, you'd have to see Mr Stickman at ~ten~.
+# s02 classroom day clear tense | when=past card=WHEN_HE_WAS_TEN | hero x=540 act=stand f=1 p=box
+b05 [hero act=hold e=wide] (sfx crack) (fx shake) {text size=84 y=320 hot: LAST PLACE} His cardboard volcano exploded early, all over the judge's ~shoes~.
+b06 [hero act=slump e=sad] People still brought it up at ~reunions~.
+# s03 studio day clear neutral | when=past card=ONE_YEAR_EARLIER | hero x=420 act=type f=1 p=box; theo x=760 act=sit_floor f=-1
+b07 [hero act=type e=happy] {card WEEK 6} So when Theo asked to build something together, his father ordered robot parts at ~midnight~.
+b08 [theo act=reach e=happy] @theo Can I do the ~wires~?
+b09 [hero act=talk e=normal] @hero Better let me. You hand me the ~screws~.
+b10 [theo act=hug_knees e=sad] {card WEEK 30|bar=0.6} So Theo handed him screws. Week after week. Then he stopped coming to the ~garage~.
+# s04 studio day clear tense | when=now | hero x=420 act=stand f=1 p=box; theo x=760 act=stand f=-1 p=kite
+b11 [hero act=talk e=sad] @hero A kite? Anyone can make a kite. This robot could ~win~.
+b12 [theo act=talk e=sad] @theo I wanted to make something with you. But you make everything, and I hold the ~screws~.
+b13 [hero act=stand e=wide] (pause 1.2) {lab hero=EVERY WIRE: HIS} He looked at the robot. Every wire, every screw, every decision was ~his~.
+b14 [theo act=hold e=normal] @theo I made this by myself. It's not very good. But I ~made~ it.
+# s05 studio night clear quiet | when=now | hero x=540 act=sit_chair f=1 p=pen
+b15 [hero act=think e=normal] {note x=540 y=760 hot=1: SCIENCE FAIR ENTRY / PROJECT: ROBOT / BY: THEO} That night the entry form sat beside the robot. One more hour on the arm motor and it would ~work~.
+b16 [hero act=write e=closed] (sfx paper) {note x=540 y=760 hot=1: PROJECT: XXXXX KITE / BY: THEO} He crossed out the word robot. He wrote ~kite~.
+b17 [hero act=push e=sad] (sfx thud) Then he unplugged fifty-two weekends, and pushed them into the ~corner~.
+# s06 hilltop day clear joy | when=now rays=760,900 | theo x=420 act=run f=1 p=kite; hero x=700 act=stand f=-1
+b18 [theo act=run e=happy] (sfx whoosh) {card CRASHES: 4} Before the fair, they took the kite up the hill. It crashed four ~times~.
+b19 [theo act=run e=happy] (sfx whoosh) On the fifth, the wind caught it, and it ~flew~.
+b20 [hero act=hold p=kite e=wide; theo act=talk e=happy p=null] @theo Dad, take it! It's pulling so ~hard~!
+b21 [theo act=point e=happy] @theo Let it out a little! If you hold too tight, it ~falls~.
+b22 [hero act=hold p=kite e=happy] (pause 0.8) He let the string out. The kite climbed. His son was showing him how something ~worked~.
+# s07 classroom day clear warm | when=now | theo x=420 act=stand f=1 p=kite; judge x=760 act=stand f=-1
+b23 [theo act=hold e=happy] {note x=540 y=760 hot=0: LIFT + DRAG / by Theo, age 10} At the fair, Theo explained lift and drag in his own words. He got most of them ~right~.
+b24 [judge act=talk e=normal] @judge Did your parents help you build ~this~?
+b25 [theo act=talk e=happy] @theo My dad helped me fly it. That's the hard ~part~.
+# s08 studio day clear hope | when=now seed=27 | hero x=380 act=sit_floor f=1 p=box; theo x=640 act=sit_floor f=-1
+b26 [theo act=sit_floor e=happy] {text size=72 y=320 hot: KITE STRING, TIED TO THE ROBOT'S HAND} The robot stands in the corner, unfinished, holding the kite. Theo is doing the wires. Slowly. ~Badly~.
+b27 [hero act=hold e=happy] (pause 1.0) Mr Stickman hands him the ~screws~.

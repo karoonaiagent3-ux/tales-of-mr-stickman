@@ -1,0 +1,748 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "hallway",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "phone",
+     "face": -1,
+     "prop": "phone"
+    },
+    "posy": {
+     "x": 380,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "MY DAUGHTER",
+        "212 VIDEOS"
+       ]
+      }
+     ],
+     "key": "in",
+     "text": "Mr Stickman had filmed every show his daughter was ever in."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "posy": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "posy",
+     "key": "last",
+     "text": "What was I in the last one?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.2,
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "..."
+      }
+     ],
+     "speaker": "hero",
+     "key": "great",
+     "text": "You were... great."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "posy": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "posy",
+     "key": "potato",
+     "text": "I was a potato."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "posy": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "card": "TONIGHT: TREE NO. 2",
+     "speaker": "posy",
+     "key": "quick",
+     "text": "Tonight I'm a tree. I do a thing. It's really quick."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 580,
+     "act": "raise",
+     "face": -1,
+     "prop": "phone"
+    },
+    "webb": {
+     "x": 880,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "posy": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "raise",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "REC 00:04",
+        "ZOOM 3X"
+       ]
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "key": "still",
+     "text": "He got the best seat in the hall for filming. He held his breath, and he held very still."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "webb": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "webb": "AGE 96"
+     },
+     "pause": 0.4,
+     "key": "laughing",
+     "text": "Beside him, an old man burst out laughing."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "raise",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "REC 02:31",
+        "BACKGROUND NOISE"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "video",
+     "text": "Sorry. You're on my video."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "webb": {
+       "expr": "wide"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "webb",
+     "key": "good",
+     "text": "Oh! Will I be good?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "webb": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "HA!"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "tree",
+     "text": "Then he did it again. At nothing. At a tree, as far as anyone could tell."
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "hallway",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 340,
+     "act": "phone",
+     "face": 1,
+     "prop": "phone"
+    },
+    "webb": {
+     "x": 740,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "card": "INTERVAL",
+     "speaker": "hero",
+     "key": "yours",
+     "text": "Which one's yours?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "webb": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "webb",
+     "key": "trees",
+     "text": "None of them. I just come for the trees."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "YOUR KIDS?",
+        "GROWN. 71 AND 68."
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "webb",
+     "key": "costumes",
+     "text": "I was a dentist. I worked late. I never saw a show, but I paid for all the costumes."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "webb": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "webb",
+     "key": "breakfast",
+     "text": "My wife used to tell me about them at breakfast."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "miss",
+     "text": "Well, that's why I film it. So I don't miss anything."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "webb": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "webb",
+     "key": "now",
+     "text": "Good. And what did the tree do just now?"
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "PLAY 14:22",
+        "OUT OF FRAME"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "her",
+     "text": "He checked. He had fourteen minutes of the girl next to her."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s04",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 580,
+     "act": "raise",
+     "face": -1,
+     "prop": "phone"
+    },
+    "webb": {
+     "x": 880,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "posy": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "raise",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "STORAGE FULL",
+        "DELETE SOMETHING?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "room",
+     "text": "The second half began. The trees came on, and the phone wanted room."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "DELETE?",
+        "POTATO.MP4"
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "key": "potato",
+     "text": "It suggested the potato."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "RECORDING STOPPED"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.9,
+     "key": "go",
+     "text": "He put it face down on the seat. For a moment his hands didn't know where to go."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      },
+      "posy": {
+       "act": "stand"
+      }
+     },
+     "key": "bigger",
+     "text": "And there she was. She was much bigger than on the phone."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s05",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "hero": {
+     "x": 580,
+     "act": "stand",
+     "face": -1
+    },
+    "webb": {
+     "x": 880,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "posy": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "posy": {
+       "act": "wave",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 52,
+       "y": 640,
+       "text": "ONE SECOND"
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "key": "right",
+     "text": "When the wind blew, every tree swayed left. Tree number two swayed right, and waved."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "wave",
+       "expr": "happy"
+      },
+      "posy": {
+       "expr": "wide"
+      }
+     },
+     "pause": 1.0,
+     "key": "back",
+     "text": "He waved back."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "webb": {
+       "expr": "happy"
+      },
+      "posy": {
+       "act": "jump",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "hot": true,
+       "text": "HA!"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "posy",
+     "key": "saw",
+     "text": "You saw!"
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 640,
+     "act": "stand",
+     "face": -1
+    },
+    "posy": {
+     "x": 420,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "posy": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "card": "9:20 PM",
+     "speaker": "posy",
+     "key": "video",
+     "text": "Can I see the video?"
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "happy"
+      }
+     },
+     "pause": 1.2,
+     "speaker": "hero",
+     "key": "one",
+     "text": "There isn't one."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "posy": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "posy",
+     "key": "remember",
+     "text": "Then how will we remember?"
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "wave",
+       "expr": "happy"
+      },
+      "posy": {
+       "act": "wave",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 52,
+       "y": 640,
+       "text": "LEFT, LEFT, RIGHT"
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.6,
+     "key": "Right",
+     "text": "So he showed her. Left. Left. Right."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "posy": {
+   "name": "Posy",
+   "style": "pigtails",
+   "hair": [
+    214,
+    150,
+    70
+   ],
+   "skin": [
+    244,
+    202,
+    168
+   ],
+   "soft": "1",
+   "scale": "0.74",
+   "voice": "af_sky"
+  },
+  "webb": {
+   "name": "Mr Webb",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "thin",
+   "hair": [
+    214,
+    214,
+    216
+   ],
+   "skin": [
+    226,
+    182,
+    146
+   ],
+   "cloth": [
+    120,
+    86,
+    60
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.94"
+  }
+ },
+ "episode_id": "BY-0005",
+ "title": "He Filmed Every School Play. He'd Never Seen One.",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "second chance",
+ "premise": "Mr Stickman films every one of his daughter's school shows so he will never miss a moment, until a ninety-six-year-old in the next seat keeps laughing at things his phone did not catch.",
+ "hook_question": "How can you film every show and still miss all of them?",
+ "final_image": "Father and daughter under a street light, swaying left, left, right, with nobody filming.",
+ "synopsis": "Mr Stickman has two hundred and twelve videos of his daughter. Tonight she is a tree, and he has the best seat for filming. The old man beside him has no phone, terrible eyesight and is having a wonderful time.",
+ "closing_question": "When did you last watch something you loved without recording it?",
+ "hero_object": "Mr Stickman's phone",
+ "inspired_by": [
+  "https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "parenting",
+  "fatherhood",
+  "school play",
+  "being present",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "212 VIDEOS.|0 MEMORIES."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

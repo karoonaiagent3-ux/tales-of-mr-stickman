@@ -1,0 +1,661 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "nico": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "nico": {
+       "act": "wave",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 84,
+       "y": 300,
+       "hot": true,
+       "text": "IRIS + NICO"
+      }
+     ],
+     "key": "else",
+     "text": "An engagement party. Fairy lights, eighty guests, and one guitar player who wanted to be anywhere else."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "nico": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "nico",
+     "key": "surprise",
+     "text": "Iris says you were the boy with the guitar in music class. Play something for her? It's a surprise."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 780,
+       "hot": 1,
+       "lines": [
+        "SONG 10",
+        "BORROWED PENCIL"
+       ]
+      }
+     ],
+     "key": "Iris",
+     "text": "In his guitar case were ten folded songs. Every one of them was for Iris."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "pencil",
+     "text": "She had never heard a single one. That started with a borrowed pencil."
+    }
+   ],
+   "when": "now",
+   "seed": 15
+  },
+  {
+   "id": "s02",
+   "location": "classroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 360,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "iris": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "key": "pencil",
+     "text": "Iris sat two desks ahead in music class. She hummed when she concentrated. She always borrowed his pencil."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "iris",
+     "key": "sometime",
+     "text": "You play guitar? Write me a song sometime."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "paper",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "BORROWED PENCIL",
+        "for Iris"
+       ]
+      }
+     ],
+     "key": "terrible it",
+     "text": "He wrote it that night. Six hours. It was terrible. He loved it."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      },
+      "iris": {
+       "x": 700,
+       "to": 1150
+      }
+     },
+     "key": "pencil",
+     "text": "He never gave it to her. Then she moved away, still holding his pencil."
+    }
+   ],
+   "when": "past",
+   "card": "TEN YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "bedroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "card": "YEAR 2",
+     "key": "drawer",
+     "text": "Every birthday after that, he wrote her another song, and put it in a drawer."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "card": "YEAR 8",
+     "bar": 0.8,
+     "key": "all",
+     "text": "The year he heard she was engaged, he wrote the best one of all."
+    }
+   ],
+   "when": "past"
+  },
+  {
+   "id": "s04",
+   "location": "hallway",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "iris": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "iris": {
+       "to": 700,
+       "face": -1,
+       "act": "wave",
+       "expr": "happy"
+      }
+     },
+     "key": "laugh",
+     "text": "Backstage, someone tapped his shoulder. Iris. Ten years older. Same laugh."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "iris",
+     "key": "me",
+     "text": "Nico says you still write. Did you ever write the one for me?"
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.8,
+     "key": "times",
+     "text": "The true answer was folded in his case. Ten times."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "listen",
+     "text": "You'll have to listen."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "iris": {
+     "x": 860,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "nico": {
+     "x": 980,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "BORROWED PENCIL",
+        "verse 1"
+       ]
+      }
+     ],
+     "key": "hers",
+     "text": "He unfolded song ten on the music stand. Eighty faces. One of them was hers."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "ding"
+     ],
+     "key": "class",
+     "text": "He played the first four chords. Iris tilted her head. He used to hum those chords in class."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "nico": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 900,
+       "y": 520,
+       "text": "THANK YOU"
+      }
+     ],
+     "key": "you",
+     "text": "Next to her, Nico squeezed her hand and mouthed, thank you."
+    },
+    {
+     "id": "b18",
+     "pause": 1.2,
+     "key": "marrying",
+     "text": "One more bar and the words would start. Ten years of them. In front of the man she was marrying."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "Friday",
+     "text": "He folded the sheet. He changed key. And he played the silly song their whole class used to murder every Friday."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "iris": {
+       "act": "cheer",
+       "expr": "happy"
+      },
+      "nico": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "key": "sing",
+     "text": "Iris laughed until she cried. Everyone sang. Nobody heard the song he didn't sing."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "iris": {
+     "x": 700,
+     "act": "stand",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "iris": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "iris": "HIS PENCIL"
+     },
+     "key": "pencil",
+     "text": "Later, Iris found him packing up. She held out an old yellow pencil."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "iris",
+     "key": "back",
+     "text": "I've had this for ten years. I always meant to give it back."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "sometime",
+     "text": "Keep it. You might want to write something sometime."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 700,
+       "y": 420,
+       "text": "THOSE FOUR CHORDS?"
+      }
+     ],
+     "speaker": "iris",
+     "key": "that",
+     "text": "Those first chords. What was that?"
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "finished",
+     "text": "Just something I never finished."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "iris": {
+       "x": 700,
+       "to": 1150
+      }
+     },
+     "key": "went",
+     "text": "Nico called her name. She looked back once. Then she went."
+    }
+   ],
+   "when": "now",
+   "seed": 15
+  },
+  {
+   "id": "s07",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "kneel",
+     "face": 1,
+     "prop": "guitar"
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "SONG 10",
+        "BORROWED PENCIL",
+        "for Iris"
+       ]
+      }
+     ],
+     "key": "time",
+     "text": "Outside, under a streetlight, he unfolded song ten one last time."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 96,
+       "y": 320,
+       "hot": true,
+       "text": "10 / 10"
+      }
+     ],
+     "key": "lid",
+     "text": "He laid it in the case with the other nine, and closed the lid."
+    }
+   ],
+   "when": "now"
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "iris": {
+   "name": "Iris",
+   "acc": [
+    "ponytail",
+    "bow"
+   ],
+   "hair": [
+    200,
+    140,
+    60
+   ],
+   "tint": [
+    255,
+    215,
+    180
+   ],
+   "voice": "af_sky"
+  },
+  "nico": {
+   "name": "Nico",
+   "acc": [
+    "glasses",
+    "tie"
+   ],
+   "tint": [
+    230,
+    200,
+    170
+   ],
+   "voice": "am_eric"
+  }
+ },
+ "episode_id": "TMS-0015",
+ "title": "He Wrote Her a Song Every Year. Then Her Fiancé Asked Him to Play.",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "quiet loss",
+ "premise": "For ten years Mr Stickman writes a birthday song for the girl he loved in music class and never sends one. Then her fiancé books him to play at their engagement party, and he has one chance to sing the song she asked him for.",
+ "hook_question": "Will he finally sing her the song, in front of the man she is about to marry?",
+ "final_image": "A guitar case on a dark street, ten folded song sheets inside, the lid closing on song ten.",
+ "synopsis": "In music class Iris asked Mr Stickman to write her a song. He wrote it that night and never gave it to her, then wrote one every birthday for ten years. When her fiancé Nico asks him to play at their engagement party, song ten is on the music stand and eighty people are listening. He has to decide what those songs were for.",
+ "closing_question": "Song ten stayed unsung. Was keeping quiet the kind choice, or the cowardly one?",
+ "hero_object": "song ten, the folded sheet called Borrowed Pencil",
+ "tags": [
+  "stickman",
+  "animated story",
+  "relationships",
+  "first love",
+  "music",
+  "unspoken feelings",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b15",
+  "text": "TEN SONGS FOR HER.|HER FIANCE IS LISTENING."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

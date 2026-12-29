@@ -1,0 +1,728 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "phone",
+     "face": -1,
+     "prop": "phone"
+    },
+    "crane": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "DAD:",
+        "CHECK YOUR TYRES."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "car",
+     "text": "In six years, Mr Stickman's father had never sent him a message that wasn't about the car."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "DAD: HOW'S THE OIL?",
+        "DAD: COLD TONIGHT. TYRES.",
+        "DAD: DON'T TRUST THAT GARAGE."
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "key": "answer",
+     "text": "He never knew what to answer. So mostly he didn't."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "crane": "AGE 93"
+     },
+     "speaker": "crane",
+     "key": "pen",
+     "text": "Porter. Have you got a pen?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "prop": "pen"
+      }
+     },
+     "card": "2:10 AM",
+     "sfx": [
+      "step"
+     ],
+     "key": "son",
+     "text": "Mr Crane couldn't sleep, and his hands shook. He wanted to write to his son."
+    }
+   ],
+   "clock": 2
+  },
+  {
+   "id": "s02",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 740,
+     "act": "write",
+     "face": -1,
+     "prop": "notebook"
+    },
+    "crane": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "DEAR PETER,",
+        "1969. FIXED YOUR BIKE."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "crane",
+     "key": "bike",
+     "text": "Dear Peter. Nineteen sixty-nine. I fixed your bike."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "then",
+     "text": "Lovely. And then?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "1974. YOUR GUTTER.",
+        "1983. DROVE 200 MILES.",
+        "YOUR BOILER."
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "crane",
+     "key": "snow",
+     "text": "Your gutter. Then your boiler. That was two hundred miles, in the snow."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "31 REPAIRS",
+        "PAGE 2"
+       ]
+      }
+     ],
+     "key": "repairs",
+     "text": "By three o'clock, they had thirty-one repairs."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "say",
+     "text": "Mr Crane, is there anything you want to say to him?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "..."
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "crane",
+     "key": "said",
+     "text": "I've just said it. Thirty-one times."
+    }
+   ],
+   "cut": 1,
+   "clock": 2
+  },
+  {
+   "id": "s03",
+   "location": "hospital",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 740,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    },
+    "crane": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad",
+       "prop": "paper"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LOVE,",
+        "DAD ?"
+       ]
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "bottom",
+     "text": "I could just put the word at the bottom."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "speaker": "crane",
+     "key": "station",
+     "text": "My father shook my hand. Once. At the station."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "60 YEARS LATE"
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "crane",
+     "key": "dying",
+     "text": "If I write it now, he'll think I'm dying."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide",
+       "prop": "paper"
+      }
+     },
+     "pause": 1.3,
+     "speaker": "hero",
+     "key": "you",
+     "text": "Are you?"
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "crane",
+     "key": "regards",
+     "text": "Put regards."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal",
+       "prop": "notebook"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "REGARDS,",
+        "DAD"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.6,
+     "key": "regards",
+     "text": "He put regards."
+    }
+   ],
+   "cut": 1,
+   "clock": 3
+  },
+  {
+   "id": "s04",
+   "location": "hospital",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "crane": {
+     "x": 280,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 590,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "FOUR DAYS LATER",
+     "sfx": [
+      "door"
+     ],
+     "key": "envelope",
+     "text": "The answer didn't come in an envelope."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "face": 1,
+       "expr": "wide"
+      },
+      "crane": {
+       "expr": "wide"
+      }
+     },
+     "pause": 1.2,
+     "key": "oiled",
+     "text": "It was a boy's bicycle, very old. The chain had just been oiled."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "face": -1,
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "DAD,",
+        "BRAKE'S LOOSE. CAN YOU LOOK AT IT?",
+        "HERE UNTIL SUNDAY. PETER"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "hero",
+     "key": "Sunday",
+     "text": "\"Dad. The brake's loose. Can you look at it? I'm here until Sunday.\""
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "pause": 1.8,
+     "key": "while",
+     "text": "Mr Crane read it for a long while."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "crane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "crane",
+     "key": "wrong",
+     "text": "There's nothing wrong with that brake."
+    }
+   ],
+   "clock": 6,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bike",
+     "x": 850.0,
+     "y": 1290.0,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 320,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "DAD:",
+        "FROST TONIGHT. TYRES."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "two",
+     "text": "His shift ended at ten. It was minus two."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "pause": 1.2,
+     "key": "Monday",
+     "text": "He'd had the tyres checked on Monday. They were perfect."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "YOU:",
+        "FRONT LEFT LOOKS LOW."
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "anyway",
+     "text": "He got down and looked at them anyway. Then he wrote back."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "DAD:",
+        "..."
+       ]
+      }
+     ],
+     "pause": 1.6,
+     "key": "started",
+     "text": "Three dots. They stopped. They started again."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "DAD:",
+        "DON'T DRIVE. I'M BRINGING THE PUMP."
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "speaker": "hero",
+     "key": "miles",
+     "text": "It's a hundred and ten miles, Dad."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "van",
+     "x": 760.0,
+     "y": 1330.0,
+     "sign": "OLD_BANGER"
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "crane": {
+   "name": "Mr Crane",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "thin",
+   "hair": [
+    214,
+    214,
+    216
+   ],
+   "skin": [
+    228,
+    180,
+    144
+   ],
+   "cloth": [
+    96,
+    120,
+    150
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.93"
+  }
+ },
+ "episode_id": "BY-0014",
+ "title": "His Dad Only Ever Texted About Tyres",
+ "design": "NIGHT",
+ "theme": "Relationships",
+ "ending_type": "reconciliation",
+ "premise": "Night porter Mr Stickman takes down a letter for a ninety-three-year-old who cannot say one particular thing to his son, only a list of repairs, and recognises the messages on his own phone.",
+ "hook_question": "How do you say it, if you have never once said it?",
+ "final_image": "Mr Stickman crouched by a car with nothing wrong with it, reading a message from his father, who is on his way with a pump.",
+ "synopsis": "Mr Crane wants to write to his son. He dictates a list: a bike, a gutter, a boiler. Mr Stickman keeps waiting for the important part. On his own phone there are six years of messages from his father, and every one is about the car.",
+ "closing_question": "How does someone in your family say it without saying it?",
+ "hero_object": "the letter that is only a list of repairs",
+ "inspired_by": [
+  "https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "fathers and sons",
+  "family",
+  "love",
+  "dad texts",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "DAD: CHECK|YOUR TYRES."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

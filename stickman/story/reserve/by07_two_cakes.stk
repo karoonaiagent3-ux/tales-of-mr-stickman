@@ -1,0 +1,50 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0007 | She Ordered Two Birthday Cakes for One Birthday | SPOT | Relationships | open choice
+premise: A baker, Mr Stickman, delivers two identical cakes to a ninety-six-year-old whose son and daughter have not shared a room for twenty-two years, and recognises more of the arrangement than he wants to.
+hook: Why does one birthday need two identical cakes?
+final: Mr Stickman outside a closed door with the light on with the leftover cake in his hands, one finger over the bell.
+synopsis: Mrs Varga is turning ninety-six. She wants two cakes, the same size, for two different rooms at two different times. Mr Stickman is only supposed to deliver them. Then she asks him if he has any brothers.
+closing: Who would you have to ring the bell for?
+object: the second cake
+inspired: https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html
+tags: stickman, animated story, family, siblings, estranged, birthday, borrowed years, short film
+thumb: b01 | ONE BIRTHDAY.|TWO CAKES.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast varga: Mrs Varga; acc=cardigan; style=curls; hair=206,204,206; skin=236,192,158; cloth=60,120,120; age=old; soft=1; voice=bf_emma; speed=0.94
+cast iris: Iris; style=bob; hair=130,120,116; skin=236,192,158; voice=af_nicole
+cast paul: Paul; style=thin; hair=130,120,116; skin=236,192,158; voice=am_eric
+# s01 landing dusk clear neutral | | varga x=770 act=stand f=-1; hero x=390 act=hold f=1 p=cake
+b01 [hero act=hold p=cake e=normal] {note x=540 y=600 hot=2: MRS VARGA, 96 / CAKE x 1 / CAKE x 1} (sfx knock3_soft) It was one birthday. But she had ordered two ~cakes~, exactly the same, down to the last cherry.
+b02 [hero act=talk e=normal p=cake] @hero Is it going to be a big ~party~?
+b03 [varga act=talk e=normal] (pause 0.8) @varga It's two very ~small~ ones.
+# s02 lounge dusk clear quiet | things=table@540@1290@0.8@front | varga x=280 act=stand f=1; hero x=800 act=stand f=-1 p=cake
+b04 [varga act=point e=normal] {note x=540 y=640 hot=0: 4:00  PAUL / 6:00  IRIS} @varga Paul is at four. Iris is at six. He has to be gone by ~half past five~.
+b05 [hero act=stand e=wide] (pause 0.3) @hero They don't know about each ~other~?
+b06 [varga act=stand e=sad] {text size=60 y=640: 22 YEARS} (pause 1.0) @varga They know. That's why there are ~two~.
+b07 [hero act=hold p=cake e=normal] One year, one cake had been slightly bigger. She was still getting ~letters~ about it.
+b08 [hero act=talk e=normal] (pause 0.3) @hero What did they fight ~about~?
+b09 [varga act=shrug e=closed] {text size=56 y=640: A PIANO} (pause 1.1) @varga Their father's piano. Neither of them ~plays~.
+# s03 lounge dusk clear warm | cut=1 clock=4 things=caketable@540@1290@1@front@n=96 | paul x=790 act=stand f=-1; varga x=290 act=stand f=1 e=happy
+b10 [paul act=talk e=normal] {card 4:00} @paul Happy birthday, Mum. I can't stay long. Is she coming ~later~?
+b11 [varga e=happy] (pause 0.7) @varga Have some ~cake~.
+# s04 lounge night clear warm | cut=1 clock=6 things=caketable@540@1290@1@front@n=96 | iris x=790 act=stand f=-1; varga x=290 act=stand f=1 e=happy
+b12 [iris act=talk e=normal] {card 6:00} @iris Happy birthday, Mum. There's a crumb on this chair. Has he ~been~?
+b13 [varga e=happy] (pause 0.7) @varga Have some ~cake~.
+b14 [varga act=slump e=closed; iris act=stand e=normal] {note x=540 y=640 hot=2: BLOW OUT CANDLES / 4:00  DONE / 6:00  DONE} (pause 0.6) She blew out her candles two times that day. She made the same wish ~twice~.
+# s05 lounge night clear sad | cut=1 clock=8 things=table@540@1290@0.8@front | varga x=280 act=sit_chair f=1; hero x=800 act=stand f=-1
+b15 [hero act=stand e=normal] {card 8:00} At eight, Mr Stickman came back for his cake ~stands~.
+b16 [varga act=sit_chair e=normal] @varga Do you have ~brothers~?
+b17 [hero act=stand e=wide] {text size=60 y=640: ONE} (pause 1.2) @hero ~One~.
+b18 [varga e=normal] (pause 0.4) @varga Which of you is ~right~?
+b19 [hero act=talk e=sad] (pause 0.7) @hero ~Me~.
+b20 [varga e=sad] {text size=60 y=640 hot: SO IS HE} (pause 0.9) @varga Yes. Mine ~too~.
+b21 [varga act=sit_chair e=normal] {note x=540 y=640 hot=1: 11:00 PM / ME, IN THIS CHAIR} (pause 0.4) @varga Do you know who's at the third party? The one at ~eleven~?
+b22 [hero act=stand e=sad] (pause 1.4) He didn't have to ~ask~.
+# s06 street night clear quiet | things=van@760@1330@sign=STICKMAN_BAKERY | hero x=300 act=hold f=1 p=cake
+b23 [hero act=hold p=cake e=normal] {card HALF A CAKE LEFT} She'd made him take what was left. Half of Paul's cake. Half of ~Iris's~.
+b24 [hero act=hold p=cake e=happy] (pause 0.9) Pushed together, they made one whole ~cake~.
+b25 [hero act=think e=sad p=cake] {popup hot=2: MY BROTHER / LAST CALL: 6 YEARS AGO} At the lights, home was left. His brother's street was ~right~. He hadn't turned right in six years.
+# s07 landing night clear tense | shut=1 | hero x=390 act=hold f=1 p=cake
+b26 [hero act=hold p=cake e=sad] {text size=56 y=600: 9:47 PM} (sfx heartbeat) The light was on. He could hear a television, and somebody laughing at it the way their father ~used~ to.
+b27 [hero act=reach p=cake e=wide] {bubble x=430 y=720: I'M STILL RIGHT.} (pause 1.0) He was still ~right~. He'd checked, the whole way over.
+b28 [hero act=reach p=cake e=normal] {thing crash x=640 y=960 s=0.5} (sfx heartbeat) (hold 3.2)

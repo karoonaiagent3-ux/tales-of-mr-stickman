@@ -1,0 +1,46 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0012 | He Borrowed Salt Every Night. His Cupboard Was Full of It. | SPOT | Friendship | bittersweet realization
+premise: Every evening at six a ninety-two-year-old neighbour knocks to borrow a spoon of salt from Mr Stickman, who eats alone over the sink and only wants to be left in peace, until the night nobody knocks.
+hook: Why does he need salt every single night?
+final: Mr Stickman at his neighbour's closed door at six o'clock, holding an empty cup.
+synopsis: At six every evening, Mr Abbott from across the landing needs a spoonful of salt. Mr Stickman gives it to him and closes the door. Then one evening it is ten past six, and the landing is quiet.
+closing: Whose door could you knock on tonight?
+object: the cup for the salt
+inspired: https://bestlifeonline.com/90-somethings/
+tags: stickman, animated story, neighbours, loneliness, dinner, friendship, borrowed years, short film
+thumb: b11 | WHY SO|MUCH SALT?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast abbott: Mr Abbott; acc=cardigan,glasses; style=waves; hair=216,214,210; skin=236,190,154; cloth=150,110,60; age=old; voice=bm_lewis; speed=0.94
+# s01 landing dusk clear neutral | | hero x=770 act=stand f=-1; abbott x=390 act=hold f=1 p=cup
+b01 [abbott act=hold p=cup e=happy] {card 6:00 PM} (sfx knock3_soft) Every evening at six, the old man across the landing came to borrow ~salt~.
+b02 [abbott act=talk p=cup e=happy] {lab abbott=AGE 92} @abbott Just a spoonful. I've run ~out~ again.
+b03 [hero act=reach e=normal] (sfx pop) @hero There you ~go~.
+b04 [abbott act=hold p=cup e=normal] (pause 0.5) @abbott Something smells good. What are you ~having~?
+b05 [hero act=stand e=angry] {text size=56 y=600: BEANS} (pause 0.6) @hero Beans. Good night, Mr ~Abbott~.
+# s02 apartment dusk clear quiet | cut=1 clock=6 | hero x=760 act=hold f=1 p=cup
+b06 [hero act=hold p=cup e=normal] {text size=56 y=640: DINNER FOR 1. STANDING UP.} Mr Stickman ate over the sink. It saved washing a ~plate~.
+# s03 landing dusk rain neutral | clock=6 | hero x=770 act=stand f=-1; abbott x=390 act=hold f=1 p=cup
+b07 [abbott act=hold p=cup e=happy] {note x=540 y=600 hot=3: MON  SALT / TUE  SALT / WED  SALT / THU  SALT + AN EGG} (sfx knock3_soft) Monday. Tuesday. Wednesday. On Thursday, he also needed an ~egg~.
+b08 [hero act=talk e=angry] @hero Mr Abbott, they sell salt ~downstairs~. A big box. It lasts a year.
+b09 [abbott act=stand p=cup e=wide] (pause 1.2) @abbott Do they? ~Goodness~.
+b10 [abbott act=stand e=sad f=-1 p=cup; hero act=stand e=normal] (pause 0.8) He went back across the landing. It was eleven steps. It took him a ~while~.
+# s04 apartment dusk rain tense | cut=1 clock=6 | hero x=560 act=stand f=1
+b11 [hero act=stand e=normal] {card FRIDAY, 6:00} The next night, six o'clock came. The beans were ~hot~.
+b12 [hero act=stand e=normal f=-1] {text size=60 y=640: 6:04 ...  6:10 ...} (pause 1.6) Nobody ~knocked~.
+b13 [hero act=think e=sad] (pause 1.0) It was what he'd wanted. He turned off the ~stove~.
+# s05 landing night rain tense | cut=1 shut=1 | hero x=400 act=stand f=1
+b14 [hero act=reach e=sad] {card 6:15 PM} (sfx knock3) @hero Mr Abbott? It's ~me~. From across the way.
+b15 [hero act=stand e=wide] {bubble x=700 y=560: IT'S OPEN...} (pause 0.8) @abbott It's ~open~. I've only got the flu. Don't come near me.
+# s06 lounge night rain quiet | cut=1 things=armchair@240@1290 | abbott x=250 act=sit_chair f=1 y=1290; hero x=720 act=stand f=1
+b16 [hero act=reach e=normal] @hero I'll make you some soup. Where do you keep ~the~...
+b17 [hero act=stand e=wide] {thing salt x=680 y=900} {text size=56 y=560 hot: SALT. SALT. SALT.} (sfx thud) (pause 1.4) He opened the ~cupboard~.
+b18 [hero act=stand e=wide f=-1] {thing salt x=680 y=900} {text size=56 y=560: 41 JARS} (pause 0.7) There were forty-one jars of it. One spoonful in ~each~.
+b19 [abbott act=sit_chair e=closed] {thing salt x=680 y=900} (pause 1.2) @abbott Joyce always did the ~asking~. People in for supper. I never learned how you ~start~.
+b20 [hero act=stand e=sad] {thing salt x=680 y=900} (pause 0.9) @hero So you asked for ~salt~.
+b21 [abbott act=sit_chair e=normal] {thing salt x=680 y=900} {text size=52 y=560: SALT IS SMALL} (pause 0.5) @abbott It's a small thing. Nobody says no to ~salt~.
+b22 [hero act=stand e=closed] {thing salt x=680 y=900} (pause 1.4) Mr Stickman thought of all the evenings he had handed it over, and shut the ~door~.
+# s07 landing dusk clear hope | shut=1 | hero x=390 act=stand f=1 p=cup
+b23 [hero act=hold p=cup e=normal] {card NEXT FRIDAY, 6:00 PM} A week later, at six o'clock, Mr Stickman crossed the ~landing~. Eleven steps.
+b24 [hero act=hold p=cup e=happy] (sfx knock3_soft) {text size=56 y=600: KNOCK. KNOCK. KNOCK.} (pause 0.8) He had a cup in his hand. There was nothing ~in~ it.
+b25 [hero act=talk p=cup e=happy] (pause 0.6) @hero I've run out of ~salt~.
+b26 [hero act=hold p=cup e=happy] {bubble x=700 y=560: HOW MUCH DO YOU NEED?} (sfx door) (pause 1.8) @abbott How ~much~ do you need?

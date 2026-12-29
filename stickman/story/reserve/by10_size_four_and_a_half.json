@@ -1,0 +1,809 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "penhale": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "normal"
+      }
+     },
+     "card": "CLEAR BY MIDNIGHT",
+     "key": "away",
+     "text": "After fifty years, the shoe shop was closing. Mr Stickman was there to throw it away."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "penhale": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "penhale": "AGE 99"
+     },
+     "key": "keys",
+     "text": "Mrs Penhale was ninety-nine. She had come to hand over the keys."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "box"
+      }
+     },
+     "speaker": "hero",
+     "key": "stories",
+     "text": "Fifty years. You must have some stories."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "penhale": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "penhale",
+     "key": "shoes",
+     "text": "No. I sold shoes."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "penhale": {
+       "act": "walk",
+       "to": -200,
+       "expr": "sad"
+      },
+      "hero": {
+       "act": "stand"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "pause": 0.6,
+     "key": "taxi",
+     "text": "She looked at the shelves once, and went to wait for her taxi."
+    }
+   ],
+   "pics": "bare",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "shoes",
+     "x": 700.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "hold",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "TOMAS R.",
+        "SIZE 4 1/2"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "bin",
+     "text": "Under the till were the customer cards. A name. A size. He dropped a hundred in the bin."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "(OTHER SIDE)",
+        "FIRST DAY OF SCHOOL.",
+        "SCARED. TIED THEM TWICE."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.8,
+     "key": "twice",
+     "text": "One landed upside down. First day of school. Scared. Tied them twice."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SIZE 7, NARROW",
+        "JOB INTERVIEW. TOLD HIM HE LOOKED TALL."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "tall",
+     "text": "He turned over another. Job interview. Told him he looked tall."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SIZE 6",
+        "FOR THE FUNERAL. DID NOT CHARGE."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.9,
+     "key": "charge",
+     "text": "Size six. For the funeral. Did not charge."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "wide",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "4,112 CARDS"
+      }
+     ],
+     "key": "thousand",
+     "text": "There were more than four thousand."
+    }
+   ],
+   "cut": 1,
+   "pics": "bare",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "shoes",
+     "x": 700.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "penhale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide",
+       "prop": "paper"
+      }
+     },
+     "card": "TAXI: 2 MIN",
+     "speaker": "hero",
+     "key": "back",
+     "text": "Mrs Penhale! You wrote on the back!"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "penhale": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "penhale",
+     "key": "something",
+     "text": "Well, you have to say something to them. It takes a while to lace a shoe."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "paper"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "know",
+     "text": "Do they know?"
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "penhale": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "penhale",
+     "key": "feet",
+     "text": "Why would they remember me? They were looking at their feet."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "phone",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "NOT EMPTY BY MIDNIGHT =",
+        "NO PAY, NO NEXT JOB"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "full",
+     "text": "He had two hours, and a shop still full."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.0,
+     "key": "bin",
+     "text": "He took the cards back out of the bin."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "HELLO, IS THAT TOMAS?",
+        "SIZE 4 1/2?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "calling",
+     "text": "Then he started calling."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "10:15   10:40   11:20"
+      }
+     ],
+     "key": "dialling",
+     "text": "Most numbers were dead. Some people hung up. He kept dialling."
+    }
+   ],
+   "cut": 1,
+   "pics": "bare",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "shoes",
+     "x": 700.0,
+     "y": 1290.0
+    }
+   ],
+   "clock": 10
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "tom": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    },
+    "penhale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "tom": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "11:40 PM",
+     "labels": {
+      "tom": "AGE 58"
+     },
+     "sfx": [
+      "step"
+     ],
+     "key": "suit",
+     "text": "The taxi was late. The man who walked up to her was fifty-eight, and wore a very good suit."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "tom": {
+       "act": "talk",
+       "expr": "sad",
+       "prop": "paper"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SIZE 4 1/2",
+        "SCARED. TIED THEM TWICE."
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "tom",
+     "key": "twice",
+     "text": "You tied them twice."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "penhale": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.4,
+     "key": "shoes",
+     "text": "She didn't look at his face. She looked at his shoes."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "penhale": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "penhale",
+     "key": "now",
+     "text": "You're a ten now."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "tom": {
+       "act": "kneel",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "tom",
+     "key": "half",
+     "text": "Ten and a half."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s06",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "hero": {
+     "x": 600,
+     "act": "stand",
+     "face": -1,
+     "expr": "normal"
+    },
+    "penhale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "MIDNIGHT",
+     "sfx": [
+      "chime"
+     ],
+     "key": "empty",
+     "text": "At midnight the shop wasn't empty."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "happy"
+      },
+      "penhale": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "PAY: $0"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "open",
+     "text": "They'd like to know if you're open."
+    }
+   ],
+   "cut": 1,
+   "pics": "bare",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "shoes",
+     "x": 700.0,
+     "y": 1290.0
+    }
+   ],
+   "clock": 12
+  },
+  {
+   "id": "s07",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "tom": {
+     "x": 300,
+     "act": "hold",
+     "face": 1,
+     "prop": "paper",
+     "expr": "happy"
+    },
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "expr": "happy"
+    },
+    "penhale": {
+     "x": 820,
+     "act": "stand",
+     "face": -1,
+     "expr": "wide"
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "penhale": {
+       "act": "stand",
+       "expr": "wide"
+      },
+      "tom": {
+       "act": "hold",
+       "prop": "paper"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "OPEN",
+        "ONE MORE NIGHT"
+       ]
+      }
+     ],
+     "sfx": [
+      "door"
+     ],
+     "key": "queue",
+     "text": "Down the street, in the cold, was a queue. All of them were holding cards."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "penhale": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "OPEN",
+        "ONE MORE NIGHT"
+       ]
+      }
+     ],
+     "pause": 1.6,
+     "speaker": "penhale",
+     "key": "married",
+     "text": "Size nine. You were getting married."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "penhale": {
+   "name": "Mrs Penhale",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "topbun",
+   "hair": [
+    220,
+    216,
+    210
+   ],
+   "skin": [
+    196,
+    144,
+    106
+   ],
+   "cloth": [
+    150,
+    84,
+    60
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.95"
+  },
+  "tom": {
+   "name": "Tomas",
+   "acc": [
+    "tie"
+   ],
+   "style": "thin",
+   "hair": [
+    120,
+    112,
+    104
+   ],
+   "skin": [
+    226,
+    178,
+    140
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "BY-0010",
+ "title": "She Sold Shoes for 50 Years. She Remembered Every Foot.",
+ "design": "NIGHT",
+ "theme": "Work",
+ "ending_type": "reconciliation",
+ "premise": "Hired to empty a closed shoe shop by midnight, Mr Stickman finds fifty years of customer cards with something written on the back of every one, and has to decide whether they are rubbish.",
+ "hook_question": "What was she writing about her customers for fifty years?",
+ "final_image": "A lit shop window at night with a queue of people outside, each holding a small yellowed card.",
+ "synopsis": "Mrs Penhale is ninety-nine and her shop is closing. She says she only ever sold shoes. Mr Stickman has until midnight to throw everything out, and then he turns over the first card.",
+ "closing_question": "Who remembers something small about you?",
+ "hero_object": "the customer cards",
+ "inspired_by": [
+  "https://www.cp24.com/news/world/2026/07/02/at-104-a-baltimore-centenarian-shares-the-mindset-she-credits-for-a-joyful-life/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "work",
+  "kindness",
+  "small business",
+  "community",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b06",
+  "text": "50 YEARS OF|SECRET NOTES."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

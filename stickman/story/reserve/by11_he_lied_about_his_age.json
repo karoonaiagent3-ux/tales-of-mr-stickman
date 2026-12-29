@@ -1,0 +1,804 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "bram": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "bram": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "VOLUNTEER READER",
+        "AGE: 79"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "nine",
+     "text": "The form said he was seventy-nine."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 330,
+       "text": "LIMIT: 80"
+      }
+     ],
+     "key": "eighty",
+     "text": "The reading service for the blind took people up to eighty."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "paper"
+      }
+     },
+     "speaker": "hero",
+     "key": "born",
+     "text": "And what year were you born, Mr Bram?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "bram": {
+       "act": "think",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 600,
+       "text": "..."
+      }
+     ],
+     "pause": 1.6,
+     "speaker": "bram",
+     "key": "like",
+     "text": "What year would you like?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "FALSE FORM =",
+        "YOU SIGNED IT, YOU GO"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "job",
+     "text": "If the form was wrong, it was Mr Stickman who'd be out of a job."
+    }
+   ],
+   "clock": 10
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "bram": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "normal"
+      },
+      "bram": {
+       "act": "hold",
+       "prop": "medal"
+      }
+     },
+     "speaker": "hero",
+     "key": "medal",
+     "text": "That's a war medal."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "bram": {
+       "act": "hold",
+       "prop": "medal",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "ENLISTED",
+        "AGE: 18"
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "bram",
+     "key": "eighteen",
+     "text": "I told them I was eighteen."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "you",
+     "text": "And were you?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "bram": {
+       "act": "hold",
+       "prop": "medal",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "AGE: 18",
+        "REALLY: 15"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "bram",
+     "key": "tall",
+     "text": "I was tall."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 330,
+       "text": "15 + ... = ?"
+      }
+     ],
+     "key": "again",
+     "text": "Mr Stickman did the sum. He did it again."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "100?"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "hundred",
+     "text": "Mr Bram, are you a hundred?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "bram": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "bram",
+     "key": "Thursday",
+     "text": "Not until Thursday."
+    }
+   ],
+   "cut": 1,
+   "clock": 10
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "bram": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "AGE LIMIT",
+        "80"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "rule",
+     "text": "I can't. It's a rule."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "bram": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "bram",
+     "key": "too",
+     "text": "They said that last time too."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "to",
+     "text": "Why do you even want to?"
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "bram": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LEFT EYE: GONE",
+        "RIGHT EYE: PACKING"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "bram",
+     "key": "somebody",
+     "text": "One of my eyes has gone. The other one's packing. I'd like to use it on somebody."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "later",
+     "text": "Mr Stickman was thirty-four. There was a list on his fridge headed later."
+    }
+   ],
+   "cut": 1,
+   "clock": 11
+  },
+  {
+   "id": "s04",
+   "location": "hallway",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "odile": {
+     "x": 790,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "bram": {
+     "x": 250,
+     "act": "stand",
+     "face": 1,
+     "prop": "book"
+    },
+    "hero": {
+     "x": 530,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "ONE CHAPTER",
+     "y": 330.0,
+     "speaker": "hero",
+     "key": "test",
+     "text": "One chapter. As a test. Then you go home."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "bram": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "normal"
+      },
+      "odile": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 330,
+       "text": "ODILE, 26. BLIND SINCE MAY."
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "month",
+     "text": "Odile hadn't spoken to anyone in the building for a month."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "bram": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 420,
+       "y": 700,
+       "text": "ARRR."
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "bram",
+     "key": "pirate",
+     "text": "\"You'll never take this ship,\" said the pirate."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "odile": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "odile",
+     "key": "pirate",
+     "text": "Is that supposed to be a pirate?"
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "bram": {
+       "act": "stand",
+       "expr": "wide",
+       "prop": "book"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "bram",
+     "key": "only",
+     "text": "It's my only voice."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "odile": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 70,
+       "y": 600,
+       "hot": true,
+       "text": "HA!"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.8,
+     "speaker": "odile",
+     "key": "parrot",
+     "text": "Do the parrot."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "bram": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "hold",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "AGE: 79",
+        "CHECKED BY: ______"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.0,
+     "key": "form",
+     "text": "That left the box on the form."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "AGE: ( COFFEE )",
+        "CHECKED BY: MR STICKMAN"
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 0.9,
+     "key": "Hard",
+     "text": "He put his coffee down on it. Hard. Then he signed."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "bram": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "bram",
+     "key": "you",
+     "text": "What do I owe you?"
+    }
+   ],
+   "cut": 1,
+   "clock": 5
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LATER:",
+        "PIANO LESSONS (TOO OLD?)"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "fridge",
+     "text": "At home, he took the list off the fridge."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "BEGINNERS' PIANO",
+        "AGE: 7"
+       ]
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 1.8,
+     "key": "seven",
+     "text": "The class was for children under ten. He thought about it. He wrote down seven."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "bram": {
+   "name": "Mr Bram",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "thin",
+   "hair": [
+    220,
+    220,
+    222
+   ],
+   "skin": [
+    224,
+    176,
+    138
+   ],
+   "cloth": [
+    70,
+    96,
+    80
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.95"
+  },
+  "odile": {
+   "name": "Odile",
+   "acc": [
+    "glasses"
+   ],
+   "style": "ponytail",
+   "hair": [
+    70,
+    46,
+    36
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "voice": "af_nicole"
+  }
+ },
+ "episode_id": "BY-0011",
+ "title": "He Lied About His Age. Twice. Eighty Years Apart.",
+ "design": "RETRO",
+ "theme": "Personal growth",
+ "ending_type": "second chance",
+ "premise": "Volunteer coordinator Mr Stickman has to check the age of a man who claims to be seventy-nine, and discovers he has told this kind of lie once before, in the other direction.",
+ "hook_question": "Why would a man lie about his age twice?",
+ "final_image": "Mr Stickman at his fridge, filling in a form for a children's piano class with his age as seven.",
+ "synopsis": "The reading service for the blind takes volunteers up to eighty. Mr Bram says he is seventy-nine. His handwriting, his shoes and his war medal all say something else. Mr Stickman only has to tick one box.",
+ "closing_question": "What have you told yourself you are too old, or too young, to start?",
+ "hero_object": "the application form",
+ "inspired_by": [
+  "https://startsat60.com/media/news/we-asked-two-100-year-olds-their-secrets-to-ageing-well"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "volunteering",
+  "never too late",
+  "funny",
+  "courage",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b04",
+  "text": "AGE 79?|LOOK AGAIN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

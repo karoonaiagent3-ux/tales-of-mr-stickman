@@ -1,0 +1,664 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "judge": {
+     "x": 860,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "ari": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "card": "NATIONAL FINAL",
+     "key": "up",
+     "text": "The national chess final. Before the first move, Ari stood up."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "ari": {
+       "x": 540,
+       "to": -80
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "hall",
+     "text": "The boy everyone called a genius walked straight out of the hall."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "judge": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "y": 420,
+       "hot": true,
+       "text": "10:00"
+      }
+     ],
+     "speaker": "judge",
+     "key": "forfeits",
+     "text": "Ten minutes. Then he forfeits."
+    },
+    {
+     "id": "b04",
+     "pause": 0.8,
+     "key": "lots",
+     "text": "Only one person knew where Ari had gone, and why. The big brother who had spent ten years in parking lots."
+    }
+   ],
+   "when": "now",
+   "mic": 0,
+   "cones": [
+    {
+     "color": "red",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "ari": {
+     "x": 420,
+     "act": "sit_floor",
+     "face": 1,
+     "scale": 1.0
+    },
+    "mom": {
+     "x": 760,
+     "act": "cheer",
+     "face": -1
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "key": "chess",
+     "text": "Ten years earlier, six-year-old Ari beat Grandpa at chess."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "mom": {
+       "act": "cheer",
+       "expr": "happy"
+      }
+     },
+     "speaker": "mom",
+     "key": "genius",
+     "text": "He's a genius!"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "hero": "AGE 19"
+     },
+     "key": "ten",
+     "text": "Mr Stickman was nineteen. He had lost to Grandpa every Sunday since he was ten."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "key": "tournament",
+     "text": "He had a licence and a car. So he drove Ari to every tournament."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "mom": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "mom",
+     "key": "compete",
+     "text": "Ari is lucky to have a big brother who doesn't compete."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "key": "to",
+     "text": "He smiled. He didn't say he wanted to."
+    }
+   ],
+   "when": "past",
+   "card": "TEN YEARS EARLIER"
+  },
+  {
+   "id": "s03",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "prop": "notebook"
+      }
+     },
+     "card": "PARKING LOTS: 300",
+     "key": "move",
+     "text": "In the parking lots, he studied Ari's games. Openings. Endgames. Mistakes, move by move."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "GAME 112",
+        "MOVE 23: KNIGHT, NOT BISHOP"
+       ]
+      }
+     ],
+     "key": "beside",
+     "text": "When Ari lost, a page slid under his door. One move circled. A better one beside it."
+    }
+   ],
+   "when": "past",
+   "seed": 51
+  },
+  {
+   "id": "s04",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "ari": {
+     "x": 540,
+     "act": "hug_knees",
+     "face": 1,
+     "expr": "sad"
+    },
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "to": 380,
+       "move": "run"
+      }
+     },
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "be",
+     "text": "He found Ari on the bench behind the hall. Exactly where he knew he'd be."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "notes",
+     "text": "Everyone thinks I see the whole board. I don't. I see your notes."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "ari": {
+       "act": "cry",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "y": 420,
+       "hot": true,
+       "text": "41 NOTEBOOKS"
+      }
+     ],
+     "speaker": "ari",
+     "key": "reader",
+     "text": "Every hard game for six years, I played your notebooks. I'm not a genius. I'm a really good reader."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "notes",
+     "text": "This guy plays an opening we've never seen. There are no notes."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "heartbeat"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "NOTEBOOK 42",
+        "TONIGHT'S OPPONENT",
+        "HIS OPENING, MOVE BY MOVE"
+       ]
+      }
+     ],
+     "key": "bag",
+     "text": "There were. He had watched the semifinal from the car. Notebook forty-two was in his bag."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s05",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": 660,
+     "act": "sit_floor",
+     "face": -1
+    },
+    "hero": {
+     "x": 400,
+     "act": "sit_floor",
+     "face": 1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "key": "inside",
+     "text": "One page, and Ari would walk back in and probably win. Another trophy with his handwriting inside."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "labels": {
+      "hero": "HIS ONLY WIN"
+     },
+     "key": "have",
+     "text": "The closest thing to a national title he would ever have."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "ari": {
+       "act": "reach",
+       "expr": "sad"
+      }
+     },
+     "speaker": "ari",
+     "key": "moves",
+     "text": "Please. Just the first ten moves."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "bag",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "shut",
+     "text": "He put the notebook in the bag, and zipped it shut."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "you is",
+     "text": "You learned every line faster than I ever could. That part was always you. Go find out what else is."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "ari": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "speaker": "ari",
+     "text": "And if I lose?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "yours",
+     "text": "Then it's the first game that was all yours."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s06",
+   "location": "stage",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "ari": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    },
+    "judge": {
+     "x": 860,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "ari": {
+       "to": 480
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "card": "0:43 LEFT",
+     "key": "spare",
+     "text": "Ari sat down with forty-three seconds to spare."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "ari": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "card": "MOVE 31",
+     "key": "clapped",
+     "text": "He lost in thirty-one moves. Nobody stood up. Nobody clapped."
+    }
+   ],
+   "when": "now",
+   "mic": 0
+  },
+  {
+   "id": "s07",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "pen"
+    },
+    "ari": {
+     "x": 640,
+     "act": "stand",
+     "face": -1,
+     "scale": 1.2,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b27",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ari",
+     "key": "mine",
+     "text": "Thirty-one moves. Bad ones. Every single one of them was mine."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "ari": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "CITY OPEN - ADULTS WELCOME",
+        "NAME: ____________"
+       ]
+      }
+     ],
+     "key": "pen",
+     "text": "In the parking lot, Ari held out a flyer and a pen."
+    },
+    {
+     "id": "b29",
+     "actors": {
+      "ari": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "ari",
+     "key": "snacks",
+     "text": "Your turn. I'll carry the snacks."
+    },
+    {
+     "id": "b30",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.5,
+     "key": "time",
+     "text": "Mr Stickman looked at the empty line for a long time."
+    }
+   ],
+   "when": "now",
+   "seed": 52
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "ari": {
+   "name": "Ari",
+   "acc": [
+    "hair",
+    "glasses"
+   ],
+   "hair": [
+    40,
+    30,
+    30
+   ],
+   "s": "1.2",
+   "voice": "am_puck"
+  },
+  "mom": {
+   "name": "Mom",
+   "acc": [
+    "ponytail"
+   ],
+   "tint": [
+    255,
+    200,
+    170
+   ],
+   "voice": "af_sarah"
+  },
+  "judge": {
+   "name": "Arbiter",
+   "acc": [
+    "tie"
+   ],
+   "tint": [
+    200,
+    200,
+    220
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "TMS-0009",
+ "title": "His Little Brother Was a Chess Prodigy. He Was Just the Driver.",
+ "design": "RETRO",
+ "theme": "Discipline vs Talent",
+ "ending_type": "reversal",
+ "premise": "For ten years Mr Stickman drove his genius little brother to chess tournaments and filled notebooks in parking lots. At the national final, his brother walks out, and Mr Stickman has the one notebook that could win it.",
+ "hook_question": "Why would a prodigy walk out of the biggest game of his life?",
+ "final_image": "A parking lot at night: Ari holding out an entry form for the City Open, Mr Stickman holding the pen over the empty name line.",
+ "synopsis": "Everyone called Ari a genius from the age of six. Mr Stickman was the big brother who drove the car and quietly studied the games in the parking lot. At the national final Ari confesses where his genius came from, and Mr Stickman has to decide whether to hand him one more page.",
+ "closing_question": "Should he have handed Ari the notebook and let him win the final?",
+ "hero_object": "the notebooks",
+ "tags": [
+  "stickman",
+  "animated story",
+  "discipline vs talent",
+  "chess",
+  "brothers",
+  "family",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b21",
+  "text": "THE WIN WAS|IN HIS BAG"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

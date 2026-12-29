@@ -1,0 +1,47 @@
+@ep TMS-0018 | He Missed His Best Friend's Wedding. 10 Years Later, a Ticket Arrived. | SPOT | Friendship | second chance
+premise: Ten years after a fight over money kept him away from his best friend's wedding, Mr Stickman receives a one-way train ticket to their hometown with no note, and has to decide what he is willing to give up to use it.
+hook: Why would his old friend send a ticket now, after ten years of silence?
+final: Two men on a hilltop at dusk, a sandwich cut in half between them and a punched one-way ticket held down by a stone.
+synopsis: Mr Stickman and Ben shared one sandwich on a hill every Friday for twenty years, until Ben asked to borrow money the week of his wedding and Mr Stickman said no and stayed home. Ten years later a one-way ticket arrives. Mr Stickman still has the IOU Ben wrote him. On the hill, he has to choose between being right and being there.
+closing: He was right about the money, and it cost him ten years. Was he still right?
+object: the one-way train ticket
+tags: stickman, animated story, friendship, second chance, apology, money, short film
+thumb: b02 | NO NOTE.|JUST A TICKET.
+cast hero: Mr Stickman; acc=scarf; voice=am_michael
+cast ben: Ben; acc=cap,glasses; cap=46,140,90; tint=255,210,170; voice=am_eric
+# s01 apartment night clear tense | when=now | hero x=540 act=sit_chair f=1 p=ticket
+b01 [hero act=hold e=wide] (sfx paper) Midnight. The envelope had no return address. Inside was a train ~ticket~.
+b02 [hero act=hold e=wide] {note x=540 y=760 hot=1: SAT 9:40 / TO HILLBROOK / ONE WAY} One way. Saturday. To Hillbrook, the town where he grew ~up~.
+b03 [hero act=think e=sad] No note. There didn't need to be. Only Ben would send him a ticket ~there~. And they hadn't spoken in ten ~years~.
+b04 (pause 0.8) The answer to why started on a hill, with one ~sandwich~.
+# s02 hilltop dusk clear warm | when=past card=TWENTY_YEARS_EARLIER | hero x=380 act=sit_floor f=1; ben x=680 act=sit_floor f=-1 p=bag
+b05 [ben act=hold e=happy] Every Friday, two boys climbed the hill above Hillbrook with one sandwich between ~them~.
+b06 [ben act=talk e=happy] @ben When we're rich, we'll each get our own ~sandwich~.
+b07 [hero act=cheer e=happy] {card FRIDAYS ON THE HILL: 20 YEARS|bar=0.7} They never got rich. They always split the ~sandwich~.
+# s03 cafe night clear tense | when=past card=TEN_YEARS_EARLIER | hero x=380 act=sit_chair f=1; ben x=700 act=sit_chair f=-1 p=paper
+b08 [ben act=hold e=sad] {note x=540 y=760 hot=1: I.O.U. 2,000 / - BEN} A week before Ben's wedding, he asked to borrow money. ~Again~.
+b09 [hero act=talk e=angry] @hero You already owe me two thousand. When does this ~stop~?
+b10 [ben x=700 to=1150] (sfx door) Ben left. Mr Stickman kept the IOU. He did not go to the ~wedding~.
+# s04 apartment day clear sad | when=now | hero x=540 act=stand f=1 p=paper
+b11 [hero act=hold e=sad] {note x=540 y=760 hot=0: I.O.U. 2,000 / - BEN} The IOU was still in his desk drawer. Ten years ~yellow~.
+b12 [hero act=think e=sad] He had been right about the money. Being right turned out to be very lonely ~company~.
+# s05 station day clear tense | when=now train=1 | hero x=-60 act=stand f=1 p=ticket
+b13 [hero to=540] (sfx train) {card SATURDAY 9:38} Saturday. He stood on the platform, telling himself he could still go ~home~.
+b14 [hero act=hold e=normal] (sfx whoosh) {text size=80 y=320 hot: PUNCHED} The guard punched his ticket. He got ~on~.
+# s06 street day clear neutral | when=now seed=18 | hero x=-60 act=stand f=1 p=bag
+b15 [hero to=540] {text size=80 y=320: HILLBROOK BAKERY} Hillbrook hadn't changed. The bakery was still there. He bought one sandwich, and walked up the ~hill~.
+# s07 hilltop day clear tense | when=now | ben x=700 act=sit_floor f=-1; hero x=-60 act=stand f=1 p=paper
+b16 [hero to=380] Ben was sitting exactly where they used to sit. He stood up. Neither of them ~spoke~.
+b17 [hero act=talk e=sad] @hero I should have come to your wedding. I should have called. Ten times a year, for ten years, I nearly ~did~.
+b18 [ben act=talk e=angry] @ben You didn't even send a card when Lily was ~born~.
+b19 [hero act=slump e=sad] (pause 1.0) He let that land. He had earned ~it~.
+b20 [hero act=hold e=normal] {note x=540 y=760 hot=1: I.O.U. 2,000 / - BEN} He took out the IOU. Ben went stiff. He thought it was a ~bill~.
+b21 [hero act=hold e=closed] (sfx paper) (fx shake) {text size=96 y=320 hot: DEBT: 0} Mr Stickman tore it in half. Then in half ~again~.
+b22 [ben act=stand e=wide] (pause 1.0) @ben That's two thousand ~pounds~.
+b23 [hero act=talk e=normal] @hero I know. Why the ticket, Ben? Why ~now~?
+b24 [ben act=talk e=sad] {bubble x=700 y=420: WHO USED TO SHARE SANDWICHES?} @ben Lily asked who used to share sandwiches with me. And I didn't want to answer in the ~past tense~.
+# s08 hilltop dusk clear warm | when=now rays=760,900 | hero x=380 act=sit_floor f=1 p=bag; ben x=680 act=sit_floor f=-1
+b25 [hero act=hold e=happy] {note x=540 y=860 hot=1: SAT 9:40 / TO HILLBROOK / ONE WAY / punched} He set the ticket under a stone and took out the ~sandwich~.
+b26 [ben act=talk e=happy] @ben We said when we were rich, we'd each get our ~own~.
+b27 [hero act=talk e=happy] @hero I'm two thousand pounds poorer than this ~morning~.
+b28 [ben act=cheer e=happy; hero act=sit_floor e=happy] (sfx pop) Ben laughed, for the first time in ten years. Mr Stickman cut the sandwich in ~half~.

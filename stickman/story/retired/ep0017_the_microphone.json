@@ -1,0 +1,648 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "rosa": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    },
+    "hero": {
+     "x": 380,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "rosa": {
+       "to": 700,
+       "face": -1,
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "GRADUATION",
+        "PARENT SPEAKER:",
+        "MR STICKMAN"
+       ]
+      }
+     ],
+     "key": "letter",
+     "text": "Rosa came home waving a letter."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "rosa": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "rosa",
+     "key": "yes",
+     "text": "One parent gives a speech at graduation. I nominated you. They said yes."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "card": "SPEECHES DECLINED: 27",
+     "key": "fork years",
+     "text": "Mr Stickman dropped his fork. He had said no to every microphone for twenty-six years."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "speeches",
+     "text": "Rosa. You know I don't do speeches."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "rosa": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "rosa",
+     "key": "Once",
+     "text": "I know. Once. For me."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "key": "again",
+     "text": "He said yes. Then he lay awake, twelve years old again."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "stage",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "young": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    },
+    "teacher": {
+     "x": 920,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "young": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 0,
+       "lines": [
+        "MY SPEECH",
+        "ABOUT RECYCLING"
+       ]
+      }
+     ],
+     "key": "back",
+     "text": "A school assembly. A speech about recycling. He looked up. Four hundred faces looked back."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "young": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 1.5,
+     "card": "41 SECONDS",
+     "key": "head",
+     "text": "And every word left his head."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "teacher": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "teacher",
+     "key": "dear",
+     "text": "Take your time, dear."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "young": {
+       "act": "hug_knees",
+       "expr": "sad"
+      }
+     },
+     "key": "word",
+     "text": "Someone laughed. Then everyone did. He walked off without saying a word."
+    }
+   ],
+   "when": "past",
+   "card": "AGE 12",
+   "cones": [
+    {
+     "color": "white",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "bedroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "Hard work.",
+        "Bright futures.",
+        "Dream big."
+       ]
+      }
+     ],
+     "key": "futures",
+     "text": "He wrote the safest speech in the world. Hard work and bright futures."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "key": "day",
+     "text": "Back in March, at two in the morning, he had written a different one. Nobody had asked. Nine drafts. He deleted the file the next day."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "ding"
+     ],
+     "card": "3:00 AM",
+     "key": "room",
+     "text": "Now he practiced the safe one at the bathroom mirror. In the car. To the cat. The cat left the room."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s04",
+   "location": "stage",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    },
+    "rosa": {
+     "x": 900,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "key": "cliff",
+     "text": "Graduation. They called his name. He walked to the microphone like it was the edge of a cliff."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "Hard work.",
+        "Bright futures."
+       ]
+      }
+     ],
+     "key": "futures",
+     "text": "He looked down at the paper. Hard work and bright futures."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 1.5,
+     "key": "back head",
+     "text": "He looked up. Five hundred faces looked back. And every word left his head."
+    },
+    {
+     "id": "b17",
+     "pause": 1.2,
+     "card": "10 SECONDS",
+     "bar": 0.3,
+     "key": "coughed",
+     "text": "Ten seconds. Twenty. Someone coughed."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "rosa": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "key": "Go on",
+     "text": "Then he saw Rosa in the third row. She wasn't embarrassed. She was nodding. Slowly. Go on."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "stage",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 84,
+       "y": 320,
+       "hot": true,
+       "text": "CRUMPLE"
+      }
+     ],
+     "key": "floor",
+     "text": "He crumpled the speech, and let it fall to the floor."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "promise",
+     "text": "Twenty-six years ago, I stood on a stage like this and forgot every word. So I made a promise. Never again."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "quiet",
+     "text": "I kept it. I let other people speak for me. I called it being quiet."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 540,
+       "y": 420,
+       "text": "YOU WILL FAIL IN FRONT OF PEOPLE."
+      }
+     ],
+     "speaker": "hero",
+     "key": "don't",
+     "text": "You will fail in front of people. You'll want to make a promise like mine. Please don't."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "sfx": [
+      "applause"
+     ],
+     "card": "90 SECONDS",
+     "key": "paper",
+     "text": "Ninety seconds. Not one line came from the paper."
+    }
+   ],
+   "when": "now",
+   "cones": [
+    {
+     "color": "gold",
+     "x": 540
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "stage",
+   "time": "day",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": 1
+    },
+    "rosa": {
+     "x": 860,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "rosa": {
+       "act": "hug",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "hug"
+      }
+     },
+     "key": "loose speech",
+     "text": "At the bottom of the stairs, Rosa hugged him so hard his tie came loose. She was holding the crumpled speech."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "rosa": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "speaker": "rosa",
+     "key": "futures",
+     "text": "Better than hard work and bright futures."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "speech",
+     "text": "You read my speech?"
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "rosa": {
+       "act": "hold",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 760,
+       "hot": 1,
+       "lines": [
+        "DRAFT 9",
+        "For Rosa, if I ever had the nerve"
+       ]
+      }
+     ],
+     "speaker": "rosa",
+     "key": "you",
+     "text": "Not that one. All nine drafts. You left them on the printer, Dad. That's why I nominated you."
+    }
+   ],
+   "when": "now",
+   "rays_at": [
+    760,
+    900
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf",
+    "tie"
+   ],
+   "voice": "am_michael"
+  },
+  "rosa": {
+   "name": "Rosa",
+   "acc": [
+    "ponytail",
+    "cap"
+   ],
+   "hair": [
+    60,
+    40,
+    30
+   ],
+   "cap": [
+    30,
+    30,
+    30
+   ],
+   "voice": "af_bella"
+  },
+  "young": {
+   "name": "Young Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "scale": "1.0",
+   "voice": "am_puck"
+  },
+  "teacher": {
+   "name": "Mrs Pell",
+   "acc": [
+    "glasses",
+    "bow"
+   ],
+   "tint": [
+    220,
+    200,
+    240
+   ],
+   "voice": "af_sarah"
+  }
+ },
+ "episode_id": "TMS-0017",
+ "title": "He Froze on Stage at 12. At 38, His Daughter Asked Him to Speak.",
+ "design": "NIGHT",
+ "theme": "Personal growth",
+ "ending_type": "reversal",
+ "premise": "A man who froze during a school speech and has turned down every microphone since is nominated by his daughter to give the parent speech at her graduation, and the speech he finally gives is not the one he prepared.",
+ "hook_question": "Why would a daughter sign up a father who hasn't spoken in public since he was twelve?",
+ "final_image": "A crumpled speech in Rosa's hand at the foot of the stage stairs, the microphone stand empty behind them.",
+ "synopsis": "At twelve, Mr Stickman forgot every word of a school speech in front of four hundred people, and has said no to every microphone since. Then his daughter Rosa nominates him to speak at her graduation. He writes the safest speech he can, freezes again on the day, and has to choose what to say without it.",
+ "closing_question": "Ninety seconds, no notes, five hundred graduates. What would you tell them?",
+ "hero_object": "the speech on paper",
+ "tags": [
+  "stickman",
+  "animated story",
+  "personal growth",
+  "stage fright",
+  "father and daughter",
+  "courage",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b19",
+  "text": "HE FROZE AT 12.|NOW IT'S HIS TURN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

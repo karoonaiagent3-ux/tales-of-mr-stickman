@@ -1,0 +1,579 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "box"
+    },
+    "dad": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "key": "things",
+     "text": "Mr Stickman walked into his father's office at the bank carrying a box of his things."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "bread",
+     "text": "I quit, Dad. I'm opening a café. Real coffee. Fresh bread."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "dad": {
+       "act": "talk"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 420,
+       "hot": true,
+       "text": "9 OUT OF 10 FAIL"
+      }
+     ],
+     "speaker": "dad",
+     "key": "pension",
+     "text": "Nine out of ten restaurants fail. You know who doesn't fail? Banks. You have a pension."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "dad": {
+       "act": "point"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "dad",
+     "key": "it",
+     "text": "This is a mistake. And I won't be there to watch it."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s02",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "hero": {
+     "x": 380,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    },
+    "cust": {
+     "x": 760,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "cheer"
+      }
+     },
+     "card": "OPENING DAY",
+     "key": "noon",
+     "text": "The café was called Second Cup. The bread sold out by noon."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "cust": {
+       "act": "talk"
+      }
+     },
+     "speaker": "cust",
+     "key": "tomorrow",
+     "text": "Best croissant on this street. I'm Ana, from the flower shop. I'll be back tomorrow."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "cust": {
+       "act": "wave"
+      }
+     },
+     "key": "yet",
+     "text": "She came every morning at eight. Same order. Always the best yet."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "DAD",
+        "NO NEW MESSAGES"
+       ]
+      }
+     ],
+     "key": "had",
+     "text": "Every night, he checked his phone, in case his father had called. He never had."
+    }
+   ],
+   "when": "now",
+   "sign": "SECOND CUP"
+  },
+  {
+   "id": "s03",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": -60,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "to": 540
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "card": "DAY 30",
+     "key": "price",
+     "text": "On day thirty, a chain opened across the street. Worse coffee. Half the price."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "card": "DAY 80",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "lines": [
+        "RE: YOUR LOAN",
+        "UNFORTUNATELY..."
+       ]
+      }
+     ],
+     "key": "times",
+     "text": "On day eighty, his father's bank sent a letter about his loan. It said unfortunately five times."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "prop": "letter"
+      }
+     },
+     "key": "worse",
+     "text": "It was signed by someone he had never met. Somehow that made it worse."
+    }
+   ],
+   "when": "now"
+  },
+  {
+   "id": "s04",
+   "location": "cafe",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    },
+    "dad": {
+     "x": 1150,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "hold"
+      }
+     },
+     "card": "DAY 90",
+     "key": "himself",
+     "text": "Day ninety. He turned the sign around and made one last espresso, for himself."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "dad": {
+       "to": 780
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "pause": 1.0,
+     "key": "come",
+     "text": "The bell rang. In the doorway, dripping, stood the one man who had promised not to come."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "ahead",
+     "text": "If you came to say I told you so, go ahead."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "dad": {
+       "act": "think"
+      }
+     },
+     "pause": 1.0,
+     "key": "chairs",
+     "text": "His father looked around. The hand-painted menu. The mismatched chairs."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "dad": {
+       "act": "talk"
+      }
+     },
+     "speaker": "dad",
+     "key": "good",
+     "text": "I came eleven times. I never came in. I was afraid if I tasted it, I'd have to admit it was good."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "dad": {
+       "act": "talk"
+      }
+     },
+     "labels": {
+      "cust": "ANA"
+     },
+     "speaker": "dad",
+     "key": "week was",
+     "text": "Ana from the flower shop told me about the croissant every week. She never knew who I was."
+    }
+   ],
+   "when": "now",
+   "sign": "CLOSED"
+  },
+  {
+   "id": "s05",
+   "location": "cafe",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 420,
+     "act": "sit_chair",
+     "face": 1,
+     "prop": "cup"
+    },
+    "dad": {
+     "x": 700,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "hold"
+      },
+      "dad": {
+       "act": "hold"
+      }
+     },
+     "key": "little",
+     "text": "Mr Stickman made two cups. His hands shook a little."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "Dad",
+     "text": "It still failed, Dad."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "dad": {
+       "act": "talk"
+      }
+     },
+     "speaker": "dad",
+     "key": "difference",
+     "text": "The café failed. You didn't. I've worked at a bank for forty years. I know the difference."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "dad": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "hot": 0,
+       "lines": [
+        "BAKERY"
+       ]
+      }
+     ],
+     "key": "Bakery",
+     "text": "His father put an old envelope on the counter. On it, in his handwriting, one word. Bakery."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "dad": {
+       "act": "talk",
+       "prop": "letter"
+      }
+     },
+     "speaker": "dad",
+     "key": "loan",
+     "text": "At twenty-five, I wanted one. My father said it was a mistake. It's been in a drawer forty years. It covers your loan."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "pause": 1.4,
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 700,
+       "text": "DAY 91?"
+      }
+     ],
+     "key": "season",
+     "text": "Enough to open tomorrow. Enough for a second season."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "push",
+       "prop": "cup"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "key": "counter",
+     "text": "He slid the envelope back across the counter."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "bakery",
+     "text": "This was never for my café. It's for your bakery."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "dad": {
+       "act": "talk"
+      }
+     },
+     "speaker": "dad",
+     "key": "old",
+     "text": "I'm sixty-five years old."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "talk"
+      }
+     },
+     "speaker": "hero",
+     "key": "sixty-five",
+     "text": "Nine out of ten fail, Dad. Nobody said anything about sixty-five."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "dad": {
+       "act": "hold",
+       "prop": "letter"
+      }
+     },
+     "pause": 1.6,
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 420,
+       "hot": 0,
+       "lines": [
+        "BAKERY"
+       ]
+      }
+     ],
+     "key": "back",
+     "text": "His father looked at the envelope for a long time. He didn't slide it back."
+    }
+   ],
+   "when": "now",
+   "sign": "CLOSED"
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "voice": "am_michael"
+  },
+  "dad": {
+   "name": "Dad",
+   "acc": [
+    "glasses",
+    "cap"
+   ],
+   "cap": [
+    90,
+    90,
+    90
+   ],
+   "tint": [
+    220,
+    220,
+    220
+   ],
+   "voice": "am_onyx"
+  },
+  "cust": {
+   "name": "Ana",
+   "acc": [
+    "ponytail"
+   ],
+   "hair": [
+    150,
+    60,
+    40
+   ],
+   "tint": [
+    255,
+    210,
+    170
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "TMS-0014",
+ "title": "His Café Closed in 90 Days. His Father Showed Up Anyway.",
+ "design": "NIGHT",
+ "theme": "Setbacks",
+ "ending_type": "reconciliation",
+ "premise": "Mr Stickman quits the bank against his father's wishes to open a café, and on the night it closes, the father who swore he'd never come walks in with an old envelope marked BAKERY.",
+ "hook_question": "Will the father who called the café a mistake ever walk through its door?",
+ "final_image": "Two cups on the counter under a CLOSED sign, and his father holding an old envelope marked BAKERY.",
+ "synopsis": "Mr Stickman's father wanted him to stay at the bank. Ninety days after opening his café, the numbers say it's over, and the only customer on the last night is the one man who promised not to come. He has been there more than his son knows, and he brings the money he saved for his own dream forty years ago.",
+ "closing_question": "He turned down his father's money and let the café close. Was that pride, or the right call?",
+ "hero_object": "the Second Cup coffee cup",
+ "tags": [
+  "stickman",
+  "animated story",
+  "setbacks",
+  "father and son",
+  "small business",
+  "failure",
+  "dreams",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b21",
+  "text": "HIS DAD'S OLD ENVELOPE.|ONE WORD ON IT."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}
