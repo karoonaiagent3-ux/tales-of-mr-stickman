@@ -124,7 +124,7 @@ def run_qc(pkg_dir, history, settings):
     c["video"] = f"{v['codec_name']} {v['width']}x{v['height']} {fps:.2f}fps {v.get('pix_fmt')}"
     c["audio"] = f"{a['codec_name']} {a.get('sample_rate')}Hz {a.get('channels')}ch" if a else None
     if not (vs["min_seconds"] <= dur <= vs["max_seconds"]):
-        res["fail"].append(f"runtime {dur:.1f}s not within 2:00-2:59")
+        res["fail"].append(f"runtime {dur:.1f}s not within {vs['min_seconds']}-{vs['max_seconds']}s")
     if v["codec_name"] != "h264" or v["width"] != 1080 or v["height"] != 1920 or abs(fps - 30) > 0.01:
         res["fail"].append("video format must be H.264 1080x1920 30fps")
     if not a or a["codec_name"] != "aac":

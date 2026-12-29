@@ -108,7 +108,7 @@ def parse(text):
                                 it = {"kind": "thing", "name": nm}
                                 nums = [q for q in xs if NUM.match(q)]
                                 it.update(zip(("x", "y", "s"), (float(q) for q in nums)))
-                                it.update({q: True for q in xs if not NUM.match(q)})
+                                it.update(_kv([q for q in xs if not NUM.match(q)]))
                                 sc.setdefault("things", []).append(it)
                         elif k == "train":
                             sc["train"] = v not in ("0", "false")

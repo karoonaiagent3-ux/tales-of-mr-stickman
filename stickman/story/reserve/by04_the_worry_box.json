@@ -1,0 +1,808 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "to": 760,
+       "act": "walk",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "card": "3:07 AM",
+     "sfx": [
+      "step"
+     ],
+     "key": "down",
+     "text": "At seven minutes past three, Mr Stickman was still walking up and down."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "face": -1,
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "BANK HEARING",
+        "TOMORROW, 9:00"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "shop",
+     "text": "In the morning, the bank would decide whether he got to keep his shop."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "WHAT IF?  WHAT IF?  WHAT IF?"
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "tonight",
+     "text": "He'd already lost it eleven times tonight."
+    }
+   ],
+   "clock": 3
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    },
+    "doyle": {
+     "x": 300,
+     "act": "hold",
+     "face": 1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b04",
+     "actors": {
+      "doyle": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "normal"
+      },
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "knock3_soft"
+     ],
+     "speaker": "doyle",
+     "key": "feet",
+     "text": "I live under your feet, you know."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "doyle": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "doyle": "AGE 91"
+     },
+     "key": "shoebox",
+     "text": "Mrs Doyle, his landlady, was ninety-one. She had come up in her slippers, and she had brought a shoebox."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "doyle": {
+       "act": "talk",
+       "prop": "box",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "WORRIES",
+        "1956 TO NOW"
+       ]
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "doyle",
+     "key": "happened",
+     "text": "Every one I ever had. I write it down, and later I write what happened."
+    }
+   ],
+   "cut": 1,
+   "clock": 3
+  },
+  {
+   "id": "s03",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 820,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "doyle": {
+     "x": 270,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "1958",
+        "THE ROOF WILL GO",
+        "IT DIDN'T"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "didn't",
+     "text": "Nineteen fifty-eight. The roof will go. It didn't."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "doyle": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "1963",
+        "EVERYONE WILL HATE THE HAT",
+        "THEY DID"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.7,
+     "key": "did",
+     "text": "Nineteen sixty-three. Everybody will hate the hat. They did."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "1971",
+        "THE LUMP",
+        "NOTHING"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "was",
+     "text": "There were hundreds of them. Didn't. Didn't. Nothing. Didn't. Can't remember what this one was."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "true",
+     "text": "So none of it ever came true?"
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "doyle": {
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 64,
+       "y": 640,
+       "text": "ABOUT 1 IN 10"
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "doyle",
+     "key": "shops",
+     "text": "Oh, some did. I was usually at the shops."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "shoebox",
+     "x": 460.0,
+     "y": 1162.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 610.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 820,
+     "act": "sit_chair",
+     "face": -1,
+     "expr": "normal"
+    },
+    "doyle": {
+     "x": 270,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "MARCH 1984",
+        "THE GAS BILL"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "bill",
+     "text": "Then he found March, nineteen eighty-four. The gas bill."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "doyle": {
+       "expr": "closed"
+      }
+     },
+     "pause": 1.2,
+     "speaker": "doyle",
+     "key": "died",
+     "text": "That was the week Tom died."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "MARCH 1984",
+        "THE GAS BILL"
+       ]
+      }
+     ],
+     "pause": 0.9,
+     "key": "box",
+     "text": "He looked through the whole month. He looked twice. Tom wasn't in the box."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "doyle": {
+       "expr": "sad"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "doyle",
+     "key": "counting",
+     "text": "He asked me to come and look at the moon. I said, not now, I'm counting."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "£14.20"
+      }
+     ],
+     "pause": 1.3,
+     "speaker": "doyle",
+     "key": "twenty",
+     "text": "Fourteen pounds twenty."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "shoebox",
+     "x": 460.0,
+     "y": 1162.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 610.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 820,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "doyle": {
+     "x": 270,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "doyle": {
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "key": "table",
+     "text": "She pushed a blank slip across the table."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "write",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "TONIGHT",
+        "I WILL LOSE THE SHOP"
+       ]
+      }
+     ],
+     "key": "sounded",
+     "text": "He wrote it down. On paper, it looked smaller than it had sounded."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "happens",
+     "text": "And what if it happens?"
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "doyle": {
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "doyle",
+     "key": "slept",
+     "text": "Then you'll want to have slept."
+    }
+   ],
+   "cut": 1,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "shoebox",
+     "x": 460.0,
+     "y": 1162.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 610.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "rooftop",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    },
+    "doyle": {
+     "x": 360,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      },
+      "doyle": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "card": "4:15 AM",
+     "key": "moon",
+     "text": "The rain had stopped. She made him come up and look at the moon."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "breathe",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.3,
+     "speaker": "hero",
+     "key": "moon",
+     "text": "It's just the moon."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "doyle": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "doyle",
+     "key": "Yes",
+     "text": "Yes."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s07",
+   "location": "apartment",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 800,
+     "act": "sit_chair",
+     "face": -1,
+     "expr": "closed"
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "card": "7:00 AM",
+     "key": "changed",
+     "text": "The hearing was in two hours. The shop was still in trouble. Nothing about it had changed."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "TONIGHT",
+        "I WILL LOSE THE SHOP",
+        "..."
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.8,
+     "key": "asleep",
+     "text": "Mr Stickman was asleep."
+    }
+   ],
+   "clock": 7,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "shoebox",
+     "x": 540.0,
+     "y": 1162.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "slip",
+     "x": 540.0,
+     "y": 1096.0,
+     "front": true
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "doyle": {
+   "name": "Mrs Doyle",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "topbun",
+   "hair": [
+    214,
+    212,
+    208
+   ],
+   "skin": [
+    238,
+    196,
+    164
+   ],
+   "cloth": [
+    86,
+    96,
+    150
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.94"
+  }
+ },
+ "episode_id": "BY-0004",
+ "title": "She Kept 70 Years of Worries in a Shoebox. One Was Missing.",
+ "design": "NIGHT",
+ "theme": "Setbacks",
+ "ending_type": "bittersweet realization",
+ "premise": "Unable to sleep before a hearing that could cost him his shop, Mr Stickman is handed a shoebox by his ninety-one-year-old landlady, full of every worry she has written down since 1956 and what became of each one.",
+ "hook_question": "What did she find when she checked seventy years of worries?",
+ "final_image": "Mr Stickman asleep in a chair at dawn, his own slip of paper on the lid of the shoebox, still unmarked.",
+ "synopsis": "It is three in the morning and Mr Stickman is pacing over a letter from the bank. His landlady, Mrs Doyle, comes down with a shoebox. Inside is every worry she has had since 1956, each one marked with what really happened. He looks for the big one. It isn't there.",
+ "closing_question": "What are you losing sleep over that you won't remember in a year?",
+ "hero_object": "the shoebox of worries",
+ "inspired_by": [
+  "https://hdtoday.human.cornell.edu/2013/05/13/the-most-surprising-regret-of-the-very-old-and-how-you-can-avoid-it",
+  "https://bestlifeonline.com/90-somethings/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "worry",
+  "overthinking",
+  "sleepless",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b05",
+  "text": "70 YEARS|OF WORRIES."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

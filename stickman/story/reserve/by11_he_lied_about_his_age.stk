@@ -1,0 +1,48 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0011 | He Lied About His Age. Twice. Eighty Years Apart. | RETRO | Personal growth | second chance
+premise: Volunteer coordinator Mr Stickman has to check the age of a man who claims to be seventy-nine, and discovers he has told this kind of lie once before, in the other direction.
+hook: Why would a man lie about his age twice?
+final: Mr Stickman at his fridge, filling in a form for a children's piano class with his age as seven.
+synopsis: The reading service for the blind takes volunteers up to eighty. Mr Bram says he is seventy-nine. His handwriting, his shoes and his war medal all say something else. Mr Stickman only has to tick one box.
+closing: What have you told yourself you are too old, or too young, to start?
+object: the application form
+inspired: https://startsat60.com/media/news/we-asked-two-100-year-olds-their-secrets-to-ageing-well
+tags: stickman, animated story, volunteering, never too late, funny, courage, borrowed years, short film
+thumb: b04 | AGE 79?|LOOK AGAIN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast bram: Mr Bram; acc=cardigan; style=thin; hair=220,220,222; skin=224,176,138; cloth=70,96,80; age=old; voice=bm_daniel; speed=0.95
+cast odile: Odile; acc=glasses; style=ponytail; hair=70,46,36; skin=206,154,116; voice=af_nicole
+# s01 office day clear neutral | clock=10 | bram x=300 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b01 [bram act=stand e=happy] {note x=540 y=600 hot=1: VOLUNTEER READER / AGE: 79} (sfx paper) The form said he was seventy-~nine~.
+b02 [hero act=hold p=paper e=normal] {text size=54 y=330: LIMIT: 80} The reading service for the blind took people up to ~eighty~.
+b03 [hero act=talk e=normal p=paper] @hero And what year were you ~born~, Mr Bram?
+b04 [bram act=think e=wide] {text size=80 y=600: ...} (pause 1.6) @bram What year would you ~like~?
+b05 [hero act=stand e=normal] {note x=540 y=600 hot=1: FALSE FORM = / YOU SIGNED IT, YOU GO} (sfx buzz) If the form was wrong, it was Mr Stickman who'd be out of a ~job~.
+# s02 office day clear quiet | cut=1 clock=10 | bram x=300 act=stand f=1; hero x=780 act=stand f=-1
+b06 [hero act=point e=normal; bram act=hold p=medal] @hero That's a war ~medal~.
+b07 [bram act=hold p=medal e=normal] {note x=540 y=600 hot=1: ENLISTED / AGE: 18} (pause 0.4) @bram I told them I was ~eighteen~.
+b08 [hero act=stand e=wide] (pause 0.4) @hero And were ~you~?
+b09 [bram act=hold p=medal e=happy] {note x=540 y=600 hot=1: AGE: 18 / REALLY: 15} (pause 0.8) @bram I was ~tall~.
+b10 [hero act=think e=normal] {text size=60 y=330: 15 + ... = ?} Mr Stickman did the sum. He did it ~again~.
+b11 [hero act=talk e=wide] {text size=90 y=600 hot: 100?} (pause 0.4) @hero Mr Bram, are you a ~hundred~?
+b12 [bram act=shrug e=normal] (pause 0.9) @bram Not until ~Thursday~.
+# s03 office day clear sad | cut=1 clock=11 | bram x=300 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b13 [hero act=talk p=paper e=sad] {note x=540 y=600 hot=1: AGE LIMIT / 80} @hero I can't. It's a ~rule~.
+b14 [bram act=stand e=normal] (pause 0.5) @bram They said that last time ~too~.
+b15 [hero act=talk e=normal] (pause 0.3) @hero Why do you even want ~to~?
+b16 [bram act=stand e=sad] {note x=540 y=600 hot=1: LEFT EYE: GONE / RIGHT EYE: PACKING} (pause 0.8) @bram One of my eyes has gone. The other one's packing. I'd like to use it on ~somebody~.
+b17 [hero act=slump e=sad] (pause 1.2) Mr Stickman was thirty-four. There was a list on his fridge headed ~later~.
+# s04 hallway day clear tense | cut=1 | odile x=790 act=sit_chair f=-1; bram x=250 act=stand f=1 p=book; hero x=530 act=stand f=1
+b18 [hero act=stand e=normal] {card ONE CHAPTER|y=330} @hero One chapter. As a ~test~. Then you go home.
+b19 [bram act=hold p=book e=normal; odile act=sit_chair e=normal] {text size=54 y=330: ODILE, 26. BLIND SINCE MAY.} (sfx paper) Odile hadn't spoken to anyone in the building for a ~month~.
+b20 [bram act=hold p=book e=angry] {bubble x=420 y=700: ARRR.} (pause 0.4) @bram "You'll never take this ship," said the ~pirate~.
+b21 [odile act=sit_chair e=wide] (pause 0.9) @odile Is that supposed to be a ~pirate~?
+b22 [bram act=stand e=wide p=book] (pause 0.6) @bram It's my ~only~ voice.
+b23 [odile act=sit_chair e=happy] {text size=70 y=600 hot: HA!} (sfx pop) (pause 0.8) @odile Do the ~parrot~.
+# s05 office dusk clear hope | cut=1 clock=5 | bram x=300 act=stand f=1; hero x=780 act=hold f=-1 p=pen
+b24 [hero act=hold p=pen e=normal] {note x=540 y=600 hot=1: AGE: 79 / CHECKED BY: ______} (sfx heartbeat) (pause 1.0) That left the box on the ~form~.
+b25 [hero act=hold p=cup e=normal] {note x=540 y=600 hot=0: AGE: ( COFFEE ) / CHECKED BY: MR STICKMAN} (sfx thud) (pause 0.9) He put his coffee down on it. ~Hard~. Then he signed.
+b26 [bram act=stand e=happy] (pause 0.4) @bram What do I owe ~you~?
+# s06 apartment night clear hope | | hero x=560 act=stand f=1 p=paper
+b27 [hero act=reach p=paper e=normal] {note x=540 y=600 hot=1: LATER: / PIANO LESSONS (TOO OLD?)} (sfx paper) At home, he took the list off the ~fridge~.
+b28 [hero act=hold p=paper e=happy] {note x=540 y=600 hot=1: BEGINNERS' PIANO / AGE: 7} (sfx ding) (pause 1.8) The class was for children under ten. He thought about it. He wrote down ~seven~.

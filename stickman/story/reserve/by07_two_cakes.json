@@ -1,0 +1,791 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "landing",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "varga": {
+     "x": 770,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 390,
+     "act": "hold",
+     "face": 1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "MRS VARGA, 96",
+        "CAKE x 1",
+        "CAKE x 1"
+       ]
+      }
+     ],
+     "sfx": [
+      "knock3_soft"
+     ],
+     "key": "cakes",
+     "text": "It was one birthday. But she had ordered two cakes, exactly the same, down to the last cherry."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "cake"
+      }
+     },
+     "speaker": "hero",
+     "key": "party",
+     "text": "Is it going to be a big party?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "varga": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "varga",
+     "key": "small",
+     "text": "It's two very small ones."
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "varga": {
+     "x": 280,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b04",
+     "actors": {
+      "varga": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 0,
+       "lines": [
+        "4:00  PAUL",
+        "6:00  IRIS"
+       ]
+      }
+     ],
+     "speaker": "varga",
+     "key": "half past five",
+     "text": "Paul is at four. Iris is at six. He has to be gone by half past five."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "other",
+     "text": "They don't know about each other?"
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "varga": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "22 YEARS"
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "varga",
+     "key": "two",
+     "text": "They know. That's why there are two."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "normal"
+      }
+     },
+     "key": "letters",
+     "text": "One year, one cake had been slightly bigger. She was still getting letters about it."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "about",
+     "text": "What did they fight about?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "varga": {
+       "act": "shrug",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "A PIANO"
+      }
+     ],
+     "pause": 1.1,
+     "speaker": "varga",
+     "key": "plays",
+     "text": "Their father's piano. Neither of them plays."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "paul": {
+     "x": 790,
+     "act": "stand",
+     "face": -1
+    },
+    "varga": {
+     "x": 290,
+     "act": "stand",
+     "face": 1,
+     "expr": "happy"
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "paul": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "card": "4:00",
+     "speaker": "paul",
+     "key": "later",
+     "text": "Happy birthday, Mum. I can't stay long. Is she coming later?"
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "varga": {
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "varga",
+     "key": "cake",
+     "text": "Have some cake."
+    }
+   ],
+   "cut": 1,
+   "clock": 4,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "caketable",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true,
+     "n": 96
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "iris": {
+     "x": 790,
+     "act": "stand",
+     "face": -1
+    },
+    "varga": {
+     "x": 290,
+     "act": "stand",
+     "face": 1,
+     "expr": "happy"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "iris": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "card": "6:00",
+     "speaker": "iris",
+     "key": "been",
+     "text": "Happy birthday, Mum. There's a crumb on this chair. Has he been?"
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "varga": {
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "varga",
+     "key": "cake",
+     "text": "Have some cake."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "varga": {
+       "act": "slump",
+       "expr": "closed"
+      },
+      "iris": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "BLOW OUT CANDLES",
+        "4:00  DONE",
+        "6:00  DONE"
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "key": "twice",
+     "text": "She blew out her candles two times that day. She made the same wish twice."
+    }
+   ],
+   "cut": 1,
+   "clock": 6,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "caketable",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true,
+     "n": 96
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "varga": {
+     "x": 280,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "8:00",
+     "key": "stands",
+     "text": "At eight, Mr Stickman came back for his cake stands."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "varga": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "speaker": "varga",
+     "key": "brothers",
+     "text": "Do you have brothers?"
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "text": "ONE"
+      }
+     ],
+     "pause": 1.2,
+     "speaker": "hero",
+     "key": "One",
+     "text": "One."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "varga": {
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "varga",
+     "key": "right",
+     "text": "Which of you is right?"
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "Me",
+     "text": "Me."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "varga": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "hot": true,
+       "text": "SO IS HE"
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "varga",
+     "key": "too",
+     "text": "Yes. Mine too."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "varga": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "11:00 PM",
+        "ME, IN THIS CHAIR"
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "varga",
+     "key": "eleven",
+     "text": "Do you know who's at the third party? The one at eleven?"
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.4,
+     "key": "ask",
+     "text": "He didn't have to ask."
+    }
+   ],
+   "cut": 1,
+   "clock": 8,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "hold",
+     "face": 1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "normal"
+      }
+     },
+     "card": "HALF A CAKE LEFT",
+     "key": "Iris's",
+     "text": "She'd made him take what was left. Half of Paul's cake. Half of Iris's."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.9,
+     "key": "cake",
+     "text": "Pushed together, they made one whole cake."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad",
+       "prop": "cake"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "MY BROTHER",
+        "LAST CALL: 6 YEARS AGO"
+       ]
+      }
+     ],
+     "key": "right",
+     "text": "At the lights, home was left. His brother's street was right. He hadn't turned right in six years."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "van",
+     "x": 760.0,
+     "y": 1330.0,
+     "sign": "STICKMAN_BAKERY"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "location": "landing",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 390,
+     "act": "hold",
+     "face": 1,
+     "prop": "cake"
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cake",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "9:47 PM"
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "used",
+     "text": "The light was on. He could hear a television, and somebody laughing at it the way their father used to."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "prop": "cake",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 430,
+       "y": 720,
+       "text": "I'M STILL RIGHT."
+      }
+     ],
+     "pause": 1.0,
+     "key": "right",
+     "text": "He was still right. He'd checked, the whole way over."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "prop": "cake",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "crash",
+       "x": 640,
+       "y": 960,
+       "scale": 0.5
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "hold": 3.2
+    }
+   ],
+   "shut": 1
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "varga": {
+   "name": "Mrs Varga",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    206,
+    204,
+    206
+   ],
+   "skin": [
+    236,
+    192,
+    158
+   ],
+   "cloth": [
+    60,
+    120,
+    120
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.94"
+  },
+  "iris": {
+   "name": "Iris",
+   "style": "bob",
+   "hair": [
+    130,
+    120,
+    116
+   ],
+   "skin": [
+    236,
+    192,
+    158
+   ],
+   "voice": "af_nicole"
+  },
+  "paul": {
+   "name": "Paul",
+   "style": "thin",
+   "hair": [
+    130,
+    120,
+    116
+   ],
+   "skin": [
+    236,
+    192,
+    158
+   ],
+   "voice": "am_eric"
+  }
+ },
+ "episode_id": "BY-0007",
+ "title": "She Ordered Two Birthday Cakes for One Birthday",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "open choice",
+ "premise": "A baker, Mr Stickman, delivers two identical cakes to a ninety-six-year-old whose son and daughter have not shared a room for twenty-two years, and recognises more of the arrangement than he wants to.",
+ "hook_question": "Why does one birthday need two identical cakes?",
+ "final_image": "Mr Stickman outside a closed door with the light on with the leftover cake in his hands, one finger over the bell.",
+ "synopsis": "Mrs Varga is turning ninety-six. She wants two cakes, the same size, for two different rooms at two different times. Mr Stickman is only supposed to deliver them. Then she asks him if he has any brothers.",
+ "closing_question": "Who would you have to ring the bell for?",
+ "hero_object": "the second cake",
+ "inspired_by": [
+  "https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "family",
+  "siblings",
+  "estranged",
+  "birthday",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "ONE BIRTHDAY.|TWO CAKES."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

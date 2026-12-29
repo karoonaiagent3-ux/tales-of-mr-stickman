@@ -1,0 +1,867 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "finch": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LOT 7",
+        "12 PLATES. NEVER USED."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "eaten",
+     "text": "Twelve wedding plates. In sixty years, nobody had ever eaten off them."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "finch": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "finch": "AGE 95"
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 12,
+       "front": true
+      }
+     ],
+     "key": "cupboard",
+     "text": "Mrs Finch was ninety-five, and moving somewhere with one small cupboard."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 12,
+       "front": true
+      }
+     ],
+     "speaker": "hero",
+     "key": "for",
+     "text": "They're beautiful. What were they for?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "finch": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 12,
+       "front": true
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "finch",
+     "key": "Best",
+     "text": "Best."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "finch": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 12,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "HIS PROMOTION?  NOT YET",
+        "THE BABY?  NOT YET",
+        "SILVER WEDDING?  NOT YET",
+        "..."
+       ]
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "finch",
+     "key": "bigger",
+     "text": "We nearly used them a few times. But you think, no. There'll be something bigger."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 12,
+       "front": true
+      },
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "AUCTION HOUSE",
+        "FULL SET OF 12 ONLY: $3,000"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "dollars",
+     "text": "As a full set, they were worth three thousand dollars."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "finch": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 11,
+       "front": true
+      }
+     ],
+     "key": "careful",
+     "text": "He wrapped the first one. He was being very, very careful."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "wide"
+      },
+      "finch": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 11,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "shards",
+       "x": 800,
+       "y": 1300,
+       "front": true
+      },
+      {
+       "kind": "text",
+       "size": 70,
+       "y": 640,
+       "hot": true,
+       "text": "11"
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "fx": "shake",
+     "pause": 1.6,
+     "key": "eleven",
+     "text": "And then there were eleven."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "kneel",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 11,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "shards",
+       "x": 700,
+       "y": 1300,
+       "front": true
+      }
+     ],
+     "speaker": "hero",
+     "key": "fix",
+     "text": "I'm so sorry. I'll pay. I'll find another. I'll fix it."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "finch": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 11,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "shards",
+       "x": 700,
+       "y": 1300,
+       "front": true
+      }
+     ],
+     "pause": 1.6,
+     "key": "time",
+     "text": "She looked at the pieces for a long time."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "finch": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 540,
+       "y": 1162,
+       "k": 11,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "shards",
+       "x": 700,
+       "y": 1300,
+       "front": true
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "finch",
+     "key": "noise",
+     "text": "It makes a lovely noise."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "finch": {
+     "x": 260,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 830,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "finch": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 460,
+       "y": 1162,
+       "k": 1,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "TONIGHT'S OCCASION",
+        "TOAST"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "plates",
+     "text": "Ten minutes later, there was toast on the good plates."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 460,
+       "y": 1162,
+       "k": 1,
+       "front": true
+      }
+     ],
+     "speaker": "hero",
+     "key": "rest",
+     "text": "Mrs Finch, we could still sell the rest."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "finch": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 460,
+       "y": 1162,
+       "k": 1,
+       "front": true
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "finch",
+     "key": "toast",
+     "text": "Ron would have liked toast on these. He'd have got jam on the gold bit."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "finch": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "1 CHAIR EMPTY"
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "finch",
+     "key": "nice",
+     "text": "I kept them so nice for him."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "say",
+     "text": "He ate his toast. He didn't know what to say, so he had another piece."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 600.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "AUCTION HOUSE",
+        "WHERE ARE THE PLATES?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "were",
+     "text": "At midnight, the auction house wanted to know where the plates were."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "YOU:",
+        "IN THE SINK."
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "key": "job",
+     "text": "He told them. It cost him the job."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "van",
+     "x": 700.0,
+     "y": 1330.0,
+     "sign": "HOUSE_MOVES"
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "FOR WHEN I HAVE A PROPER PLACE",
+        "DO NOT OPEN"
+       ]
+      }
+     ],
+     "key": "apartments",
+     "text": "At home, there was a box he had carried through four apartments."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "box",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "9 YEARS"
+      }
+     ],
+     "pause": 1.2,
+     "key": "kitchen",
+     "text": "His mother's frying pan. The good knives. He'd been waiting for a bigger kitchen."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.8,
+     "key": "tape",
+     "text": "He cut the tape."
+    }
+   ],
+   "cut": 1,
+   "clock": 12,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 800,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "card": "TUESDAY, 7:00 AM",
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 520,
+       "y": 1162,
+       "k": 1,
+       "front": true
+      }
+     ],
+     "key": "chip",
+     "text": "She had made him take one. Number eleven, with a chip in it."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "plates",
+       "x": 520,
+       "y": 1162,
+       "k": 1,
+       "front": true
+      },
+      {
+       "kind": "thing",
+       "name": "egg",
+       "x": 520,
+       "y": 1152,
+       "front": true
+      },
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "TODAY'S OCCASION",
+        "EGG"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "key": "egg",
+     "text": "On it, that Tuesday, was one fried egg."
+    }
+   ],
+   "clock": 7,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "finch": {
+   "name": "Mrs Finch",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    222,
+    218,
+    214
+   ],
+   "skin": [
+    190,
+    136,
+    98
+   ],
+   "cloth": [
+    60,
+    96,
+    150
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.94"
+  }
+ },
+ "episode_id": "BY-0013",
+ "title": "She Saved the Good Plates for 60 Years. Then He Dropped One.",
+ "design": "NIGHT",
+ "theme": "Personal growth",
+ "ending_type": "quiet loss",
+ "premise": "Packing up a ninety-five-year-old's house for auction, Mr Stickman breaks one of twelve wedding plates that have never been used, and she responds by putting toast on the other eleven.",
+ "hook_question": "What were the good plates waiting for?",
+ "final_image": "A chipped blue plate with a fried egg on it, on Mr Stickman's own bare kitchen table.",
+ "synopsis": "Twelve plates, wrapped in newspaper since the wedding, waiting for an occasion good enough. Mr Stickman's job is to get all twelve to the auction house by morning. He gets as far as one.",
+ "closing_question": "What are you saving that should have been used by now?",
+ "hero_object": "the wedding plates",
+ "inspired_by": [
+  "https://startsat60.com/media/news/we-asked-two-100-year-olds-their-secrets-to-ageing-well",
+  "https://news.harvard.edu/gazette/story/2013/04/lessons-from-the-long-lived"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "someday",
+  "minimalism",
+  "living now",
+  "regret",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b05",
+  "text": "60 YEARS.|NEVER USED."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

@@ -1,0 +1,47 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0009 | They Fished Every Sunday for 50 Years. Both of Them Hated It. | SPOT | Relationships | reversal
+premise: A ninety-three-year-old widow asks Mr Stickman to row her out for one last Sunday of fishing, reads her late husband's diary aloud in the boat, and finds out why he went.
+hook: Why would anyone spend fifty years doing something they hate?
+final: Mr Stickman and Wren sitting on the floor of the empty dance hall eating chips, two dance cards torn in half.
+synopsis: Mrs Pike never liked fishing. She did it every Sunday for fifty years because Harold loved it. Now Harold's diary is in the boat, and Mr Stickman, who has salsa at seven, is the only one there to hear what it says.
+closing: What are you still pretending to enjoy for someone you love?
+object: Harold's diary
+inspired: https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA
+tags: stickman, animated story, love, marriage, funny, fishing, honesty, borrowed years, short film
+thumb: b01 | 50 YEARS OF|FISHING. WHY?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast pike: Mrs Pike; acc=cardigan,glasses; style=curls; hair=216,212,214; skin=240,200,170; cloth=70,110,150; age=old; soft=1; voice=bf_isabella; speed=0.95
+cast wren: Wren; style=bob; hair=150,70,44; skin=244,204,172; voice=af_bella
+# s01 lake dusk clear quiet | things=boat@540@1290@front | pike x=330 act=sit_chair f=1 y=1260; hero x=740 act=sit_chair f=-1 y=1260
+b01 [pike act=sit_chair e=normal] {thing rod x=340 y=1080 d=-1 front} {text size=60 x=640 y=640: 2,600 SUNDAYS} Mrs Pike had gone fishing every Sunday for fifty ~years~.
+b02 [pike e=angry] {thing rod x=340 y=1080 d=-1 front} (pause 0.7) @pike I'll tell you a secret. I ~hate~ fishing.
+b03 [hero act=sit_chair e=wide] {thing rod x=340 y=1080 d=-1 front} (pause 0.3) @hero Then why did you ~go~?
+b04 [pike e=happy] {lab pike=AGE 93} {thing rod x=340 y=1080 d=-1 front} @pike Harold loved it. Every Sunday, up at five. You should have seen his ~face~.
+b05 [hero e=normal] {popup hot=1: WREN / SALSA AT 7! CAN'T WAIT} (sfx buzz) His own phone buzzed. He sighed, and put it ~away~.
+b06 [pike e=normal] (pause 0.3) @pike Bad ~news~?
+b07 [hero act=sit_chair e=sad] {text size=56 x=640 y=640: 3 YEARS OF SALSA} (pause 0.6) @hero Salsa, with my girlfriend. Every week. She ~loves~ it.
+# s02 lake dusk clear neutral | cut=1 things=boat@540@1290@front | pike x=330 act=sit_chair f=1 y=1260 p=notebook; hero x=740 act=sit_chair f=-1 y=1260
+b08 [pike act=sit_chair p=notebook e=normal] {note x=540 y=600 hot=0: HAROLD'S DIARY / KEEP OUT, JOAN} (sfx paper) She had brought his diary. She'd waited a year to be brave enough to ~open~ it.
+b09 [pike p=notebook e=happy] {note x=540 y=600 hot=1: SUNDAY, 1974 / COLD. WET. NO FISH.} @pike Sunday. Cold. Wet. No ~fish~.
+b10 [pike p=notebook e=happy] {note x=540 y=600 hot=1: SUNDAY, 1981 / LOST A BOOT.} @pike Sunday. Lost a boot. Joan very ~cheerful~.
+b11 [pike p=notebook e=wide] {note x=540 y=600 hot=1: SUNDAY, 1988 / I HATE THIS BOAT.} (sfx thud) (pause 1.2) @pike Sunday. I hate this ~boat~.
+b12 [hero e=wide] (pause 1.0) Nobody said anything. A fish ~jumped~.
+b13 [pike p=notebook e=sad] {note x=540 y=600 hot=2: I HATE THIS BOAT. / BUT JOAN LOVES IT SO. / YOU SHOULD SEE HER FACE.} (sfx paper) (pause 1.0) @pike But Joan loves it so. You should see her ~face~.
+b14 [pike e=wide p=notebook] {text size=60 y=640: 50 YEARS} (pause 1.6) @pike Oh, you ~idiot~.
+b15 [hero e=wide] (pause 0.5) @hero ~Him~?
+b16 [pike e=happy] (pause 0.6) @pike ~Both~.
+# s03 lake dusk clear warm | cut=1 things=boat@540@1290@front | pike x=330 act=sit_chair f=1 y=1260; hero x=740 act=sit_chair f=-1 y=1260
+b17 [hero act=sit_chair e=sad] (pause 0.4) @hero Were they wasted, then? All those ~Sundays~?
+b18 [pike e=normal] {text size=56 x=640 y=640: 50 YEARS, COLD FEET} (pause 1.1) @pike No. I'd sit in any boat with that man. But we could have been ~warm~.
+b19 [pike act=raise e=angry] {thing crash x=130 y=1230} (sfx whoosh) {text size=60 y=640 hot: SPLASH.} (pause 0.8) And with that, she stood up and threw fifty years of fishing into the ~lake~.
+# s04 studio night clear tense | piano=0 | wren x=380 act=stand f=1; hero x=720 act=stand f=-1
+b20 [wren act=cheer e=happy] {card 7:00 PM} @wren You came! I've been looking forward to it all day. Ready for the double ~spin~?
+b21 [hero act=stand e=sad] {bubble x=640 y=720: SAY IT.} (sfx heartbeat) (pause 0.8) She had such a happy ~face~.
+b22 [hero act=talk e=sad] (pause 0.4) @hero Wren. I hate ~salsa~.
+b23 [wren act=stand e=wide] (pause 1.6) {text size=60 y=640: ...} For a while, the music played on without ~them~.
+b24 [wren act=slump e=closed] (pause 0.9) @wren I've been dancing on a bad knee since ~March~.
+b25 [hero act=stand e=wide] (pause 0.8) @hero Then why do you keep ~coming~?
+b26 [wren act=shrug e=normal] {bubble x=430 y=720: YOUR FACE!} (pause 0.7) @wren You always look so ~happy~!
+# s05 studio night clear joy | cut=1 piano=0 | wren x=400 act=sit_floor f=1 e=happy; hero x=690 act=sit_floor f=-1 e=happy
+b27 [wren e=happy; hero e=happy] {note x=540 y=640 hot=1: SALSA, WEEK 157 / CHIPS, WEEK 1} (sfx pop) (pause 0.5) @wren So what do you actually ~like~?
+b28 [hero act=sit_floor e=happy] {note x=540 y=640 hot=1: SALSA, WEEK 157 / CHIPS, WEEK 1} (pause 1.6) @hero ~This~.

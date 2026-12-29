@@ -1,0 +1,872 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "quiet",
+   "cast": {
+    "hollis": {
+     "x": 230,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 800,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hollis": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "RESERVED",
+        "PARTY OF 5"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "key": "five",
+     "text": "Every Christmas Eve, Mr Hollis booked a table for five."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "hollis": "AGE 100"
+     },
+     "key": "alone",
+     "text": "He was a hundred years old. And every Christmas Eve, he sat down at it alone."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "notebook",
+       "expr": "happy"
+      }
+     },
+     "speaker": "hero",
+     "key": "long",
+     "text": "Will the others be long, sir?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hollis": {
+       "expr": "happy"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "hollis",
+     "key": "so",
+     "text": "I should think so."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 400.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "tense",
+   "cast": {
+    "rhea": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "rhea": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "card": "ALL BUSES CANCELLED",
+     "sfx": [
+      "door"
+     ],
+     "key": "warm",
+     "text": "Then the snow stopped the buses, and half the street came in to get warm."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "rhea": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "WAITING: 14",
+        "EMPTY CHAIRS: 4"
+       ]
+      }
+     ],
+     "speaker": "rhea",
+     "key": "bar",
+     "text": "He's got four empty chairs. Move him to the bar."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "Christmas",
+     "text": "It's Christmas."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "rhea": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "hot": true,
+       "text": "THE TABLE OR YOUR JOB"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "rhea",
+     "key": "apron",
+     "text": "It's a table. The table, or your apron."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s03",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "sad",
+   "cast": {
+    "hollis": {
+     "x": 230,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "chairs",
+     "text": "Mr Hollis. I'm so sorry. I need to ask you about the other chairs."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hollis": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 640,
+       "pic": "snap2",
+       "w": 300,
+       "h": 230
+      }
+     ],
+     "pause": 0.8,
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "hollis",
+     "key": "cafe",
+     "text": "New York. The trains froze. Five strangers got the last table in the last open cafe."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hollis": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 640,
+       "pic": "snap2",
+       "w": 300,
+       "h": 230
+      }
+     ],
+     "speaker": "hollis",
+     "key": "year",
+     "text": "We didn't like each other much. By morning we'd booked the next year."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 640,
+       "text": "61 CHRISTMASES"
+      }
+     ],
+     "key": "Christmases",
+     "text": "He said it had lasted sixty-one Christmases."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hollis": {
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 4,
+       "lines": [
+        "5",
+        "4",
+        "3",
+        "2",
+        "1"
+       ]
+      }
+     ],
+     "pause": 1.3,
+     "speaker": "hollis",
+     "key": "early",
+     "text": "Then one year I was early. And I'm still early."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.1,
+     "key": "door",
+     "text": "Mr Stickman looked at the four chairs. Then at the door."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 400.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "quiet",
+   "cast": {
+    "gus": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "gus": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 360,
+       "y": 700,
+       "text": "3 HOURS TO WALK HOME"
+      }
+     ],
+     "key": "anyone",
+     "text": "By the door stood a boy in a wet hat, dripping on the mat, not talking to anyone."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "here",
+     "text": "Do you know anyone here?"
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "gus": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "gus",
+     "key": "Nobody",
+     "text": "No. Nobody."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "wave",
+       "expr": "happy",
+       "face": 1
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "hot": true,
+       "text": "PERFECT."
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "Perfect",
+     "text": "Perfect."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s05",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "warm",
+   "cast": {
+    "hollis": {
+     "x": 210,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "gus": {
+     "x": 850,
+     "act": "sit_chair",
+     "face": -1
+    },
+    "hero": {
+     "x": 540,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hollis": {
+       "expr": "wide"
+      },
+      "gus": {
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "PARTY OF 5",
+        "HERE: 2"
+       ]
+      }
+     ],
+     "key": "two",
+     "text": "He sat the boy down in chair number two."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hollis": {
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "hollis",
+     "key": "person",
+     "text": "I don't know this person."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "to",
+     "text": "I don't think you're supposed to."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hollis": {
+       "expr": "happy"
+      },
+      "gus": {
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "stand"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "PARTY OF 5",
+        "HERE: 4"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "tuba",
+     "text": "Next came a nurse, still in her shoes from the night shift. Then a man with a tuba."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.2,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "tense",
+   "cast": {
+    "rhea": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "rhea": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "PARTY OF 5",
+        "HERE: 4"
+       ]
+      }
+     ],
+     "speaker": "rhea",
+     "key": "empty",
+     "text": "There's still one chair empty."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "paper"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "APRON OFF"
+      }
+     ],
+     "pause": 1.2,
+     "key": "apron",
+     "text": "Mr Stickman looked at the chair. Then he untied his apron."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s07",
+   "location": "cafe",
+   "time": "night",
+   "weather": "snow",
+   "mood": "joy",
+   "cast": {
+    "hollis": {
+     "x": 210,
+     "act": "sit_chair",
+     "face": 1,
+     "expr": "happy"
+    },
+    "gus": {
+     "x": 850,
+     "act": "sit_chair",
+     "face": -1,
+     "expr": "happy"
+    },
+    "hero": {
+     "x": 640,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "PARTY OF 5",
+        "HERE: 5"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 0.8,
+     "key": "it",
+     "text": "He sat down in it."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hollis": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "PARTY OF 5",
+        "HERE: 5"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "hollis",
+     "key": "other",
+     "text": "Well. Does anyone like each other?"
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "gus": {
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "gus",
+     "key": "much",
+     "text": "Not much."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hollis": {
+       "expr": "happy"
+      },
+      "hero": {
+       "expr": "happy"
+      },
+      "gus": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "RESERVED",
+        "NEXT YEAR, 5"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.6,
+     "key": "pen",
+     "text": "Mr Hollis picked up the reserved sign, and asked for a pen."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.2,
+     "front": true
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "hollis": {
+   "name": "Mr Hollis",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "waves",
+   "hair": [
+    226,
+    224,
+    220
+   ],
+   "skin": [
+    214,
+    166,
+    128
+   ],
+   "cloth": [
+    140,
+    52,
+    52
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.94"
+  },
+  "rhea": {
+   "name": "Rhea",
+   "style": "ponytail",
+   "hair": [
+    40,
+    34,
+    40
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "acc": [
+    "tie"
+   ],
+   "voice": "af_bella"
+  },
+  "gus": {
+   "name": "Gus",
+   "acc": [
+    "beanie"
+   ],
+   "style": "bob",
+   "hair": [
+    120,
+    80,
+    50
+   ],
+   "skin": [
+    240,
+    200,
+    164
+   ],
+   "voice": "am_puck"
+  }
+ },
+ "episode_id": "BY-0006",
+ "title": "He Booked a Table for Five. He Always Came Alone.",
+ "design": "NIGHT",
+ "theme": "Friendship",
+ "ending_type": "reconciliation",
+ "premise": "On the busiest, snowiest night of the year, Mr Stickman the waiter is told to split up a table for five where one hundred-year-old man has been sitting by himself for an hour.",
+ "hook_question": "Why would one man book a table for five every single year?",
+ "final_image": "The same corner table, five cups on it, and Mr Stickman's apron hanging on the back of the fifth chair.",
+ "synopsis": "Every Christmas Eve, Mr Hollis books a table for five and eats alone. This year it is snowing, the buses have stopped, and the cafe is full of strangers with nowhere to sit. Mr Stickman's boss wants the table back.",
+ "closing_question": "Who would you still keep a chair for?",
+ "hero_object": "the reserved sign for five",
+ "inspired_by": [
+  "https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "christmas",
+  "loneliness",
+  "snow",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "TABLE FOR FIVE.|ONE MAN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

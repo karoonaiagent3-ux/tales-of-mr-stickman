@@ -1,0 +1,50 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0006 | He Booked a Table for Five. He Always Came Alone. | NIGHT | Friendship | reconciliation
+premise: On the busiest, snowiest night of the year, Mr Stickman the waiter is told to split up a table for five where one hundred-year-old man has been sitting by himself for an hour.
+hook: Why would one man book a table for five every single year?
+final: The same corner table, five cups on it, and Mr Stickman's apron hanging on the back of the fifth chair.
+synopsis: Every Christmas Eve, Mr Hollis books a table for five and eats alone. This year it is snowing, the buses have stopped, and the cafe is full of strangers with nowhere to sit. Mr Stickman's boss wants the table back.
+closing: Who would you still keep a chair for?
+object: the reserved sign for five
+inspired: https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA
+tags: stickman, animated story, friendship, christmas, loneliness, snow, borrowed years, short film
+thumb: b01 | TABLE FOR FIVE.|ONE MAN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast hollis: Mr Hollis; acc=cardigan; style=waves; hair=226,224,220; skin=214,166,128; cloth=140,52,52; age=old; voice=bm_daniel; speed=0.94
+cast rhea: Rhea; style=ponytail; hair=40,34,40; skin=206,154,116; acc=tie; voice=af_bella
+cast gus: Gus; acc=beanie; style=bob; hair=120,80,50; skin=240,200,164; voice=am_puck
+# s01 cafe night snow quiet | things=table@400@1290@1@front | hollis x=230 act=sit_chair f=1; hero x=800 act=stand f=-1 p=notebook
+b01 [hollis act=sit_chair e=normal] {note x=540 y=640 hot=1: RESERVED / PARTY OF 5} (sfx chime) Every Christmas Eve, Mr Hollis booked a table for ~five~.
+b02 [hero act=stand e=normal] {lab hollis=AGE 100} He was a hundred years old. And every Christmas Eve, he sat down at it ~alone~.
+b03 [hero act=talk p=notebook e=happy] @hero Will the others be ~long~, sir?
+b04 [hollis e=happy] (pause 0.9) @hollis I should think ~so~.
+# s02 cafe night snow tense | cut=1 | rhea x=300 act=stand f=1; hero x=760 act=stand f=-1 p=notebook
+b05 [rhea act=point e=angry] {card ALL BUSES CANCELLED} (sfx door) Then the snow stopped the buses, and half the street came in to get ~warm~.
+b06 [rhea act=talk e=angry] {note x=540 y=640 hot=2: WAITING: 14 / EMPTY CHAIRS: 4} @rhea He's got four empty chairs. Move him to the ~bar~.
+b07 [hero act=shrug e=sad] (pause 0.3) @hero It's ~Christmas~.
+b08 [rhea act=point e=angry] {text size=56 y=640 hot: THE TABLE OR YOUR JOB} (pause 0.5) @rhea It's a table. The table, or your ~apron~.
+# s03 cafe night snow sad | cut=1 things=table@400@1290@1@front | hollis x=230 act=sit_chair f=1; hero x=760 act=stand f=-1
+b09 [hero act=talk e=sad] @hero Mr Hollis. I'm so sorry. I need to ask you about the other ~chairs~.
+b10 [hollis act=sit_chair e=normal] {thing photo x=540 y=640 pic=snap2 w=300 h=230} (pause 0.8) (sfx paper) @hollis New York. The trains froze. Five strangers got the last table in the last open ~cafe~.
+b11 [hollis e=happy] {thing photo x=540 y=640 pic=snap2 w=300 h=230} @hollis We didn't like each other much. By morning we'd booked the next ~year~.
+b12 [hero act=stand e=normal] {text size=54 y=640: 61 CHRISTMASES} He said it had lasted sixty-one ~Christmases~.
+b13 [hollis e=sad] {note x=540 y=640 hot=4: 5 / 4 / 3 / 2 / 1} (pause 1.3) @hollis Then one year I was ~early~. And I'm still early.
+b14 [hero act=think e=sad] (pause 1.1) Mr Stickman looked at the four chairs. Then at the ~door~.
+# s04 cafe night snow quiet | cut=1 | gus x=300 act=stand f=1; hero x=720 act=stand f=-1
+b15 [gus act=stand e=sad] {bubble x=360 y=700: 3 HOURS TO WALK HOME} By the door stood a boy in a wet hat, dripping on the mat, not talking to ~anyone~.
+b16 [hero act=talk e=normal] @hero Do you know anyone ~here~?
+b17 [gus act=shrug e=normal] (pause 0.5) @gus No. ~Nobody~.
+b18 [hero act=wave e=happy f=1] {text size=60 y=640 hot: PERFECT.} (sfx ding) (pause 0.6) @hero ~Perfect~.
+# s05 cafe night snow warm | cut=1 things=table@540@1290@1.2@front | hollis x=210 act=sit_chair f=1; gus x=850 act=sit_chair f=-1; hero x=540 act=stand f=-1
+b19 [hollis e=wide; gus e=normal] {note x=540 y=640 hot=1: PARTY OF 5 / HERE: 2} He sat the boy down in chair number ~two~.
+b20 [hollis e=normal] (pause 0.8) @hollis I don't know this ~person~.
+b21 [hero act=talk e=happy] (pause 0.6) @hero I don't think you're supposed ~to~.
+b22 [hollis e=happy; gus e=happy; hero act=stand] {note x=540 y=640 hot=1: PARTY OF 5 / HERE: 4} (sfx pop) Next came a nurse, still in her shoes from the night shift. Then a man with a ~tuba~.
+# s06 cafe night snow tense | cut=1 | rhea x=300 act=stand f=1; hero x=760 act=stand f=-1
+b23 [rhea act=talk e=angry] {note x=540 y=640 hot=2: PARTY OF 5 / HERE: 4} @rhea There's still one chair ~empty~.
+b24 [hero act=reach e=normal] (sfx paper) {text size=56 y=640: APRON OFF} (pause 1.2) Mr Stickman looked at the chair. Then he untied his ~apron~.
+# s07 cafe night snow joy | things=table@540@1290@1.2@front | hollis x=210 act=sit_chair f=1 e=happy; gus x=850 act=sit_chair f=-1 e=happy; hero x=640 act=sit_chair f=-1
+b25 [hero act=sit_chair e=happy] {note x=540 y=640 hot=1: PARTY OF 5 / HERE: 5} (sfx chime) (pause 0.8) He sat down in ~it~.
+b26 [hollis e=wide] {note x=540 y=640 hot=1: PARTY OF 5 / HERE: 5} (pause 0.8) @hollis Well. Does anyone like each ~other~?
+b27 [gus e=normal] (pause 0.7) @gus Not ~much~.
+b28 [hollis e=happy; hero e=happy; gus e=happy] {note x=540 y=640 hot=1: RESERVED / NEXT YEAR, 5} (sfx chime) (pause 1.6) Mr Hollis picked up the reserved sign, and asked for a ~pen~.

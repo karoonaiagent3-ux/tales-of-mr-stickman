@@ -1,0 +1,42 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0013 | She Saved the Good Plates for 60 Years. Then He Dropped One. | NIGHT | Personal growth | quiet loss
+premise: Packing up a ninety-five-year-old's house for auction, Mr Stickman breaks one of twelve wedding plates that have never been used, and she responds by putting toast on the other eleven.
+hook: What were the good plates waiting for?
+final: A chipped blue plate with a fried egg on it, on Mr Stickman's own bare kitchen table.
+synopsis: Twelve plates, wrapped in newspaper since the wedding, waiting for an occasion good enough. Mr Stickman's job is to get all twelve to the auction house by morning. He gets as far as one.
+closing: What are you saving that should have been used by now?
+object: the wedding plates
+inspired: https://startsat60.com/media/news/we-asked-two-100-year-olds-their-secrets-to-ageing-well, https://news.harvard.edu/gazette/story/2013/04/lessons-from-the-long-lived
+tags: stickman, animated story, someday, minimalism, living now, regret, borrowed years, short film
+thumb: b05 | 60 YEARS.|NEVER USED.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast finch: Mrs Finch; acc=cardigan; style=curls; hair=222,218,214; skin=190,136,98; cloth=60,96,150; age=old; soft=1; voice=bf_isabella; speed=0.94
+# s01 lounge night clear quiet | things=table@540@1290@0.9@front | finch x=250 act=stand f=1; hero x=800 act=stand f=-1 p=box
+b01 [hero act=hold p=box e=normal] {note x=540 y=600 hot=1: LOT 7 / 12 PLATES. NEVER USED.} (sfx paper) Twelve wedding plates. In sixty years, nobody had ever ~eaten~ off them.
+b02 [finch act=stand e=normal] {lab finch=AGE 95} {thing plates x=540 y=1162 k=12 front} Mrs Finch was ninety-five, and moving somewhere with one small ~cupboard~.
+b03 [hero act=talk e=normal p=none] {thing plates x=540 y=1162 k=12 front} @hero They're beautiful. What were they ~for~?
+b04 [finch act=stand e=happy] {thing plates x=540 y=1162 k=12 front} (pause 0.7) @finch ~Best~.
+b05 [finch act=stand e=normal] {thing plates x=540 y=1162 k=12 front} {note x=540 y=600 hot=3: HIS PROMOTION?  NOT YET / THE BABY?  NOT YET / SILVER WEDDING?  NOT YET / ...} (pause 0.5) @finch We nearly used them a few times. But you think, no. There'll be something ~bigger~.
+b06 [hero act=reach e=happy] {thing plates x=540 y=1162 k=12 front} {popup hot=1: AUCTION HOUSE / FULL SET OF 12 ONLY: $3,000} (sfx buzz) As a full set, they were worth three thousand ~dollars~.
+# s02 lounge night clear tense | cut=1 things=table@540@1290@0.9@front | finch x=250 act=stand f=1; hero x=800 act=stand f=-1
+b07 [hero act=hold e=normal] {thing plates x=540 y=1162 k=11 front} He wrapped the first one. He was being very, very ~careful~.
+b08 [hero act=reach e=wide; finch e=wide] {thing plates x=540 y=1162 k=11 front} {thing shards x=800 y=1300 front} (sfx crack) (fx shake) {text size=70 y=640 hot: 11} (pause 1.6) And then there were ~eleven~.
+b09 [hero act=kneel e=sad] {thing plates x=540 y=1162 k=11 front} {thing shards x=700 y=1300 front} @hero I'm so sorry. I'll pay. I'll find another. I'll ~fix~ it.
+b10 [finch act=stand e=closed] {thing plates x=540 y=1162 k=11 front} {thing shards x=700 y=1300 front} (pause 1.6) She looked at the pieces for a long ~time~.
+b11 [finch act=stand e=normal] {thing plates x=540 y=1162 k=11 front} {thing shards x=700 y=1300 front} (pause 0.8) @finch It makes a lovely ~noise~.
+# s03 lounge night clear warm | cut=1 things=table@540@1290@0.9@front,desklamp@600@1162@front | finch x=260 act=sit_chair f=1; hero x=830 act=sit_chair f=-1
+b12 [finch act=sit_chair e=happy] {thing plates x=460 y=1162 k=1 front} {note x=540 y=600 hot=1: TONIGHT'S OCCASION / TOAST} (sfx pop) Ten minutes later, there was toast on the good ~plates~.
+b13 [hero act=sit_chair e=wide] {thing plates x=460 y=1162 k=1 front} @hero Mrs Finch, we could still sell the ~rest~.
+b14 [finch act=sit_chair e=normal] {thing plates x=460 y=1162 k=1 front} (pause 0.8) @finch Ron would have liked ~toast~ on these. He'd have got jam on the gold bit.
+b15 [finch act=sit_chair e=sad] {text size=56 y=640: 1 CHAIR EMPTY} (pause 1.4) @finch I kept them so ~nice~ for him.
+b16 [hero act=sit_chair e=sad] (pause 1.2) He ate his toast. He didn't know what to ~say~, so he had another piece.
+# s04 street night clear quiet | things=van@700@1330@sign=HOUSE_MOVES | hero x=300 act=stand f=1 p=phone
+b17 [hero act=phone p=phone e=normal] {popup hot=1: AUCTION HOUSE / WHERE ARE THE PLATES?} (sfx buzz) At midnight, the auction house wanted to know where the plates ~were~.
+b18 [hero act=phone p=phone e=normal] {popup hot=1: YOU: / IN THE SINK.} (pause 0.8) He told them. It cost him the ~job~.
+# s05 apartment night clear quiet | cut=1 clock=12 things=table@540@1290@0.8@front | hero x=800 act=stand f=-1 p=box
+b19 [hero act=hold p=box e=normal] {note x=540 y=600 hot=1: FOR WHEN I HAVE A PROPER PLACE / DO NOT OPEN} At home, there was a box he had carried through four ~apartments~.
+b20 [hero act=stand p=box e=sad] {text size=56 y=640: 9 YEARS} (pause 1.2) His mother's frying pan. The good knives. He'd been waiting for a bigger ~kitchen~.
+b21 [hero act=reach e=normal p=none] (sfx paper) (pause 0.8) He cut the ~tape~.
+# s06 apartment dawn clear hope | clock=7 things=table@540@1290@0.8@front | hero x=800 act=sit_chair f=-1
+b22 [hero act=sit_chair e=normal] {card TUESDAY, 7:00 AM} {thing plates x=520 y=1162 k=1 front} She had made him take one. Number eleven, with a ~chip~ in it.
+b23 [hero act=sit_chair e=happy] {thing plates x=520 y=1162 k=1 front} {thing egg x=520 y=1152 front} {note x=540 y=600 hot=1: TODAY'S OCCASION / EGG} (sfx chime) (pause 2.0) On it, that Tuesday, was one fried ~egg~.

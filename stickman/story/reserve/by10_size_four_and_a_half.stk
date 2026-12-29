@@ -1,0 +1,48 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0010 | She Sold Shoes for 50 Years. She Remembered Every Foot. | NIGHT | Work | reconciliation
+premise: Hired to empty a closed shoe shop by midnight, Mr Stickman finds fifty years of customer cards with something written on the back of every one, and has to decide whether they are rubbish.
+hook: What was she writing about her customers for fifty years?
+final: A lit shop window at night with a queue of people outside, each holding a small yellowed card.
+synopsis: Mrs Penhale is ninety-nine and her shop is closing. She says she only ever sold shoes. Mr Stickman has until midnight to throw everything out, and then he turns over the first card.
+closing: Who remembers something small about you?
+object: the customer cards
+inspired: https://www.cp24.com/news/world/2026/07/02/at-104-a-baltimore-centenarian-shares-the-mindset-she-credits-for-a-joyful-life/
+tags: stickman, animated story, work, kindness, small business, community, borrowed years, short film
+thumb: b06 | 50 YEARS OF|SECRET NOTES.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast penhale: Mrs Penhale; acc=cardigan; style=topbun; hair=220,216,210; skin=196,144,106; cloth=150,84,60; age=old; soft=1; voice=bf_emma; speed=0.95
+cast tom: Tomas; acc=tie; style=thin; hair=120,112,104; skin=226,178,140; voice=am_onyx
+# s01 lounge night clear quiet | pics=bare things=shoes@700@1290 | penhale x=250 act=stand f=1; hero x=560 act=stand f=-1 p=box
+b01 [hero act=hold p=box e=normal] {card CLEAR BY MIDNIGHT} After fifty years, the shoe shop was closing. Mr Stickman was there to throw it ~away~.
+b02 [penhale act=stand e=normal] {lab penhale=AGE 99} Mrs Penhale was ninety-nine. She had come to hand over the ~keys~.
+b03 [hero act=talk e=normal p=box] @hero Fifty years. You must have some ~stories~.
+b04 [penhale act=shrug e=normal] (pause 0.7) @penhale No. I sold ~shoes~.
+b05 [penhale act=walk to=-200 e=sad; hero act=stand] (sfx door) (pause 0.6) She looked at the shelves once, and went to wait for her ~taxi~.
+# s02 lounge night clear neutral | cut=1 pics=bare things=shoes@700@1290 | hero x=380 act=hold f=1 p=paper
+b06 [hero act=hold p=paper e=normal] {note x=540 y=600 hot=1: TOMAS R. / SIZE 4 1/2} (sfx paper) Under the till were the customer cards. A name. A size. He dropped a hundred in the ~bin~.
+b07 [hero act=hold p=paper e=wide] {note x=540 y=600 hot=2: (OTHER SIDE) / FIRST DAY OF SCHOOL. / SCARED. TIED THEM TWICE.} (sfx paper) (pause 0.8) One landed upside down. First day of school. Scared. Tied them ~twice~.
+b08 [hero act=reach e=wide] {note x=540 y=600 hot=1: SIZE 7, NARROW / JOB INTERVIEW. TOLD HIM HE LOOKED TALL.} (sfx paper) He turned over another. Job interview. Told him he looked ~tall~.
+b09 [hero act=hold p=paper e=sad] {note x=540 y=600 hot=1: SIZE 6 / FOR THE FUNERAL. DID NOT CHARGE.} (sfx paper) (pause 0.9) Size six. For the funeral. Did not ~charge~.
+b10 [hero act=kneel e=wide p=none] {text size=60 y=640: 4,112 CARDS} There were more than four ~thousand~.
+# s03 street night clear quiet | cut=1 | penhale x=300 act=stand f=1; hero x=720 act=stand f=-1 p=paper
+b11 [hero act=talk e=wide p=paper] {card TAXI: 2 MIN} @hero Mrs Penhale! You wrote on the ~back~!
+b12 [penhale act=shrug e=normal] (pause 0.6) @penhale Well, you have to say ~something~ to them. It takes a while to lace a shoe.
+b13 [hero act=talk e=normal p=paper] (pause 0.3) @hero Do they ~know~?
+b14 [penhale act=stand e=sad] (pause 0.9) @penhale Why would they remember me? They were looking at their ~feet~.
+# s04 lounge night clear tense | cut=1 pics=bare things=shoes@700@1290 clock=10 | hero x=380 act=phone f=1 p=phone
+b15 [hero act=think e=sad p=none] {note x=540 y=600 hot=1: NOT EMPTY BY MIDNIGHT = / NO PAY, NO NEXT JOB} (sfx heartbeat) He had two hours, and a shop still ~full~.
+b16 [hero act=stand e=normal] (pause 1.0) He took the cards back out of the ~bin~.
+b17 [hero act=phone p=phone e=normal] {popup hot=1: HELLO, IS THAT TOMAS? / SIZE 4 1/2?} (sfx buzz) Then he started ~calling~.
+b18 [hero act=phone p=phone e=normal] {text size=56 y=640: 10:15   10:40   11:20} Most numbers were dead. Some people hung up. He kept ~dialling~.
+# s05 street night clear hope | cut=1 | tom x=760 act=stand f=-1 p=paper; penhale x=300 act=stand f=1
+b19 [tom act=stand e=normal] {card 11:40 PM} {lab tom=AGE 58} (sfx step) The taxi was late. The man who walked up to her was fifty-eight, and wore a very good ~suit~.
+b20 [tom act=talk e=sad p=paper] {note x=540 y=600 hot=1: SIZE 4 1/2 / SCARED. TIED THEM TWICE.} (pause 0.4) @tom You tied them ~twice~.
+b21 [penhale act=stand e=wide] (pause 1.4) She didn't look at his face. She looked at his ~shoes~.
+b22 [penhale act=point e=happy] (pause 0.5) @penhale You're a ten ~now~.
+b23 [tom act=kneel e=happy] (pause 0.8) @tom Ten and a ~half~.
+# s06 lounge night clear joy | cut=1 pics=bare things=shoes@700@1290 clock=12 | hero x=600 act=stand f=-1 e=normal; penhale x=300 act=stand f=1
+b24 [hero act=stand e=normal] {card MIDNIGHT} (sfx chime) At midnight the shop wasn't ~empty~.
+b25 [hero act=shrug e=happy; penhale e=wide] {text size=56 y=640: PAY: $0} (pause 0.5) @hero They'd like to know if you're ~open~.
+# s07 street night clear joy | | tom x=300 act=hold f=1 p=paper e=happy; hero x=560 act=stand f=1 e=happy; penhale x=820 act=stand f=-1 e=wide
+b26 [penhale act=stand e=wide; tom act=hold p=paper] {note x=540 y=600 hot=1: OPEN / ONE MORE NIGHT} (sfx door) Down the street, in the cold, was a ~queue~. All of them were holding cards.
+b27 [penhale act=point e=happy] {note x=540 y=600 hot=1: OPEN / ONE MORE NIGHT} (pause 1.6) @penhale Size nine. You were getting ~married~.

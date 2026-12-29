@@ -1,0 +1,806 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "bloom": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "card": "FORM 1,000 OF 1,000",
+     "y": 330.0,
+     "key": "o'clock",
+     "text": "Mr Stickman needed one more happy person by five o'clock."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "HAPPINESS SURVEY",
+        "FROM 1 TO 10"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "day",
+     "text": "On a scale of one to ten, how was your day?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "bloom": {
+       "act": "hold",
+       "prop": "ball",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "bloom": "AGE 98"
+     },
+     "pause": 0.6,
+     "speaker": "bloom",
+     "key": "orange",
+     "text": "I had an orange."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "seven",
+     "text": "Is that a seven?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "bloom": {
+       "act": "raise",
+       "prop": "ball",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "11"
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 0.6,
+     "speaker": "bloom",
+     "key": "Eleven",
+     "text": "Eleven."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "9",
+        "10",
+        "(NO MORE BOXES)"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "ten",
+     "text": "He looked for the box. The form stopped at ten."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 250.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "bloom": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "HEALTH",
+        "MONEY",
+        "FAMILY"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "Health",
+     "text": "Let's try it one at a time. Health?"
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "bloom": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "bloom",
+     "key": "Two",
+     "text": "Oh, terrible. I rattle. Two."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook"
+      }
+     },
+     "speaker": "hero",
+     "key": "Money",
+     "text": "Money?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "bloom": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "HEALTH  2",
+        "MONEY  1",
+        "FAMILY  ?"
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "bloom",
+     "key": "money",
+     "text": "What money? One. Put one, to be polite."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "bloom": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "HEALTH  2",
+        "MONEY  1",
+        "FAMILY  ALL GONE"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "bloom",
+     "key": "everyone",
+     "text": "And I've buried everyone."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "one",
+     "text": "So the average is... one."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "bloom": {
+       "act": "hold",
+       "prop": "ball",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "11"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "bloom",
+     "key": "orange",
+     "text": "You're not adding the orange."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 250.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "dent": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "dent": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "card": "4:40 PM",
+     "y": 330.0,
+     "sfx": [
+      "thud"
+     ],
+     "speaker": "dent",
+     "key": "bonus",
+     "text": "There is no eleven. Make it a one, and you get your bonus."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "BONUS: $900",
+        "DUE: 5:00"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "number",
+     "text": "Nine hundred dollars was two months of rent. For one small number."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "dent": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "dent",
+     "key": "confused",
+     "text": "She's alone, she's ill, and she's broke. She's just confused."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "you",
+     "text": "What did you put?"
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "dent": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 70,
+       "y": 600,
+       "text": "MR DENT: 6"
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "dent",
+     "key": "relevant",
+     "text": "That's not relevant."
+    }
+   ],
+   "cut": 1,
+   "clock": 4
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "bloom": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 790,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "angry",
+       "prop": "paper"
+      }
+     },
+     "card": "4:55 PM",
+     "y": 330.0,
+     "speaker": "hero",
+     "key": "orange",
+     "text": "What is so good about an orange?"
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "bloom": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "bloom",
+     "key": "sun",
+     "text": "Sit there. No. There. In the sun."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "normal",
+       "face": -1,
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "orange",
+       "x": 640,
+       "y": 1286,
+       "scale": 1.4,
+       "front": true
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.8,
+     "speaker": "bloom",
+     "key": "anything",
+     "text": "Now, don't do anything else."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "5:00"
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.6,
+     "key": "by",
+     "text": "Five o'clock came. The form was still blank. He heard five o'clock go by."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "bloom": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "bloom",
+     "key": "Well",
+     "text": "Well?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "...10?"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "ten",
+     "text": "It's an orange. It's a ten. Maybe ten."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "bloom": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "bloom",
+     "key": "better",
+     "text": "It's your first one. You'll get better."
+    }
+   ],
+   "cut": 1,
+   "clock": 5,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 250.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "dent": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "hold",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "card": "NEXT MORNING",
+     "y": 330.0,
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "9",
+        "10",
+        "11"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "key": "hand",
+     "text": "He handed in the form, with one box drawn on by hand."
+    },
+    {
+     "id": "b27",
+     "actors": {
+      "dent": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "BONUS: $0"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "dent",
+     "key": "chart",
+     "text": "Nobody is an eleven. This ruins the whole chart."
+    },
+    {
+     "id": "b28",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "face": -1,
+       "expr": "happy",
+       "prop": null
+      },
+      "dent": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "orange",
+       "x": 610,
+       "y": 1286,
+       "scale": 1.4,
+       "front": true
+      },
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "BREAK TIME"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 1.6,
+     "key": "two",
+     "text": "But there was a patch of sun on the floor by the printer, and Mr Stickman had brought two."
+    }
+   ],
+   "clock": 9
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "bloom": {
+   "name": "Mrs Bloom",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "topbun",
+   "hair": [
+    226,
+    226,
+    228
+   ],
+   "skin": [
+    214,
+    160,
+    122
+   ],
+   "cloth": [
+    190,
+    96,
+    60
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.96"
+  },
+  "dent": {
+   "name": "Mr Dent",
+   "acc": [
+    "tie",
+    "glasses"
+   ],
+   "style": "bob",
+   "hair": [
+    60,
+    50,
+    46
+   ],
+   "skin": [
+    236,
+    190,
+    154
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "BY-0008",
+ "title": "She Broke a Happiness Survey With One Orange",
+ "design": "RETRO",
+ "theme": "Work",
+ "ending_type": "reversal",
+ "premise": "Mr Stickman has one form left to finish his happiness survey and earn his bonus, but a ninety-eight-year-old insists that eating an orange scores eleven out of ten.",
+ "hook_question": "What could be worth eleven out of ten?",
+ "final_image": "Mr Stickman on the office floor in a square of sunlight, peeling an orange beside a dead computer.",
+ "synopsis": "The happiness survey goes from one to ten. Mr Stickman needs one last answer by five o'clock. Mrs Bloom, ninety-eight, is happy to help. Her answer does not fit in the box.",
+ "closing_question": "What was your eleven today?",
+ "hero_object": "the orange",
+ "inspired_by": [
+  "https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA",
+  "https://www.simplemost.com/100-year-olds-talk-biggest-regrets-best-advice/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "funny",
+  "happiness",
+  "office life",
+  "small things",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b05",
+  "text": "1 TO 10?|ELEVEN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

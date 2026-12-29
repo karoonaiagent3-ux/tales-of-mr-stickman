@@ -20,7 +20,7 @@ from .render.style import DESIGNS, font, W, H
 from .render import engine
 
 LEAD, PAUSE, MIN_BEAT = 0.25, 0.5, 2.2
-MIN_DUR, MAX_DUR = 120.0, 179.0   # under 3:00 so YouTube treats the vertical upload as a Short
+MIN_DUR, MAX_DUR = 100.0, 179.0   # under 3:00 so YouTube treats the vertical upload as a Short
 END_CARD = 5.0   # long enough to read the closing question
 
 

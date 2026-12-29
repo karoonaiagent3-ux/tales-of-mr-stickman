@@ -1,0 +1,47 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0008 | She Broke a Happiness Survey With One Orange | RETRO | Work | reversal
+premise: Mr Stickman has one form left to finish his happiness survey and earn his bonus, but a ninety-eight-year-old insists that eating an orange scores eleven out of ten.
+hook: What could be worth eleven out of ten?
+final: Mr Stickman on the office floor in a square of sunlight, peeling an orange beside a dead computer.
+synopsis: The happiness survey goes from one to ten. Mr Stickman needs one last answer by five o'clock. Mrs Bloom, ninety-eight, is happy to help. Her answer does not fit in the box.
+closing: What was your eleven today?
+object: the orange
+inspired: https://nzherald.co.nz/lifestyle/a-100-year-olds-advice-on-how-to-find-meaning-at-all-stages-of-life/GUBVSVOT7JELHIOUOPLS72BJMA, https://www.simplemost.com/100-year-olds-talk-biggest-regrets-best-advice/
+tags: stickman, animated story, funny, happiness, office life, small things, borrowed years, short film
+thumb: b05 | 1 TO 10?|ELEVEN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast bloom: Mrs Bloom; acc=cardigan; style=topbun; hair=226,226,228; skin=214,160,122; cloth=190,96,60; age=old; soft=1; voice=bf_emma; speed=0.96
+cast dent: Mr Dent; acc=tie,glasses; style=bob; hair=60,50,46; skin=236,190,154; voice=am_onyx
+# s01 lounge day clear neutral | things=armchair@250@1290 | bloom x=300 act=stand f=1; hero x=790 act=stand f=-1 p=notebook
+b01 [hero act=talk p=notebook e=normal] {card FORM 1,000 OF 1,000|y=330} Mr Stickman needed one more happy person by five ~o'clock~.
+b02 [hero act=hold p=notebook e=normal] {note x=540 y=600 hot=1: HAPPINESS SURVEY / FROM 1 TO 10} @hero On a scale of one to ten, how was your ~day~?
+b03 [bloom act=hold p=ball e=happy] {lab bloom=AGE 98} (pause 0.6) @bloom I had an ~orange~.
+b04 [hero act=stand e=normal] (pause 0.5) @hero Is that a ~seven~?
+b05 [bloom act=raise p=ball e=happy] {text size=90 y=600 hot: 11} (sfx ding) (pause 0.6) @bloom ~Eleven~.
+b06 [hero act=shrug e=sad] {note x=540 y=600 hot=2: 9 / 10 / (NO MORE BOXES)} (sfx buzz) He looked for the box. The form stopped at ~ten~.
+# s02 lounge day clear quiet | cut=1 things=armchair@250@1290 | bloom x=300 act=stand f=1; hero x=790 act=stand f=-1 p=notebook
+b07 [hero act=talk e=normal] {note x=540 y=600 hot=2: HEALTH / MONEY / FAMILY} @hero Let's try it one at a time. ~Health~?
+b08 [bloom act=stand e=happy] (pause 0.4) @bloom Oh, terrible. I rattle. ~Two~.
+b09 [hero act=hold p=notebook] @hero ~Money~?
+b10 [bloom act=shrug e=happy] {note x=540 y=600 hot=1: HEALTH  2 / MONEY  1 / FAMILY  ?} (pause 0.4) @bloom What ~money~? One. Put one, to be polite.
+b11 [bloom act=stand e=normal] {note x=540 y=600 hot=2: HEALTH  2 / MONEY  1 / FAMILY  ALL GONE} (pause 0.8) @bloom And I've buried ~everyone~.
+b12 [hero act=stand e=sad] (pause 0.9) @hero So the average is... ~one~.
+b13 [bloom act=hold p=ball e=normal] {text size=90 y=600 hot: 11} (pause 0.6) @bloom You're not adding the ~orange~.
+# s03 office day clear tense | cut=1 clock=4 | dent x=300 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b14 [dent act=point e=angry] {card 4:40 PM|y=330} (sfx thud) @dent There is no eleven. Make it a one, and you get your ~bonus~.
+b15 [hero act=hold p=paper e=sad] {note x=540 y=600 hot=1: BONUS: $900 / DUE: 5:00} (sfx paper) Nine hundred dollars was two months of rent. For one small ~number~.
+b16 [dent act=talk e=normal] (pause 0.4) @dent She's alone, she's ill, and she's broke. She's just ~confused~.
+b17 [hero act=think e=sad] (pause 0.9) @hero What did ~you~ put?
+b18 [dent act=stand e=wide] {text size=70 y=600: MR DENT: 6} (pause 1.0) @dent That's not ~relevant~.
+# s04 lounge dusk clear warm | cut=1 clock=5 things=armchair@250@1290 | bloom x=300 act=stand f=1; hero x=790 act=stand f=-1 p=paper
+b19 [hero act=talk e=angry p=paper] {card 4:55 PM|y=330} @hero What is so good about an ~orange~?
+b20 [bloom act=point e=happy] (pause 0.5) @bloom Sit there. No. There. In the ~sun~.
+b21 [hero act=sit_floor e=normal f=-1 p=none] {thing orange x=640 y=1286 s=1.4 front} (sfx pop) (pause 0.8) @bloom Now, don't do ~anything~ else.
+b22 [hero act=sit_floor e=closed] {text size=60 y=600: 5:00} (sfx chime) (pause 1.6) Five o'clock came. The form was still blank. He heard five o'clock go ~by~.
+b23 [bloom act=stand e=happy] (pause 0.5) @bloom ~Well~?
+b24 [hero act=sit_floor e=happy] {text size=90 y=600 hot: ...10?} (pause 0.7) @hero It's an orange. It's a ten. Maybe ~ten~.
+b25 [bloom act=shrug e=happy] (pause 0.5) @bloom It's your first one. You'll get ~better~.
+# s05 office day clear hope | clock=9 | dent x=250 act=stand f=1; hero x=760 act=hold f=-1 p=notebook
+b26 [hero act=hold p=pen e=normal] {card NEXT MORNING|y=330} {note x=540 y=600 hot=2: 9 / 10 / 11} (sfx stamp) He handed in the form, with one box drawn on by ~hand~.
+b27 [dent act=point e=angry] {text size=60 y=600: BONUS: $0} (pause 0.4) @dent Nobody is an eleven. This ruins the whole ~chart~.
+b28 [hero act=sit_floor f=-1 e=happy p=none; dent act=stand e=wide] {thing orange x=610 y=1286 s=1.4 front} {text size=60 y=600: BREAK TIME} (sfx pop) (pause 1.6) But there was a patch of sun on the floor by the printer, and Mr Stickman had brought ~two~.

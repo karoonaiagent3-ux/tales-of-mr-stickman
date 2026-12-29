@@ -3,7 +3,7 @@
     python -m stickman.story.lint stickman/story/reserve/*.stk     # or *.json
 
 Rules (errors block a story from production; warnings are printed only):
-- short and brisk: 240-400 spoken words, at most 34 beats, estimated runtime under YouTube's 3-minute Shorts limit
+- short and brisk: 200-400 spoken words, at most 34 beats, estimated runtime under YouTube's 3-minute Shorts limit
 - backstory at most 35% of the words, and a promise line before the first flashback card
 - end on an image, a line of dialogue or a choice; never on narration that states the moral
 - leave one honest question: closing_question (shown on the end card, pinned, first line of the description)
@@ -20,7 +20,7 @@ from pathlib import Path
 WPS = 3.0                  # Kokoro words/second of trimmed speech at speed 1.08 (measured 3.09 on TMS-0001; 2.83 at 0.95)
 LEAD, PAUSE, MIN_BEAT, END_CARD = 0.25, 0.5, 2.2, 5.0
 MAX_RUNTIME = 172.0        # leaves margin under 179 s (build.MAX_DUR) for voice-speed variance
-WORDS = (240, 400)      # the owner is happy with shorter episodes (2026-12-29)
+WORDS = (200, 400)      # the owner is happy with shorter episodes (2026-12-29)
 MAX_BEATS = 34
 BACKSTORY_MAX = 0.35
 ENDINGS = ["reversal", "reconciliation", "quiet loss", "second chance", "bittersweet realization", "open choice"]

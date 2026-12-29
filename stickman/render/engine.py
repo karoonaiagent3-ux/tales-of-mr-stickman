@@ -249,6 +249,9 @@ def fade_alpha(img, a):
 
 
 # --------------------------------------------------------------------------- the renderer
+OUTDOORS = {"street", "park", "rooftop", "hilltop", "beach", "lake", "void"}
+
+
 class Renderer:
     def __init__(self, manifest):
         self.m = manifest
@@ -387,6 +390,8 @@ class Renderer:
         self._paste_things(frame, si, bi, False, t, int(cx) + jx)
         # weather
         wth = sc.get("weather", "clear")
+        if sc["location"] not in OUTDOORS:  # rain and snow stay behind the window glass
+            wth = "clear"
         if wth in ("rain", "snow") or D.name == "SPOT":
             d = ImageDraw.Draw(frame)
             r = np.random.default_rng(si * 7 + 1)
@@ -560,12 +565,15 @@ class Renderer:
         kind = sh.get("kind")
         D = self.D
         if kind == "popup":  # phone-screen card
-            x0, y0, iw, ih = sh.get("x", 560), sh.get("y", 640), 300, 460
+            f, L_ = font(D.lab_font, 30), sh.get("lines", [])  # a banner sized to its text, above the heads
+            iw = int(max([300] + [f.getlength(l.upper() if D.caps_upper else l) + 90 for l in L_]))
+            ih = 118 + 64 * len(L_)
+            x0, y0 = sh.get("x", 540 - iw // 2), sh.get("y", 545)
             o.rounded_rectangle([x0, y0, x0 + iw, y0 + ih], radius=28, fill=(14, 16, 22, int(245 * a)), outline=(200, 220, 240, int(255 * a)), width=4)
-            o.rounded_rectangle([x0 + 16, y0 + 40, x0 + iw - 16, y0 + ih - 40], radius=12, fill=(30, 40, 60, int(255 * a)) if D.name != "RETRO" else (25, 25, 25, int(255 * a)))
+            o.rounded_rectangle([x0 + 16, y0 + 28, x0 + iw - 16, y0 + ih - 28], radius=12, fill=(30, 40, 60, int(255 * a)) if D.name != "RETRO" else (25, 25, 25, int(255 * a)))
             for j, ln in enumerate(sh.get("lines", [])):
                 col = D.key if j == sh.get("hot", -1) else (232, 236, 242)
-                self._text(o, x0 + iw / 2, y0 + 100 + j * 64, ln.upper() if D.caps_upper else ln, 30, col, a, D.lab_font, stroke=False)
+                self._text(o, x0 + iw / 2, y0 + 90 + j * 64, ln.upper() if D.caps_upper else ln, 30, col, a, D.lab_font, stroke=False)
         elif kind == "note":
             x, y = sh.get("x", 540), sh.get("y", 760)
             f = font(D.lab_font, 30)

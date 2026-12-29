@@ -158,8 +158,9 @@ def draw_thing(P, it):
             _txt(P, x - 60, top + 22, "LAST BUS", 22, (255, 240, 200))
         else:
             P.R(x + 70, top + 30, x + w / 2 - 24, top + 118, (30, 40, 56), raw=True)
-            _txt(P, x - 74, top + 90, "PICTURES", 32, (60, 50, 50) if not P.retro else (200, 200, 200))
-            _txt(P, x - 74, top + 128, "HUNG", 32, (60, 50, 50) if not P.retro else (200, 200, 200))
+            w1, w2 = (str(it.get("sign", "PICTURES_HUNG")).split("_") + [""])[:2]
+            _txt(P, x - 74, top + 90, w1, 32, (60, 50, 50) if not P.retro else (200, 200, 200))
+            _txt(P, x - 74, top + 128, w2, 32, (60, 50, 50) if not P.retro else (200, 200, 200))
             if it.get("rider"):  # someone already sitting in the passenger seat
                 P.E(x + 112, top + 46, x + 158, top + 92, (238, 238, 238), raw=True); P.E(x + 104, top + 36, x + 136, top + 66, (150, 150, 158), raw=True)
                 P.E(x + 136, top + 62, x + 143, top + 72, (20, 20, 26), ol=False, raw=True); P.R(x + 112, top + 92, x + 160, top + 118, (170, 170, 176), raw=True)
@@ -169,7 +170,57 @@ def draw_thing(P, it):
     elif n == "caketable":
         P.R(x - 120, y - 118, x + 120, y - 104, WOOD); P.R(x - 104, y - 104, x - 92, y, (110, 76, 50)); P.R(x + 92, y - 104, x + 104, y, (110, 76, 50))
         P.R(x - 66, y - 172, x + 66, y - 118, (240, 200, 160)); P.R(x - 44, y - 216, x + 44, y - 172, (250, 235, 240))
-        for j, dx in enumerate((-24, 0, 24)):
-            _txt(P, x + dx, y - 238, "100"[j], 40, (255, 200, 90) if not P.retro else (255, 96, 96))
+        num = str(it.get("n", 100))
+        for j, ch in enumerate(num):
+            _txt(P, x + (j - (len(num) - 1) / 2) * 24, y - 238, ch, 40, (255, 200, 90) if not P.retro else (255, 96, 96))
     elif n == "photo":
         picture(P, x, y, it.get("w", 230), it.get("h", 180), it.get("pic"), hot=it.get("hot", False))
+    elif n == "shoebox":  # on a surface at y
+        P.R(x - 60 * s, y - 52 * s, x + 60 * s, y, (190, 140, 90)); P.R(x - 66 * s, y - 66 * s, x + 66 * s, y - 46 * s, (214, 166, 110))
+        P.R(x - 24 * s, y - 34 * s, x + 24 * s, y - 14 * s, (244, 238, 220), raw=not P.retro)
+    elif n == "slip":  # a paper slip lying on something at y
+        P.PG([(x - 34 * s, y - 6), (x + 26 * s, y - 12), (x + 36 * s, y), (x - 26 * s, y + 4)], (244, 238, 220), raw=not P.retro)
+    elif n == "boat":  # draw in front: people sit behind its side
+        P.PG([(x - 400 * s, y - 120), (x + 400 * s, y - 120), (x + 310 * s, y + 40), (x - 310 * s, y + 40)], (150, 96, 60))
+        P.PG([(x - 412 * s, y - 138), (x + 412 * s, y - 138), (x + 404 * s, y - 108), (x - 404 * s, y - 108)], (186, 128, 84))
+        P.LN([(x - 360 * s, y - 50), (x + 360 * s, y - 50)], (116, 72, 46), 6)
+        for k in (-1, 0, 1):
+            P.LN([(x + k * 260 - 90, y + 58 + abs(k) * 8), (x + k * 260 + 90, y + 58 + abs(k) * 8)], (150, 196, 220), 6)
+    elif n == "rod":  # a fishing rod held at (x, y); d=-1 leans left
+        d = it.get("d", 1)
+        P.LN([(x, y), (x + d * 190, y - 210)], (170, 120, 70), 9); P.LN([(x + d * 190, y - 210), (x + d * 226, y + 270)], (220, 226, 232), 3)
+        P.E(x + d * 226 - 11, y + 262, x + d * 226 + 11, y + 284, (226, 70, 60), raw=True)
+    elif n == "shoes":  # a wall of shoe boxes and pairs
+        for row in range(4):
+            P.R(x - 330, y - 150 - row * 150, x + 330, y - 138 - row * 150, WOOD)
+            for k in range(5):
+                bx = x - 300 + k * 124
+                col = [(196, 80, 70), (84, 120, 180), (214, 176, 90), (110, 150, 110), (150, 110, 160)][(k * 2 + row) % 5]
+                if (k + row) % 2:
+                    P.R(bx, y - 210 - row * 150, bx + 100, y - 150 - row * 150, col)
+                else:
+                    P.PG([(bx + 8, y - 150 - row * 150), (bx + 92, y - 150 - row * 150), (bx + 88, y - 172 - row * 150), (bx + 46, y - 184 - row * 150), (bx + 36, y - 208 - row * 150), (bx + 8, y - 208 - row * 150)], col)
+    elif n == "plates":  # a stack on a surface at y; k = how many
+        for j in range(int(it.get("k", 6))):
+            P.E(x - 62 * s, y - 16 - j * 9, x + 62 * s, y - j * 9, (232, 238, 246)); P.E(x - 40 * s, y - 12 - j * 9, x + 40 * s, y - 4 - j * 9, (120, 160, 214), ol=False)
+    elif n == "shards":
+        for dx, dy, r in ((-70, 0, 20), (-30, -6, 26), (14, 0, 18), (50, -4, 24), (88, 0, 14)):
+            P.PG([(x + dx - r, y + dy), (x + dx + r * .3, y + dy - r), (x + dx + r, y + dy)], (232, 238, 246))
+    elif n == "orange":
+        P.E(x - 26 * s, y - 52 * s, x + 26 * s, y, (246, 150, 40), raw=True); P.E(x + 2 * s, y - 62 * s, x + 24 * s, y - 48 * s, (90, 150, 70), raw=True)
+    elif n == "salt":  # k jars of salt in a cupboard centred on (x, y)
+        P.R(x - 260, y - 250, x + 260, y + 10, (120, 84, 58))
+        for row in range(2):
+            P.R(x - 244, y - 126 + row * 122, x + 244, y - 118 + row * 122, WOOD)
+            for j in range(7):
+                bx = x - 226 + j * 66
+                P.R(bx, y - 206 + row * 122, bx + 48, y - 126 + row * 122, (240, 240, 244)); P.R(bx + 6, y - 222 + row * 122, bx + 42, y - 206 + row * 122, (90, 130, 190))
+    elif n == "bike":
+        c = (90, 150, 210) if not P.retro else (220, 220, 220)
+        for k in (-1, 1):
+            P.d.ellipse([(x + k * 92 * s - 58 * s) * SS, (y - 116 * s) * SS, (x + k * 92 * s + 58 * s) * SS, y * SS], outline=P.raw((40, 40, 48) if not P.retro else (200, 200, 200)), width=int(9 * s * SS))
+        P.LN([(x - 92 * s, y - 58 * s), (x - 36 * s, y - 150 * s), (x + 60 * s, y - 150 * s), (x, y - 58 * s), (x - 92 * s, y - 58 * s)], c, 10)
+        P.LN([(x, y - 58 * s), (x - 42 * s, y - 172 * s)], c, 9); P.LN([(x + 92 * s, y - 58 * s), (x + 54 * s, y - 186 * s), (x + 84 * s, y - 196 * s)], c, 9)
+        P.R(x - 66 * s, y - 182 * s, x - 18 * s, y - 170 * s, (40, 34, 34))
+    elif n == "egg":  # fried, on a plate at y
+        P.E(x - 40 * s, y - 14 * s, x + 40 * s, y + 2, (252, 250, 240), raw=True); P.E(x - 14 * s, y - 20 * s, x + 16 * s, y - 4 * s, (250, 180, 50), raw=True)

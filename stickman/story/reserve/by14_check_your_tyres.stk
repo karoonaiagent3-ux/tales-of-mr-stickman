@@ -1,0 +1,44 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0014 | His Dad Only Ever Texted About Tyres | SPOT | Relationships | reconciliation
+premise: Night porter Mr Stickman takes down a letter for a ninety-three-year-old who cannot say one particular thing to his son, only a list of repairs, and recognises the messages on his own phone.
+hook: How do you say it, if you have never once said it?
+final: Mr Stickman crouched by a car with nothing wrong with it, reading a message from his father, who is on his way with a pump.
+synopsis: Mr Crane wants to write to his son. He dictates a list: a bike, a gutter, a boiler. Mr Stickman keeps waiting for the important part. On his own phone there are six years of messages from his father, and every one is about the car.
+closing: How does someone in your family say it without saying it?
+object: the letter that is only a list of repairs
+inspired: https://www.cnbc.com/2019/07/03/advice-from-90-year-olds-how-to-live-a-long-happy-and-regret-free-life.html
+tags: stickman, animated story, fathers and sons, family, love, dad texts, borrowed years, short film
+thumb: b02 | DAD: CHECK|YOUR TYRES.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast crane: Mr Crane; acc=cardigan; style=thin; hair=214,214,216; skin=228,180,144; cloth=96,120,150; age=old; voice=bm_daniel; speed=0.93
+# s01 hospital night clear quiet | clock=2 | hero x=700 act=phone f=-1 p=phone; crane x=300 act=sit_chair f=1
+b01 [hero act=phone p=phone e=normal] {popup hot=1: DAD: / CHECK YOUR TYRES.} (sfx buzz) In six years, Mr Stickman's father had never sent him a message that wasn't about the ~car~.
+b02 [hero act=phone p=phone e=sad] {popup hot=2: DAD: HOW'S THE OIL? / DAD: COLD TONIGHT. TYRES. / DAD: DON'T TRUST THAT GARAGE.} (pause 0.6) He never knew what to ~answer~. So mostly he didn't.
+b03 [crane act=sit_chair e=normal] {lab crane=AGE 93} @crane Porter. Have you got a ~pen~?
+b04 [hero act=stand e=normal p=pen] {card 2:10 AM} (sfx step) Mr Crane couldn't sleep, and his hands shook. He wanted to write to his ~son~.
+# s02 hospital night clear neutral | cut=1 clock=2 | hero x=740 act=write f=-1 p=notebook; crane x=300 act=sit_chair f=1
+b05 [crane act=sit_chair e=normal] {note x=540 y=600 hot=1: DEAR PETER, / 1969. FIXED YOUR BIKE.} (sfx paper) @crane Dear Peter. Nineteen sixty-nine. I fixed your ~bike~.
+b06 [hero act=write p=notebook e=normal] (pause 0.4) @hero Lovely. And ~then~?
+b07 [crane act=sit_chair e=normal] {note x=540 y=600 hot=2: 1974. YOUR GUTTER. / 1983. DROVE 200 MILES. / YOUR BOILER.} (pause 0.4) @crane Your gutter. Then your boiler. That was two hundred miles, in the ~snow~.
+b08 [hero act=write p=notebook e=normal] {note x=540 y=600 hot=1: 31 REPAIRS / PAGE 2} By three o'clock, they had thirty-one ~repairs~.
+b09 [hero act=stand e=normal] (pause 0.6) @hero Mr Crane, is there anything you want to ~say~ to him?
+b10 [crane act=sit_chair e=wide] {text size=60 y=640: ...} (pause 1.4) @crane I've just ~said~ it. Thirty-one times.
+# s03 hospital night clear sad | cut=1 clock=3 | hero x=740 act=stand f=-1 p=paper; crane x=300 act=sit_chair f=1
+b11 [hero act=stand e=sad p=paper] {note x=540 y=600 hot=1: LOVE, / DAD ?} (pause 0.5) @hero I could just put the word at the ~bottom~.
+b12 [crane act=sit_chair e=sad] (pause 1.0) @crane My father shook my hand. Once. At the ~station~.
+b13 [crane act=sit_chair e=normal] {text size=56 y=640: 60 YEARS LATE} (pause 0.8) @crane If I write it now, he'll think I'm ~dying~.
+b14 [hero act=stand e=wide p=paper] (pause 1.3) @hero Are ~you~?
+b15 [crane act=sit_chair e=happy] (pause 0.7) @crane Put ~regards~.
+b16 [hero act=write e=normal p=notebook] {note x=540 y=600 hot=1: REGARDS, / DAD} (sfx paper) (pause 0.6) He put ~regards~.
+# s04 hospital dusk clear warm | clock=6 things=bike@850@1290@1.1 | crane x=280 act=sit_chair f=1; hero x=590 act=stand f=-1 p=paper
+b17 [hero act=stand e=normal] {card FOUR DAYS LATER} (sfx door) The answer didn't come in an ~envelope~.
+b18 [hero act=point f=1 e=wide; crane e=wide] (pause 1.2) It was a boy's bicycle, very old. The chain had just been ~oiled~.
+b19 [hero act=hold f=-1 p=paper e=normal] {note x=540 y=600 hot=1: DAD, / BRAKE'S LOOSE. CAN YOU LOOK AT IT? / HERE UNTIL SUNDAY. PETER} (sfx paper) @hero "Dad. The brake's loose. Can you look at it? I'm here until ~Sunday~."
+b20 [crane act=sit_chair e=closed] (pause 1.8) Mr Crane read it for a long ~while~.
+b21 [crane act=sit_chair e=happy] (pause 0.6) @crane There's nothing ~wrong~ with that brake.
+# s05 street night clear quiet | cut=1 things=van@760@1330@sign=OLD_BANGER | hero x=320 act=stand f=1 p=phone
+b22 [hero act=phone p=phone e=normal] {popup hot=1: DAD: / FROST TONIGHT. TYRES.} (sfx buzz) His shift ended at ten. It was minus ~two~.
+b23 [hero act=kneel e=normal p=none] (pause 1.2) He'd had the tyres checked on ~Monday~. They were perfect.
+b24 [hero act=phone p=phone e=normal] {popup hot=1: YOU: / FRONT LEFT LOOKS LOW.} (sfx heartbeat) He got down and looked at them ~anyway~. Then he wrote back.
+b25 [hero act=phone p=phone e=wide] {popup hot=1: DAD: / ...} (pause 1.6) Three dots. They stopped. They ~started~ again.
+b26 [hero act=phone p=phone e=happy] {popup hot=1: DAD: / DON'T DRIVE. I'M BRINGING THE PUMP.} (sfx chime) (pause 2.0) @hero It's a hundred and ten ~miles~, Dad.

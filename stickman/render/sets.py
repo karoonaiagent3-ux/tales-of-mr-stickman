@@ -645,21 +645,41 @@ def loc_duplex(P, sc):
     return L
 
 
+def loc_lake(P, sc):
+    """open water with hills behind; stand things=boat@540@1290@front on it."""
+    L = sky(P, 0, 1000, seed=sc.get("seed", 12), skyline=False)
+    P.PG([(-10, 940), (180, 800), (380, 900), (620, 760), (860, 890), (W + 10, 800), (W + 10, 1010), (-10, 1010)], (62, 92, 84))
+    P.R(-10, 1000, W + 10, H, (48, 92, 128))
+    r = _rng(3)
+    for yy in range(1030, H, 46):
+        for _ in range(3):
+            x = r.uniform(-40, W); w = r.uniform(50, 170) * (0.6 + (yy - 1000) / 900)
+            P.LN([(x, yy), (x + w, yy)], (96, 146, 180), 4)
+    L.append(("pool", 540, 1180, 420, 160, WARM, 0.16))
+    P.LABEL(300, 1420, "the lake")
+    return L
+
+
 def loc_landing(P, sc):
     """top of a stairwell, a front door standing open."""
     L = []
     wall(P, 470, (120, 124, 116), pattern="panel")
     P.R(560, 660, 900, GY, (96, 66, 48)); P.R(584, 684, 876, GY, (236, 196, 130))  # doorway, lit room behind
     P.R(600, 700, 860, GY, (206, 170, 120), ol=False)
-    P.PG([(876, 684), (1010, 720), (1010, GY + 40), (876, GY)], (130, 70, 56))  # open door
-    P.E(980, 980, 1000, 1000, (230, 200, 110))
+    if sc.get("shut"):  # closed, with the light on behind it
+        P.R(584, 684, 876, GY - 12, (130, 70, 56)); P.R(620, 730, 840, 940, (114, 60, 48)); P.R(620, 990, 840, 1230, (114, 60, 48))
+        P.E(836, 960, 860, 984, (230, 200, 110)); P.R(584, GY - 12, 876, GY, (255, 226, 150), ol=False, raw=True)
+        P.R(640, 600, 820, 644, (255, 226, 150), raw=True)  # lit window over the door
+    else:
+        P.PG([(876, 684), (1010, 720), (1010, GY + 40), (876, GY)], (130, 70, 56))  # open door
+        P.E(980, 980, 1000, 1000, (230, 200, 110))
     P.R(940, 820, 972, 852, (230, 200, 110))
     P.PG([(-10, GY), (330, GY), (240, GY + 90), (-10, GY + 90)], (60, 56, 54))  # stairs going down
     for k in range(5):
         P.LN([(20 + k * 62, GY - 190 + k * 8), (20 + k * 62, GY)], (90, 70, 56), 6)
     P.LN([(-10, GY - 196), (330, GY - 150)], (150, 105, 70), 14)
     floor(P, GY, "tiles", (130, 124, 116))
-    L += [("rect", 590, 690, 870, GY, WARM, 0.4), ("pool", 720, GY + 40, 300, 80, WARM, 0.3), ("pool", 220, 520, 240, 160, WARM, 0.2)]
+    L += [("rect", 590, 690, 870, GY, WARM, 0.08 if sc.get("shut") else 0.4), ("pool", 720, GY + 40, 300, 80, WARM, 0.3), ("pool", 220, 520, 240, 160, WARM, 0.2)]
     P.LABEL(300, GY + 40, "landing")
     return L
 
@@ -720,7 +740,7 @@ def loc_lounge(P, sc):
 WOOD_C = (150, 105, 70)
 
 LOCATIONS = {
-    "duplex": loc_duplex, "landing": loc_landing, "library": loc_library, "lounge": loc_lounge,
+    "duplex": loc_duplex, "lake": loc_lake, "landing": loc_landing, "library": loc_library, "lounge": loc_lounge,
     "bedroom": loc_bedroom, "apartment": loc_apartment, "office": loc_office, "classroom": loc_classroom,
     "hallway": loc_hallway, "stage": loc_stage, "cafe": loc_cafe, "street": loc_street, "park": loc_park,
     "rooftop": loc_rooftop, "station": loc_station, "gym": loc_gym, "hospital": loc_hospital,
