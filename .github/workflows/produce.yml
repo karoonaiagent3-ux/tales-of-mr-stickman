@@ -40,7 +40,7 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
       - run: pip install -r requirements.txt
       - uses: actions/cache@v4
-        with: {path: .models, key: kokoro-v1.0-int8}
+        with: {path: .models, key: kokoro-v1.0-fp32}
       - run: bash scripts/fetch_models.sh .models
       - run: python -m stickman.cli render --slot ${{ matrix.slot }}
       - if: always()

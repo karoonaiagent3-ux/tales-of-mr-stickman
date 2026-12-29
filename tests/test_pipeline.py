@@ -372,3 +372,44 @@ def test_restock_skips_when_stock_ok(env):
     g.drive_list = lambda parent: []
     ctx.S["writer"]["min_stock"] = 2
     assert cli.cmd_restock(ctx, DAY) == 0
+
+
+def test_plan_never_repeats_yesterdays_stories(tmp_path):
+    from datetime import date
+    from stickman.ops.state import history_window
+    st = {"history": [], "posts": {"TMS-0001:youtube": {"state": "public"}, "TMS-0002:facebook": {"state": "public"}}, "batches": {"2026-12-17": {"plan": {
+        "1": {"episode_id": "TMS-0009", "manifest": {"episode_id": "TMS-0009", "premise": "never posted"}}}}, "2026-12-18": {"plan": {
+        "1": {"episode_id": "TMS-0001", "manifest": {"episode_id": "TMS-0001", "premise": "a torn letter", "theme": "t", "ending_type": "e"}},
+        "2": {"episode_id": "TMS-0002", "manifest": {"episode_id": "TMS-0002", "premise": "an old radio", "theme": "u", "ending_type": "f"}}}},
+        "2026-12-19": {"plan": {"1": {"episode_id": "TMS-0003", "manifest": {"episode_id": "TMS-0003", "premise": "x"}}}}}}
+    ids = [h["episode_id"] for h in history_window(st, date(2026, 12, 19))]
+    assert ids == ["TMS-0001", "TMS-0002"]
+
+
+def test_caption_band_safe_for_every_design():
+    from stickman.ops import qc
+    for d in ("SPOT", "NIGHT", "RETRO"):
+        assert qc.caption_safety({"design": d}) == [], d
+
+
+def test_redo_day_moves_slots_and_clears_batch(env, monkeypatch):
+    ctx, g, fb, store = env
+    monkeypatch.setenv("STICKMAN_SLOT_TIMES", "21:30,21:53")
+    cli.cmd_redo_day(ctx, DAY)
+    st = store.load()
+    assert "2026-12-18" not in st["batches"]
+    sc = cli.slots_cfg(ctx, DAY)
+    assert sc["1"]["publish"].strftime("%H:%M") == "21:30" and sc["2"]["cutoff"].strftime("%H:%M") == "21:43"
+
+
+def test_post_now_schedules_owner_approved_batch(env, monkeypatch):
+    ctx, g, fb, store = env
+    monkeypatch.setenv("STICKMAN_POST_DATE", "2026-12-18")
+    monkeypatch.setenv("STICKMAN_POST_AT", "2026-12-19T09:10,2026-12-19T09:33")
+    from datetime import datetime as dt
+    now = dt(2026, 12, 19, 8, 35, tzinfo=C.BKK).astimezone(C.UTC if hasattr(C, "UTC") else __import__("datetime").timezone.utc)
+    cli.cmd_post_now(ctx, now=now)
+    st = store.load()
+    assert st["batches"]["2026-12-18"]["slots"]["1"]["decision"] == "approved"
+    assert len(fb.uploads) == 2
+    assert {p["state"] for p in st["posts"].values()} == {"scheduled"}

@@ -92,10 +92,18 @@ def phone_preview(episode_mp4, out_png, t=2.0):
 
 def caption_safety(manifest):
     """captions/cards are drawn at fixed design positions; verify they sit inside the safe area."""
-    from ..render.engine import CAP_Y
-    y = CAP_Y[manifest["design"]]
+    from ..render.engine import CAP_Y, render_caption_img
+    from ..render.style import DESIGNS
+    d = manifest["design"]
+    y = CAP_Y[d]
+    D = DESIGNS[d] if isinstance(DESIGNS, dict) else [x for x in DESIGNS if x.name == d][0]
     issues = []
-    if not (SAFE["top"] <= y - 60 and y + 140 <= SAFE["bottom"]):
+    if d == "RETRO":  # centred band: measure the tallest caption this design allows
+        h = render_caption_img(["X"] * D.caption_lines, D, None, 40).height
+        top, bottom = y - h // 2, y + h - h // 2
+    else:
+        top, bottom = y - 60, y + 140
+    if not (SAFE["top"] <= top and bottom <= SAFE["bottom"]):
         issues.append(f"caption band at y={y} outside safe area")
     return issues
 

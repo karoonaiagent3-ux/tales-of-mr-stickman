@@ -20,7 +20,7 @@ import shutil
 import sys
 import tempfile
 import traceback
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from .ops import config as C
@@ -73,9 +73,19 @@ class Ctx:
         return fid
 
 
-def slots_cfg(ctx, day):
+def slots_cfg(ctx, day, st=None):
     out = {}
-    for s in ctx.S["schedule"]["slots"]:
+    if st is None:
+        try:
+            st = ctx.st().load()
+        except Exception:
+            st = {}
+    override = (st or {}).get("slot_override", {}).get(day.isoformat())
+    for s in override or ctx.S["schedule"]["slots"]:
+        if s.get("publish_at"):  # an exact time, possibly on a later day (owner-approved catch-up)
+            pub = datetime.fromisoformat(s["publish_at"])
+            out[str(s["slot"])] = dict(publish=pub, cutoff=pub - timedelta(minutes=10))
+            continue
         out[str(s["slot"])] = dict(publish=C.slot_time(day, s["publish"]), cutoff=C.slot_time(day, s["cutoff"]))
     return out
 
@@ -182,10 +192,13 @@ def cmd_register(ctx, day=None, results=None):
         results = {}
         try:
             rid = ctx.folder("results", key)
-            for f in ctx.g.drive_list(rid):
+            for f in sorted(ctx.g.drive_list(rid), key=lambda f: f.get("createdTime", "")):  # newest result wins
                 pth = ctx.work / f["name"]
                 ctx.g.drive_download(f["id"], pth)
                 r = json.loads(pth.read_text())
+                planned = (b["plan"].get(r["slot"]) or {}).get("episode_id")
+                if r.get("episode_id") != planned:
+                    continue  # a result left over from an earlier plan of the same day
                 results[r["slot"]] = r
         except Exception as e:
             log(f"results unavailable: {type(e).__name__}")
@@ -207,7 +220,72 @@ def cmd_register(ctx, day=None, results=None):
     log("registered: " + ", ".join(f"{s}={v['status']}" for s, v in b["slots"].items()))
 
 
+def cmd_redo_day(ctx, day=None):
+    """manual recovery: drop today's batch (plan, approval email, decisions) so plan/render/approval run again,
+    publishing at the times in STICKMAN_SLOT_TIMES ("HH:MM,HH:MM"; each cutoff is 10 minutes before).
+    Posts that already went out are kept, and stories planned earlier stay used."""
+    day = day or C.bkk_today()
+    times = [t.strip() for t in os.environ.get("STICKMAN_SLOT_TIMES", "").split(",") if t.strip()]
+    if len(times) != 2:
+        raise SystemExit("set STICKMAN_SLOT_TIMES to two HH:MM times")
+    st = ctx.st().load()
+    key = day.isoformat()
+    old = st["batches"].pop(key, None)
+    for v in ((old or {}).get("slots") or {}).values():
+        ep = st["episodes"].get(v.get("episode_id") or "")
+        if ep and ep.get("date") == key and ep.get("status") in ("ready", "approved", "held"):
+            ep["status"] = "replaced"
+    slots = []
+    for i, t in enumerate(times, 1):
+        hh, mm = map(int, t.split(":"))
+        cut = (hh * 60 + mm - 10)
+        slots.append({"slot": i, "publish": f"{hh:02d}:{mm:02d}", "cutoff": f"{cut // 60:02d}:{cut % 60:02d}"})
+    st.setdefault("slot_override", {})[key] = slots
+    ctx.st().save(st)
+    log(f"redo {key}: batch cleared; slots " + ", ".join(f"{x['slot']} at {x['publish']} (cutoff {x['cutoff']})" for x in slots))
+
+
+def cmd_post_now(ctx, now=None):
+    """owner-approved catch-up: the owner approved a ready batch in chat, so record that approval and schedule
+    its ready slots at the exact Bangkok times in STICKMAN_POST_AT ("YYYY-MM-DDTHH:MM,..."). STICKMAN_POST_DATE names the batch."""
+    now = now or C.now_utc()
+    key = os.environ["STICKMAN_POST_DATE"]
+    times = [t.strip() for t in os.environ["STICKMAN_POST_AT"].split(",") if t.strip()]
+    st = ctx.st().load()
+    b = st["batches"][key]
+    over = []
+    for i, t in enumerate(times, 1):
+        pub = datetime.fromisoformat(t).replace(tzinfo=C.BKK)
+        if pub < now + timedelta(minutes=25):
+            raise SystemExit(f"slot {i} time {t} is too soon (Facebook needs about 25 minutes)")
+        over.append({"slot": i, "publish_at": pub.isoformat()})
+    st.setdefault("slot_override", {})[key] = over
+    for slot, v in b["slots"].items():
+        if v.get("status") == "ready" and v.get("decision") is None:
+            ep = st["episodes"][v["episode_id"]]
+            v["decision"] = "approved"
+            v["approval"] = {"source": "owner in chat", "at": now.isoformat(), "episode_id": v["episode_id"], "sha256": ep.get("sha256"), "command": "ALL"}
+            ep["status"] = "approved"
+            log(f"slot {slot} {v['episode_id']}: approved by the owner")
+    ctx.st().save(st)
+    schedule_approved(ctx, date.fromisoformat(key), now)
+
+
 # --------------------------------------------------------------------------- approval email
+def cmd_resend_approval(ctx, day=None):
+    """after a re-render, send a fresh approval email; replies to the old one no longer match (hash and thread)."""
+    day = day or C.bkk_today()
+    st = ctx.st().load()
+    b = st["batches"][day.isoformat()]
+    if any(v.get("decision") for v in b["slots"].values()):
+        raise SystemExit("a slot is already decided; not resending")
+    old = b.pop("email", None)
+    if old:
+        b.setdefault("old_emails", []).append({k: old.get(k) for k in ("message_id", "thread_id", "sent_at")})
+    ctx.st().save(st)
+    return cmd_send_approval(ctx, day)
+
+
 def cmd_send_approval(ctx, day=None, thumbs_dir=None):
     day = day or C.bkk_today()
     st = ctx.st().load()
@@ -274,6 +352,7 @@ def cmd_poll(ctx, day=None, now=None):
     sc = slots_cfg(ctx, day)
     cutoffs = {s: v["cutoff"] for s, v in sc.items()}
     results = []
+    log(f"poll {key}: batch thread has {len(thread.get('messages', []))} message(s)")
     for msg in thread.get("messages", []):
         if msg["id"] == b["email"]["message_id"]:
             continue
@@ -289,10 +368,12 @@ def cmd_poll(ctx, day=None, now=None):
             results.append(r)
             continue
         results.append(r)
+        if not r["accept"] and r["reason"] in ("our own message", "duplicate message (already processed)"):
+            log(f"reply skipped: {r['reason']}")
         if r["accept"]:
             A.apply_decision(st, key, r, now)
             st["ignored_replies"] = [x for x in st.get("ignored_replies", []) if x["id"] != r["message_id"]]
-            log(f"reply accepted: {r['command']} -> slots {r['slots']}")
+            log(f"reply accepted: {r['command']} -> slots {r['slots']} ({r['reason']})")
         else:
             if r["message_id"] not in st["processed_messages"] and r["reason"] != "our own message":
                 st["processed_messages"].append(r["message_id"])
@@ -319,6 +400,8 @@ def schedule_approved(ctx, day, now):
             k = post_key(v["episode_id"], platform)
             prev = st["posts"].get(k, {}).get("state")
             if prev in ACTIVE_POST_STATES | {"held"} or (prev == "dry_run" and not live):
+                if prev in ("public", "failed", "held"):  # an earlier day's post of the same episode, or a hold
+                    log(f"slot {slot} {platform}: not scheduled, {k} is already {prev}")
                 continue
             if live and platform == "youtube" and not ctx.S["publishing"]["youtube"].get("api_upload", True):
                 continue  # API uploads from an unaudited project are locked private; the owner uploads in Studio
@@ -386,7 +469,14 @@ def publish_one(ctx, ep, eid, platform, when):
 
 # --------------------------------------------------------------------------- verify / cleanup
 def cmd_verify(ctx, day=None):
-    day = day or C.bkk_today()
+    if day is None:  # also catch up a batch from yesterday that was posted late (owner-approved catch-up)
+        for d in (C.bkk_today() - timedelta(days=1), C.bkk_today()):
+            _verify_day(ctx, d)
+        return
+    _verify_day(ctx, day)
+
+
+def _verify_day(ctx, day):
     st = ctx.st().load()
     b = st["batches"].get(day.isoformat())
     if not b:
@@ -647,7 +737,8 @@ def main(argv=None):
     a = ap.parse_args(argv)
     ctx = Ctx()
     fn = {"plan": cmd_plan, "register": cmd_register, "send-approval": cmd_send_approval, "poll": cmd_poll, "verify": cmd_verify,
-          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock}
+          "cleanup": cmd_cleanup, "analytics": cmd_analytics, "watchdog": cmd_watchdog, "health": cmd_health, "kit": cmd_kit, "restock": cmd_restock,
+          "redo-day": cmd_redo_day, "post-now": cmd_post_now, "resend-approval": cmd_resend_approval}
     try:
         if a.cmd == "render":
             r = cmd_render(ctx, a.slot)

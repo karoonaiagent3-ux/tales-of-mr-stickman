@@ -23,7 +23,7 @@ Z = 1.045               # camera zoom factor for the slow pan
 CY = int(GROUND * (Z - 1))
 WALK_SPEED = 230.0      # px / s
 SAFE_TOP, SAFE_BOTTOM = 240, 1500
-CAP_Y = {"SPOT": 300, "NIGHT": 300, "RETRO": 1470}
+CAP_Y = {"SPOT": 300, "NIGHT": 300, "RETRO": 1410}  # RETRO band is centred on this y (below the ground line, above SAFE_BOTTOM)
 
 
 # --------------------------------------------------------------------------- light helpers
@@ -651,7 +651,7 @@ def render_video(manifest, audio_path, out_path, workers=None, progress=print):
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{p}'\n" for _, _, p in bounds))
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio_path),
-                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
+                    "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000",
                     "-shortest", "-movflags", "+faststart", str(out_path)], check=True)
     for _, _, p in bounds:
         Path(p).unlink(missing_ok=True)
