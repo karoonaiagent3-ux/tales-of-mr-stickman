@@ -438,3 +438,14 @@ def test_only_borrowed_years_air(env):
     ctx.S["writer"]["series_prefix"] = "BY-"
     pool, _ = cli._story_pool(ctx)
     assert pool and all(m["episode_id"].startswith("BY-") for m in pool)
+
+
+def test_borrowed_years_stock_is_valid_and_pairs_up():
+    from stickman.story import showrunner as SR
+    stock = [m for m in SR.load_bank() if m["episode_id"].startswith("BY-")]
+    assert not {m["episode_id"]: e for m in stock if (e := SR.validate_manifest(m, stock))}
+    hist, days = [], 0
+    while len(two := SR.pick_two(stock, hist)) == 2:
+        days += 1
+        hist += [{"episode_id": m["episode_id"], "premise": m["premise"], "ending_type": m["ending_type"]} for m in two]
+    assert days >= len(stock) // 2 - 1  # at most one pair left over

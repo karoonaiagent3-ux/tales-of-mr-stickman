@@ -347,7 +347,7 @@
   },
   {
    "id": "s04",
-   "location": "cafe",
+   "location": "street",
    "time": "night",
    "weather": "snow",
    "mood": "quiet",
@@ -380,8 +380,8 @@
        "text": "3 HOURS TO WALK HOME"
       }
      ],
-     "key": "anyone",
-     "text": "By the door stood a boy in a wet hat, dripping on the mat, not talking to anyone."
+     "key": "on",
+     "text": "Outside the door stood a boy in a wet hat, reading a bus timetable with nothing left on it."
     },
     {
      "id": "b16",
