@@ -1,0 +1,44 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0019 | He Wrote His Own Obituary. Then He Crossed It All Out. | NIGHT | Relationships | second chance
+premise: An hour before the paper goes to print, a ninety-six-year-old asks night editor Mr Stickman to cut his own obituary, and strikes out every achievement until one line is left.
+hook: What would you cross out of your own life story?
+final: A strip of light under a child's bedroom door, and Mr Stickman home before it goes out.
+synopsis: Mr Hale built three bridges and brings his obituary to the newspaper himself, to save time. Then he starts crossing things out. Mr Stickman has a page to fill by eight, and a daughter whose bedtime is half past.
+closing: What would you want the last line about you to say?
+object: the obituary with the lines crossed out
+inspired: https://lydia-sohn.squarespace.com/blog/2018/7/12/what-its-like-to-be-90-something
+tags: stickman, animated story, regret, fathers and daughters, work life, love, borrowed years, short film
+thumb: b05 | HE CROSSED|IT ALL OUT.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast hale: Mr Hale; acc=cardigan,tie; style=thin; hair=226,226,228; skin=236,188,152; cloth=60,70,100; age=old; voice=bm_lewis; speed=0.94
+cast junie: Junie; style=bob; hair=70,46,36; skin=240,196,158; voice=af_bella
+# s01 office night clear quiet | clock=7 | hale x=300 act=stand f=1 p=paper; hero x=780 act=stand f=-1
+b01 [hale act=hold p=paper e=normal] {card 7:00 PM} Mr Hale brought in his own obituary. He said it would save everyone some ~time~.
+b02 [hero act=stand e=wide] {lab hale=AGE 96} (pause 0.4) @hero Sir, you're not ~dead~.
+b03 [hale act=hold p=paper e=normal] (pause 0.5) @hale I'm ~early~. I've always been early. Except for the things that mattered.
+b04 [hero act=hold p=paper e=normal; hale p=none] {note x=540 y=600 hot=0: BUILT THREE BRIDGES. / CHAIRMAN, 22 YEARS. / GOLD MEDAL, ENGINEERING.} (sfx paper) It was a good one. It was also forty words too ~long~.
+# s02 office night clear neutral | cut=1 clock=7 | hale x=300 act=stand f=1 p=pen; hero x=780 act=stand f=-1 p=paper
+b05 [hale act=hold p=pen e=normal] {note x=540 y=600 hot=0: -- BRIDGES -- / CHAIRMAN, 22 YEARS. / GOLD MEDAL, ENGINEERING.} (sfx crack) @hale Take out the bridges. Somebody else would have ~built~ them.
+b06 [hale act=hold p=pen e=normal] {note x=540 y=600 hot=0: -- BRIDGES -- / -- CHAIRMAN -- / -- MEDAL --} (pause 0.3) @hale Take out chairman. I only ever chaired ~chairs~. Take out the medal.
+b07 [hero act=stand p=paper e=wide] {text size=60 y=600: WORDS LEFT: 0} (pause 0.9) @hero Mr Hale, there's nothing ~left~.
+b08 [hale act=stand e=sad p=none] (pause 1.4) @hale ~No~. I thought that might happen.
+# s03 office night clear sad | cut=1 clock=7 | hale x=300 act=sit_chair f=1; hero x=780 act=stand f=-1 p=notebook
+b09 [hero act=talk e=normal p=notebook] @hero What do you want it to ~say~?
+b10 [hale act=sit_chair e=sad] {note x=540 y=600 hot=1: HE WISHES HE HAD / LOVED MORE.} (pause 1.2) @hale That I got good at the wrong thing. I wish I'd ~loved~ more.
+b11 [hero act=stand e=normal] (pause 0.5) @hero Loved ~who~?
+b12 [hale act=sit_chair e=normal] {text size=54 y=600: ADA. SHE'S 68.} (pause 0.8) @hale My daughter. She's sixty-eight. She used to wait up for ~me~.
+b13 [hero act=stand e=sad] {popup hot=1: JUNIE / ARE U HOME FOR BEDTIME?} (sfx buzz) (pause 1.0) Mr Stickman's phone lit up. It was the fourth time that ~week~.
+b14 [hero act=think e=normal] (pause 0.9) @hero Mr Hale. Is she ~alive~?
+b15 [hale act=sit_chair e=wide] (pause 0.4) @hale Ada? Of ~course~ she is.
+b16 [hero act=point e=happy] {text size=56 y=600 hot: THEN IT'S NOT AN OBITUARY.} (sfx ding) (pause 0.8) @hero Then this isn't an obituary. It's a ~message~.
+# s04 office night clear tense | cut=1 clock=8 | hale x=300 act=stand f=1; hero x=780 act=stand f=-1 p=pen
+b17 [hero act=hold p=pen e=normal] {card 8:00 PM. PRINT.} (sfx heartbeat) At eight, there was a hole in page nine, and a boss who'd want to know ~why~.
+b18 [hero act=hold p=pen e=normal; hale e=wide] {note x=540 y=600 hot=2: MR HALE IS NOT DEAD YET. / ADA: SUNDAY LUNCH?} (sfx stamp) (pause 1.2) He filled it with nine ~words~.
+b19 [hale act=stand e=happy] (pause 0.7) @hale It's a bit ~short~.
+b20 [hero act=stand e=happy p=none] (pause 0.5) @hero So is the bus ~queue~. If we go now.
+# s05 landing night clear hope | shut=1 | hero x=200 act=walk to=390 f=1
+b21 [hero act=walk to=390 e=normal] {card 8:27 PM} (sfx step) He left the rest of the page for ~morning~. In eleven years on the desk, he had never done that before.
+b22 [hero act=stand e=normal] {text size=56 x=320 y=600: LIGHT STILL ON} (pause 1.2) Under the last door, there was still a strip of ~light~.
+# s06 bedroom night clear warm | | junie x=330 act=sit_up f=1; hero x=760 act=stand f=-1
+b23 [junie act=sit_up e=wide] (sfx door) (pause 0.7) @junie You're home. What ~happened~?
+b24 [hero act=stand e=happy] {note x=540 y=600 hot=1: BEDTIME / 8:30} (sfx chime) (pause 2.0) @hero ~Nothing~. Budge up.

@@ -1,0 +1,699 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "hale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hale": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "card": "7:00 PM",
+     "key": "time",
+     "text": "Mr Hale brought in his own obituary. He said it would save everyone some time."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "labels": {
+      "hale": "AGE 96"
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "dead",
+     "text": "Sir, you're not dead."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hale": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hale",
+     "key": "early",
+     "text": "I'm early. I've always been early. Except for the things that mattered."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      },
+      "hale": {
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "BUILT THREE BRIDGES.",
+        "CHAIRMAN, 22 YEARS.",
+        "GOLD MEDAL, ENGINEERING."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "long",
+     "text": "It was a good one. It was also forty words too long."
+    }
+   ],
+   "clock": 7
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "pen"
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "hale": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "-- BRIDGES --",
+        "CHAIRMAN, 22 YEARS.",
+        "GOLD MEDAL, ENGINEERING."
+       ]
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "speaker": "hale",
+     "key": "built",
+     "text": "Take out the bridges. Somebody else would have built them."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hale": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "-- BRIDGES --",
+        "-- CHAIRMAN --",
+        "-- MEDAL --"
+       ]
+      }
+     ],
+     "pause": 0.3,
+     "speaker": "hale",
+     "key": "chairs",
+     "text": "Take out chairman. I only ever chaired chairs. Take out the medal."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "WORDS LEFT: 0"
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "left",
+     "text": "Mr Hale, there's nothing left."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hale": {
+       "act": "stand",
+       "expr": "sad",
+       "prop": null
+      }
+     },
+     "pause": 1.4,
+     "speaker": "hale",
+     "key": "No",
+     "text": "No. I thought that might happen."
+    }
+   ],
+   "cut": 1,
+   "clock": 7
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hale": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "notebook"
+      }
+     },
+     "speaker": "hero",
+     "key": "say",
+     "text": "What do you want it to say?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hale": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "HE WISHES HE HAD",
+        "LOVED MORE."
+       ]
+      }
+     ],
+     "pause": 1.2,
+     "speaker": "hale",
+     "key": "loved",
+     "text": "That I got good at the wrong thing. I wish I'd loved more."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "who",
+     "text": "Loved who?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hale": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "text": "ADA. SHE'S 68."
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "hale",
+     "key": "me",
+     "text": "My daughter. She's sixty-eight. She used to wait up for me."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "JUNIE",
+        "ARE U HOME FOR BEDTIME?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 1.0,
+     "key": "week",
+     "text": "Mr Stickman's phone lit up. It was the fourth time that week."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "alive",
+     "text": "Mr Hale. Is she alive?"
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hale": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hale",
+     "key": "course",
+     "text": "Ada? Of course she is."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "hot": true,
+       "text": "THEN IT'S NOT AN OBITUARY."
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 0.8,
+     "speaker": "hero",
+     "key": "message",
+     "text": "Then this isn't an obituary. It's a message."
+    }
+   ],
+   "cut": 1,
+   "clock": 7
+  },
+  {
+   "id": "s04",
+   "location": "office",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "hale": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "card": "8:00 PM. PRINT.",
+     "sfx": [
+      "heartbeat"
+     ],
+     "key": "why",
+     "text": "At eight, there was a hole in page nine, and a boss who'd want to know why."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      },
+      "hale": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "MR HALE IS NOT DEAD YET.",
+        "ADA: SUNDAY LUNCH?"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "pause": 1.2,
+     "key": "words",
+     "text": "He filled it with nine words."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hale": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hale",
+     "key": "short",
+     "text": "It's a bit short."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "queue",
+     "text": "So is the bus queue. If we go now."
+    }
+   ],
+   "cut": 1,
+   "clock": 8
+  },
+  {
+   "id": "s05",
+   "location": "landing",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 200,
+     "act": "walk",
+     "to": 390,
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "to": 390,
+       "expr": "normal"
+      }
+     },
+     "card": "8:27 PM",
+     "sfx": [
+      "step"
+     ],
+     "key": "morning",
+     "text": "He left the rest of the page for morning. In eleven years on the desk, he had never done that before."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "x": 320,
+       "y": 600,
+       "text": "LIGHT STILL ON"
+      }
+     ],
+     "pause": 1.2,
+     "key": "light",
+     "text": "Under the last door, there was still a strip of light."
+    }
+   ],
+   "shut": 1
+  },
+  {
+   "id": "s06",
+   "location": "bedroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "junie": {
+     "x": 330,
+     "act": "sit_up",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "junie": {
+       "act": "sit_up",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "pause": 0.7,
+     "speaker": "junie",
+     "key": "happened",
+     "text": "You're home. What happened?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "BEDTIME",
+        "8:30"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "speaker": "hero",
+     "key": "Nothing",
+     "text": "Nothing. Budge up."
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "hale": {
+   "name": "Mr Hale",
+   "acc": [
+    "cardigan",
+    "tie"
+   ],
+   "style": "thin",
+   "hair": [
+    226,
+    226,
+    228
+   ],
+   "skin": [
+    236,
+    188,
+    152
+   ],
+   "cloth": [
+    60,
+    70,
+    100
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.94"
+  },
+  "junie": {
+   "name": "Junie",
+   "style": "bob",
+   "hair": [
+    70,
+    46,
+    36
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "BY-0019",
+ "title": "He Wrote His Own Obituary. Then He Crossed It All Out.",
+ "design": "NIGHT",
+ "theme": "Relationships",
+ "ending_type": "second chance",
+ "premise": "An hour before the paper goes to print, a ninety-six-year-old asks night editor Mr Stickman to cut his own obituary, and strikes out every achievement until one line is left.",
+ "hook_question": "What would you cross out of your own life story?",
+ "final_image": "A strip of light under a child's bedroom door, and Mr Stickman home before it goes out.",
+ "synopsis": "Mr Hale built three bridges and brings his obituary to the newspaper himself, to save time. Then he starts crossing things out. Mr Stickman has a page to fill by eight, and a daughter whose bedtime is half past.",
+ "closing_question": "What would you want the last line about you to say?",
+ "hero_object": "the obituary with the lines crossed out",
+ "inspired_by": [
+  "https://lydia-sohn.squarespace.com/blog/2018/7/12/what-its-like-to-be-90-something"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "regret",
+  "fathers and daughters",
+  "work life",
+  "love",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b05",
+  "text": "HE CROSSED|IT ALL OUT."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

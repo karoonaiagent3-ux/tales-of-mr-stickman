@@ -1,0 +1,818 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "hold",
+     "face": -1,
+     "prop": "letter"
+    },
+    "boss": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "DEAR COUNCIL, PLEASE MOVE THE BENCH.",
+        "TEN STEPS FURTHER.",
+        "MRS WINTER"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "March",
+     "text": "The first letter came in March."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "APRIL: TEN STEPS FURTHER",
+        "MAY: TEN STEPS FURTHER",
+        "JUNE: TEN STEPS FURTHER"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "steps",
+     "text": "Then April. Then May. Same bench. Same ten steps."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "boss": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "text": "4 MOVES. 1 BENCH."
+      }
+     ],
+     "speaker": "boss",
+     "key": "against",
+     "text": "Go and find out what she's got against it."
+    }
+   ],
+   "clock": 9
+  },
+  {
+   "id": "s02",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "winter": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "winter": "AGE 104"
+     },
+     "speaker": "hero",
+     "key": "bench",
+     "text": "Mrs Winter? Is there something wrong with the bench?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "winter",
+     "key": "here",
+     "text": "No, it's lovely. That's why I keep it over here."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "MARCH: 40 STEPS",
+        "JUNE: 70 STEPS"
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "winter",
+     "key": "sit",
+     "text": "That's my door. If it's next to the door, I sit. If it's further, I have to go and get it."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "hot": true,
+       "text": "+10 A MONTH"
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 0.9,
+     "key": "herself",
+     "text": "She wasn't moving the bench away. She was moving herself."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "going",
+     "text": "Where's it going?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "THE POND: 120"
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "winter",
+     "key": "ducks",
+     "text": "The pond. I hear there are ducks."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "winter",
+     "key": "you",
+     "text": "And where are you going?"
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "JOB OFFER: COAST PARKS",
+        "REPLY BY: LAST YEAR"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.0,
+     "key": "year",
+     "text": "There was a letter in his own pocket. He'd been sitting on it for a year."
+    }
+   ],
+   "bench": 0,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 320.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "boss": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "boss": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "BENCH MOVES:",
+        "NO MORE"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "speaker": "boss",
+     "key": "step",
+     "text": "Not one more step. It's a bench, not a dog."
+    }
+   ],
+   "cut": 1,
+   "clock": 4
+  },
+  {
+   "id": "s04",
+   "location": "park",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 330,
+     "act": "push",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "push",
+       "expr": "normal"
+      }
+     },
+     "card": "AUGUST 1, 11 PM",
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "90 STEPS"
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "September",
+     "text": "So he did it at night, on his own. August. September. October."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "raise",
+       "expr": "happy",
+       "face": 1
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "hot": true,
+       "text": "120. THE POND."
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 0.8,
+     "key": "water",
+     "text": "In November, the bench reached the water."
+    }
+   ],
+   "bench": 0,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 560.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "winter": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "DUCKS: 9"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 1.0,
+     "speaker": "winter",
+     "key": "Nine",
+     "text": "Nine. I was told there'd be six."
+    }
+   ],
+   "cut": 1,
+   "bench": 0,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 320.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "office",
+   "time": "day",
+   "weather": "snow",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 600,
+     "act": "hold",
+     "face": -1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "card": "JANUARY 1",
+     "sfx": [
+      "paper"
+     ],
+     "key": "letter",
+     "text": "In January, there was another letter."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "DEAR MR STICKMAN,",
+        "TEN STEPS CLOSER, PLEASE.",
+        "MRS WINTER"
+       ]
+      }
+     ],
+     "pause": 2.0,
+     "key": "closer",
+     "text": "Ten steps closer, please."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "letter",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "JANUARY: CLOSER",
+        "FEBRUARY: CLOSER",
+        "MARCH: CLOSER"
+       ]
+      }
+     ],
+     "pause": 1.4,
+     "key": "March",
+     "text": "He moved it. And in February. And in March. He never said a word about it."
+    }
+   ],
+   "clock": 9
+  },
+  {
+   "id": "s07",
+   "location": "park",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "winter": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "10 STEPS"
+      }
+     ],
+     "pause": 1.0,
+     "key": "door",
+     "text": "By spring it was back beside her door."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "winter",
+     "key": "pond",
+     "text": "I got to the pond, though. Your turn."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "COAST PARKS",
+        "ANOTHER POST HAS OPENED"
+       ]
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "hero",
+     "key": "bench",
+     "text": "Who'll move the bench?"
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "winter": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 1.0,
+     "speaker": "winter",
+     "key": "want",
+     "text": "It's where I want it, dear. Go on."
+    }
+   ],
+   "bench": 0,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 320.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "location": "beach",
+   "time": "day",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "card": "200 MILES LATER",
+     "sfx": [
+      "whoosh"
+     ],
+     "key": "door",
+     "text": "There was a bench on the beach, right outside his new door."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "to": 760,
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "DEAR COUNCIL, (THAT'S ME)",
+        "TEN STEPS FURTHER."
+       ]
+      }
+     ],
+     "sfx": [
+      "step"
+     ],
+     "pause": 2.2,
+     "key": "count",
+     "text": "He got up, and started to count."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 300.0,
+     "y": 1290.0
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "winter": {
+   "name": "Mrs Winter",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    234,
+    234,
+    236
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "cloth": [
+    150,
+    70,
+    60
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.94"
+  },
+  "boss": {
+   "name": "Mr Pruitt",
+   "acc": [
+    "tie",
+    "glasses"
+   ],
+   "style": "thin",
+   "hair": [
+    100,
+    84,
+    70
+   ],
+   "skin": [
+    236,
+    190,
+    154
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "BY-0028",
+ "title": "Every Month She Asked Him to Move the Bench. Ten Steps.",
+ "design": "SPOT",
+ "theme": "Work",
+ "ending_type": "bittersweet realization",
+ "premise": "Council worker Mr Stickman gets the same letter every month from a woman of a hundred and four, asking him to move a park bench ten steps further from her door.",
+ "hook_question": "Why would anyone want a bench moved further away?",
+ "final_image": "Mr Stickman on a windy beach far from home, standing up from a bench and counting ten steps.",
+ "synopsis": "The letters come on the first of the month. Please move the bench. Ten steps further. Mr Stickman thinks Mrs Winter is a complainer. He also has a letter of his own, offering him a job by the sea, and he has been sitting on it.",
+ "closing_question": "How far away is your bench?",
+ "hero_object": "the bench",
+ "inspired_by": [
+  "https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "never stop",
+  "courage",
+  "ageing",
+  "comfort zone",
+  "park bench",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "MOVE THE|BENCH. AGAIN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

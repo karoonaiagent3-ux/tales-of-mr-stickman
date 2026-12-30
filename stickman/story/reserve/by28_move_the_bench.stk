@@ -1,0 +1,46 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0028 | Every Month She Asked Him to Move the Bench. Ten Steps. | SPOT | Work | bittersweet realization
+premise: Council worker Mr Stickman gets the same letter every month from a woman of a hundred and four, asking him to move a park bench ten steps further from her door.
+hook: Why would anyone want a bench moved further away?
+final: Mr Stickman on a windy beach far from home, standing up from a bench and counting ten steps.
+synopsis: The letters come on the first of the month. Please move the bench. Ten steps further. Mr Stickman thinks Mrs Winter is a complainer. He also has a letter of his own, offering him a job by the sea, and he has been sitting on it.
+closing: How far away is your bench?
+object: the bench
+inspired: https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html
+tags: stickman, animated story, never stop, courage, ageing, comfort zone, park bench, borrowed years, short film
+thumb: b02 | MOVE THE|BENCH. AGAIN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast winter: Mrs Winter; acc=cardigan; style=curls; hair=234,234,236; skin=206,154,116; cloth=150,70,60; age=old; soft=1; voice=bf_emma; speed=0.94
+cast boss: Mr Pruitt; acc=tie,glasses; style=thin; hair=100,84,70; skin=236,190,154; voice=am_onyx
+# s01 office day clear neutral | clock=9 | hero x=700 act=hold f=-1 p=letter; boss x=290 act=stand f=1
+b01 [hero act=hold p=letter e=normal] {note x=540 y=600 hot=2: DEAR COUNCIL, PLEASE MOVE THE BENCH. / TEN STEPS FURTHER. / MRS WINTER} (sfx paper) The first letter came in ~March~.
+b02 [hero act=hold p=letter e=angry] {note x=540 y=600 hot=3: APRIL: TEN STEPS FURTHER / MAY: TEN STEPS FURTHER / JUNE: TEN STEPS FURTHER} (sfx paper) Then April. Then May. Same bench. Same ten ~steps~.
+b03 [boss act=point e=angry] {text size=54 y=600: 4 MOVES. 1 BENCH.} @boss Go and find out what she's got ~against~ it.
+# s02 park day clear quiet | bench=0 things=bench@320@1290 | winter x=290 act=sit_chair f=1; hero x=780 act=stand f=-1
+b04 [hero act=talk e=normal] {lab winter=AGE 104} @hero Mrs Winter? Is there something wrong with the ~bench~?
+b05 [winter act=sit_chair e=happy] (pause 0.5) @winter No, it's lovely. That's why I keep it over ~here~.
+b06 [winter act=sit_chair e=happy] {note x=540 y=600 hot=1: MARCH: 40 STEPS / JUNE: 70 STEPS} (pause 0.4) @winter That's my door. If it's next to the door, I ~sit~. If it's further, I have to go and get it.
+b07 [hero act=think e=wide] {text size=60 y=600 hot: +10 A MONTH} (sfx ding) (pause 0.9) She wasn't moving the bench away. She was moving ~herself~.
+b08 [hero act=talk e=normal] (pause 0.3) @hero Where's it ~going~?
+b09 [winter act=sit_chair e=normal] {text size=56 y=600: THE POND: 120} (pause 0.7) @winter The pond. I hear there are ~ducks~.
+b10 [winter act=sit_chair e=normal] (pause 0.4) @winter And where are ~you~ going?
+b11 [hero act=stand p=letter e=sad] {note x=540 y=600 hot=2: JOB OFFER: COAST PARKS / REPLY BY: LAST YEAR} (sfx paper) (pause 1.0) There was a letter in his own pocket. He'd been sitting on it for a ~year~.
+# s03 office day clear tense | cut=1 clock=4 | boss x=290 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b12 [boss act=point e=angry] {note x=540 y=600 hot=2: BENCH MOVES: / NO MORE} (sfx stamp) @boss Not one more ~step~. It's a bench, not a dog.
+# s04 park night clear hope | bench=0 things=bench@560@1290 | hero x=330 act=push f=1
+b13 [hero act=push e=normal] {card AUGUST 1, 11 PM} {text size=56 y=600: 90 STEPS} (sfx thud) So he did it at night, on his own. August. ~September~. October.
+b14 [hero act=raise e=happy f=1] {text size=60 y=600 hot: 120. THE POND.} (sfx chime) (pause 0.8) In November, the bench reached the ~water~.
+# s05 park day clear joy | cut=1 bench=0 things=bench@320@1290 | winter x=290 act=sit_chair f=1; hero x=780 act=stand f=-1
+b15 [winter act=sit_chair e=happy] {note x=540 y=600 hot=1: DUCKS: 9} (sfx pop) (pause 1.0) @winter ~Nine~. I was told there'd be six.
+# s06 office day snow sad | clock=9 | hero x=600 act=hold f=-1 p=letter
+b16 [hero act=hold p=letter e=normal] {card JANUARY 1} (sfx paper) In January, there was another ~letter~.
+b17 [hero act=hold p=letter e=sad] {note x=540 y=600 hot=2: DEAR MR STICKMAN, / TEN STEPS CLOSER, PLEASE. / MRS WINTER} (pause 2.0) Ten steps ~closer~, please.
+b18 [hero act=stand p=letter e=closed] {note x=540 y=600 hot=3: JANUARY: CLOSER / FEBRUARY: CLOSER / MARCH: CLOSER} (pause 1.4) He moved it. And in February. And in ~March~. He never said a word about it.
+# s07 park dusk clear quiet | bench=0 things=bench@320@1290 | winter x=290 act=sit_chair f=1; hero x=780 act=stand f=-1
+b19 [winter act=sit_chair e=normal] {text size=56 y=600: 10 STEPS} (pause 1.0) By spring it was back beside her ~door~.
+b20 [winter act=sit_chair e=happy] (pause 0.8) @winter I got to the ~pond~, though. Your turn.
+b21 [hero act=stand p=letter e=sad] {note x=540 y=600 hot=1: COAST PARKS / ANOTHER POST HAS OPENED} (pause 1.4) @hero Who'll move the ~bench~?
+b22 [winter act=sit_chair e=happy] (pause 1.0) @winter It's where I ~want~ it, dear. Go on.
+# s08 beach day clear hope | things=bench@300@1290 | hero x=290 act=sit_chair f=1
+b23 [hero act=sit_chair e=normal] {card 200 MILES LATER} (sfx whoosh) There was a bench on the beach, right outside his new ~door~.
+b24 [hero act=walk to=760 e=normal] {note x=540 y=600 hot=1: DEAR COUNCIL, (THAT'S ME) / TEN STEPS FURTHER.} (sfx step) (pause 2.2) He got up, and started to ~count~.

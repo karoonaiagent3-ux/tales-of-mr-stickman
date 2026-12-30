@@ -462,7 +462,8 @@ def loc_park(P, sc):
     P.PG([(-10, GY - 160), (300, GY - 220), (700, GY - 180), (W + 10, GY - 240), (W + 10, GY), (-10, GY)], (70, 120, 80))
     tree(P, 150, GY, 1.1, seed=1, bare=sc.get("bare", False))
     tree(P, 900, GY, 1.3, seed=2, bare=sc.get("bare", False))
-    bench(P, 420)
+    if sc.get("bench", True):  # bench=0 leaves it out; stand things=bench@x@1290 anywhere instead
+        bench(P, 420)
     L += lamp_post(P, 760, GY)
     floor(P, GY, "grass", (60, 110, 70))
     P.PG([(380, GY), (700, GY), (900, H), (180, H)], (150, 130, 100))  # path
@@ -512,17 +513,18 @@ def loc_station(P, sc):
 def loc_gym(P, sc):
     L = []
     wall(P, 460, (100, 110, 130), pattern="panel")
-    P.R(200, 520, 880, 640, (220, 220, 230))  # banner
-    if not P.retro:
-        from .style import font
-        P.d.text((540 * SS, 580 * SS), sc.get("banner", "NO SHORTCUTS"), font=font("Poppins-700.ttf", 48 * SS), fill=(30, 50, 120, 255), anchor="mm")
-    P.R(80, GY - 40, 360, GY - 20, (60, 60, 70))  # bench press
-    P.LN([(60, GY - 200), (380, GY - 200)], (180, 180, 190), 8)
-    for x in (70, 350):
-        P.E(x - 30, GY - 250, x + 30, GY - 150, (60, 60, 70))
-    for i in range(5):  # dumbbell rack
-        P.R(700 + i * 70, GY - 90, 750 + i * 70, GY - 70, (70, 70, 80))
-    P.R(690, GY - 70, 1050, GY, (90, 90, 100))
+    if not sc.get("plain"):  # plain=1 is a bare practice hall
+        P.R(200, 520, 880, 640, (220, 220, 230))  # banner
+        if not P.retro:
+            from .style import font
+            P.d.text((540 * SS, 580 * SS), sc.get("banner", "NO SHORTCUTS"), font=font("Poppins-700.ttf", 48 * SS), fill=(30, 50, 120, 255), anchor="mm")
+        P.R(80, GY - 40, 360, GY - 20, (60, 60, 70))  # bench press
+        P.LN([(60, GY - 200), (380, GY - 200)], (180, 180, 190), 8)
+        for x in (70, 350):
+            P.E(x - 30, GY - 250, x + 30, GY - 150, (60, 60, 70))
+        for i in range(5):  # dumbbell rack
+            P.R(700 + i * 70, GY - 90, 750 + i * 70, GY - 70, (70, 70, 80))
+        P.R(690, GY - 70, 1050, GY, (90, 90, 100))
     P.LABEL(540, GY + 40, "gym")
     floor(P, GY, "tiles", (70, 70, 80))
     for x in (200, 540, 880):

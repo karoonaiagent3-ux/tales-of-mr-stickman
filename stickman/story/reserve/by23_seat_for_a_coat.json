@@ -1,0 +1,767 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "street",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "amato": {
+     "x": 250,
+     "act": "stand",
+     "face": 1,
+     "prop": "ticket"
+    },
+    "hero": {
+     "x": 640,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "amato": {
+       "act": "hold",
+       "prop": "ticket",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "SEAT 4: MRS AMATO",
+        "SEAT 5: A COAT"
+       ]
+      }
+     ],
+     "sfx": [
+      "door"
+     ],
+     "key": "coat",
+     "text": "Mrs Amato had two tickets for the coach to the seaside. The second one was for a coat."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "amato": "AGE 103"
+     },
+     "speaker": "hero",
+     "key": "joining",
+     "text": "Is somebody joining you?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "amato": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "amato",
+     "key": "late",
+     "text": "My husband. He's running late."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "WAITING LIST: 6",
+        "EMPTY SEATS MUST BE SOLD"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "seats",
+     "text": "There were six people waiting in the cold, and he had a rule about empty seats."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "late",
+     "text": "How late?"
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "amato": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "6 YEARS"
+      }
+     ],
+     "pause": 1.6,
+     "speaker": "amato",
+     "key": "years",
+     "text": "Six years in April."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "SEAT 5:",
+        "MR AMATO. BOARDED."
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "pause": 0.8,
+     "key": "box",
+     "text": "He ticked the box. If anyone checked, it would come out of his pay."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bus",
+     "x": 700.0,
+     "y": 1330.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "park",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "amato": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "card": "REST STOP",
+     "speaker": "hero",
+     "key": "sea",
+     "text": "Did he like the sea?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "amato",
+     "key": "saw",
+     "text": "He never saw it."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "1988: WORK",
+        "1994: THE ROOF",
+        "2003: HIS KNEE",
+        "2011: NEXT YEAR"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "amato",
+     "key": "reason",
+     "text": "There was always a good reason. They were all good reasons. That was the trouble."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "NELLIE:",
+        "DID U ASK FOR THE WEEK OFF?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 0.9,
+     "key": "typed",
+     "text": "Mr Stickman's wife had never seen the sea either. He typed what he always typed."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "YOU:",
+        "BUSY SEASON. NEXT YEAR, PROMISE."
+       ]
+      }
+     ],
+     "pause": 1.4,
+     "key": "button",
+     "text": "His thumb stayed over the button."
+    }
+   ],
+   "bench": 0,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "bench",
+     "x": 330.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "beach",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "amato": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 850,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      },
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "THE SEA"
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "pause": 1.6,
+     "key": "view",
+     "text": "She put the coat in the good chair. The one with the view."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "amato",
+     "key": "big",
+     "text": "Well, Sal. It's big."
+    },
+    {
+     "id": "b14b",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "pause": 1.4,
+     "key": "ice",
+     "text": "She told him about it for an hour. The boats. The dogs. The price of the ice cream."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "pause": 0.7,
+     "key": "scarf",
+     "text": "The wind got up. Mr Stickman only had his scarf."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "amato",
+     "key": "shiver",
+     "text": "Put it on. He'd hate to see a man shiver."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "IN THE POCKET:",
+        "NEXT YEAR. I PROMISE. SAL"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.8,
+     "key": "pocket",
+     "text": "There was something in the pocket."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "here",
+     "text": "Did you know this was here?"
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "amato": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "ONE EVERY YEAR"
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "amato",
+     "key": "drawer",
+     "text": "That's only 2011. I've got a drawer."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "deckchair",
+     "x": 300.0,
+     "y": 1290.0,
+     "s": 1.4
+    },
+    {
+     "kind": "thing",
+     "name": "deckchair",
+     "x": 570.0,
+     "y": 1290.0,
+     "s": 1.4
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "beach",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "amato": {
+     "x": 290,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 850,
+     "act": "stand",
+     "face": -1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "card": "5:00 PM. LAST CALL.",
+     "sfx": [
+      "buzz"
+     ],
+     "key": "phone",
+     "text": "At five, the coach was ready to leave. Forty people were on it. Its guide was on the phone."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "bag",
+     "text": "Nellie? Can you pack a bag?"
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      },
+      "amato": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      },
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "NELLIE:",
+        "FOR NEXT YEAR?"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.8,
+     "key": "year",
+     "text": "She asked him what year."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      },
+      "amato": {
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "coat",
+       "x": 560,
+       "y": 1100,
+       "scale": 1
+      },
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "YOU:",
+        "THE 6:15."
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "speaker": "hero",
+     "key": "fifteen",
+     "text": "The six fifteen."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "deckchair",
+     "x": 300.0,
+     "y": 1290.0,
+     "s": 1.4
+    },
+    {
+     "kind": "thing",
+     "name": "deckchair",
+     "x": 570.0,
+     "y": 1290.0,
+     "s": 1.4
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "amato": {
+   "name": "Mrs Amato",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    228,
+    224,
+    222
+   ],
+   "skin": [
+    226,
+    176,
+    138
+   ],
+   "cloth": [
+    60,
+    120,
+    130
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.95"
+  }
+ },
+ "episode_id": "BY-0023",
+ "title": "She Booked Two Seats to the Sea. One Was for a Coat.",
+ "design": "SPOT",
+ "theme": "Relationships",
+ "ending_type": "second chance",
+ "premise": "Coach guide Mr Stickman has to sell the empty seat beside a hundred-and-three-year-old who has buckled a man's coat into it, and learns how many times the trip was put off.",
+ "hook_question": "Why would you buy a seat for a coat?",
+ "final_image": "Two deckchairs facing the sea, a coat in one of them, and Mr Stickman on the phone to his wife.",
+ "synopsis": "Mrs Amato has two tickets and one coat. There is a waiting list, and a rule about empty seats. In the coat pocket is a promise, and Mr Stickman has made the same one at home.",
+ "closing_question": "What trip do you keep putting off, and who is waiting for it?",
+ "hero_object": "the coat",
+ "inspired_by": [
+  "https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "marriage",
+  "travel",
+  "the sea",
+  "someday",
+  "love",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "A SEAT|FOR A COAT?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

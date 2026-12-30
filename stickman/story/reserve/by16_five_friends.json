@@ -1,0 +1,846 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "EMERGENCY BUTTON",
+        "WHO DO WE CALL?"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "night",
+     "text": "The button needed five names. Five people who would come in the night."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "vane": "AGE 99"
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "1 LOU  2 BEA  3 HAMISH",
+        "4 THE TWINS  5 FATHER JOE"
+       ]
+      }
+     ],
+     "speaker": "vane",
+     "key": "Joe",
+     "text": "Lou. Bea. Hamish. The twins count as one. And Father Joe."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "two",
+     "text": "That was quick. Most people get stuck at two."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "vane",
+     "key": "works",
+     "text": "How do you know it works?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "green",
+     "text": "You press it. The light goes green."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "NOT THE BUTTON."
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "vane",
+     "key": "names",
+     "text": "Not the button, dear. The names."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "stopwatch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "stopwatch",
+       "expr": "wide"
+      }
+     },
+     "card": "3:00 AM",
+     "sfx": [
+      "buzz"
+     ],
+     "key": "morning",
+     "text": "Which is how he came to be in her living room at three in the morning."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "TO: ALL FIVE",
+        "HELP."
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 0.6,
+     "key": "hands",
+     "text": "She sent one word. Then she folded her hands."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02b",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "stopwatch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "stopwatch",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 70,
+       "y": 600,
+       "text": "4 MIN 10"
+      }
+     ],
+     "pause": 1.4,
+     "key": "empty",
+     "text": "Four minutes. He went outside to look. The street was empty."
+    }
+   ],
+   "cut": 1,
+   "seed": 9
+  },
+  {
+   "id": "s02c",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "stopwatch"
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "stopwatch",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "care",
+     "text": "People are asleep, Mrs Vane. It doesn't mean they don't care."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "knock3"
+     ],
+     "pause": 0.8,
+     "speaker": "vane",
+     "key": "Lou",
+     "text": "That'll be Lou. He sleeps in his shoes."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "lou": {
+     "x": 580,
+     "act": "stand",
+     "face": -1,
+     "prop": "broom"
+    },
+    "hero": {
+     "x": 880,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b12",
+     "actors": {
+      "lou": {
+       "act": "stand",
+       "prop": "broom",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "hot": true,
+       "text": "5 MIN 20"
+      }
+     ],
+     "speaker": "lou",
+     "key": "he",
+     "text": "Where is he?"
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "vane",
+     "key": "test",
+     "text": "There's nobody, Lou. It's a test."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "lou": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "LOU: BROOM",
+        "BEA: FRYING PAN",
+        "TWINS: ONE COAT, SHARED"
+       ]
+      }
+     ],
+     "sfx": [
+      "door"
+     ],
+     "pause": 0.6,
+     "key": "coat",
+     "text": "Bea brought a frying pan. The twins came in one coat."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "HAMISH:",
+        "IN SPAIN. AT AIRPORT. HOLD ON."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "airport",
+     "text": "Hamish was in Spain. He was already at the airport."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "angry",
+     "text": "Aren't you all angry?"
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "lou": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "lou",
+     "key": "me",
+     "text": "She came for me in 1971. I'd locked myself out."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "vane",
+     "key": "yours",
+     "text": "And who are yours?"
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "214 CONTACTS"
+      }
+     ],
+     "pause": 0.8,
+     "key": "phone",
+     "text": "He had two hundred and fourteen people in his phone."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "DENTIST",
+        "PIZZA",
+        "DEV"
+       ]
+      }
+     ],
+     "pause": 1.2,
+     "key": "Dev",
+     "text": "He scrolled past a dentist. He stopped at Dev."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "DEV'S WEDDING",
+        "I HAD TO WORK."
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "hero",
+     "key": "work",
+     "text": "I missed his wedding. I said I had to work."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "vane",
+     "key": "Did",
+     "text": "Did you?"
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "NO."
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "hero",
+     "key": "No",
+     "text": "No. I just didn't want to go by myself. That was two years ago."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "vane": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "vane",
+     "key": "morning",
+     "text": "Well. It's three in the morning. That's when you find out."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "lounge",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "vane": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "lou": {
+     "x": 530,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    },
+    "hero": {
+     "x": 920,
+     "act": "phone",
+     "face": -1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      },
+      "lou": {
+       "act": "hold",
+       "prop": "cup"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "CALL DEV?",
+        "YES      NO"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.3,
+     "key": "tea",
+     "text": "Nobody in the room drank their tea."
+    },
+    {
+     "id": "b26",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      },
+      "lou": {
+       "expr": "wide"
+      },
+      "vane": {
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "CALLING DEV",
+        "RINGING..."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 1.8,
+     "speaker": "vane",
+     "key": "speaker",
+     "text": "Put it on speaker."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "vane": {
+   "name": "Mrs Vane",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "curls",
+   "hair": [
+    226,
+    222,
+    220
+   ],
+   "skin": [
+    198,
+    146,
+    108
+   ],
+   "cloth": [
+    150,
+    60,
+    80
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.96"
+  },
+  "lou": {
+   "name": "Lou",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "thin",
+   "hair": [
+    200,
+    200,
+    204
+   ],
+   "skin": [
+    236,
+    190,
+    154
+   ],
+   "cloth": [
+    70,
+    90,
+    140
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.98"
+  }
+ },
+ "episode_id": "BY-0016",
+ "title": "She Called Five Friends at 3 AM. Nothing Was Wrong.",
+ "design": "NIGHT",
+ "theme": "Friendship",
+ "ending_type": "open choice",
+ "premise": "Fitting an emergency button for a ninety-nine-year-old, Mr Stickman needs five names who would come in the night, and she insists on testing them at three in the morning.",
+ "hook_question": "Who would come if you called at three in the morning?",
+ "final_image": "Mr Stickman in a room full of people in slippers, his phone in his hand, ringing.",
+ "synopsis": "The emergency button needs five contacts. Mrs Vane gives him five names in ten seconds, then decides to check them at three in the morning. Mr Stickman has two hundred and fourteen names in his phone, and one he has not called in two years.",
+ "closing_question": "Who are your five?",
+ "hero_object": "the list of five names",
+ "inspired_by": [
+  "https://nbcnewyork.com/news/business/money-report/11-quotes-on-living-a-long-happy-life-from-a-102-year-old-who-hasnt-retired-i-dont-do-exceptions/5550013"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "3am friends",
+  "loneliness",
+  "funny",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b08",
+  "text": "3 AM.|WHO COMES?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

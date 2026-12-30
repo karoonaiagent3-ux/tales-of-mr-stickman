@@ -1,0 +1,43 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0022 | The Old Fireman Counted in His Sleep. Always to Eleven. | NIGHT | Setbacks | bittersweet realization
+premise: On the night he has written his resignation, paramedic Mr Stickman sits by a ninety-two-year-old fireman who counts to eleven in his sleep, and assumes he is counting the ones he lost.
+hook: What does a man count for sixty years?
+final: A page in Mr Stickman's notebook, blank except for one line, and an old man who has stopped counting to wait for him.
+synopsis: Mr Kerr carried children out of fires, one under each arm. Now he counts in his sleep and stops at eleven. Mr Stickman keeps a list of his own, and tonight it got one name longer.
+closing: Which list do you keep: what you lost, or what you carried out?
+object: the notebook with six names
+inspired: https://bestlifeonline.com/90-somethings/
+tags: stickman, animated story, firefighter, paramedic, burnout, hope, night shift, borrowed years, short film
+thumb: b01 | ALWAYS|TO ELEVEN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast kerr: Mr Kerr; acc=cardigan; style=thin; hair=216,216,218; skin=232,182,146; cloth=120,50,44; age=old; voice=bm_daniel; speed=0.92
+cast noor: Noor; acc=tie; style=ponytail; hair=40,34,40; skin=198,146,108; voice=af_bella
+# s01 hospital night rain quiet | clock=2 | kerr x=300 act=sit_chair f=1 e=closed; hero x=760 act=stand f=-1
+b01 [kerr act=sit_chair e=closed] {text size=60 y=600: ...9 ...10 ...11} (pause 0.8) @kerr Nine. Ten. ~Eleven~.
+b02 [hero act=stand e=normal] {card 2:00 AM} {lab kerr=AGE 92} The old fireman counted in his sleep, every night, out loud. He always stopped at ~eleven~.
+b03 [noor act=stand x=560 f=1 e=sad; hero e=sad] (pause 0.5) @noor Sixty years. Those must be the ones he couldn't ~save~.
+b04 [noor x=1300; hero act=hold p=letter e=sad] {note x=540 y=600 hot=1: TO THE AMBULANCE SERVICE / I RESIGN} (sfx paper) (pause 0.8) Mr Stickman knew about lists. After eleven years of driving the ambulance, there was a letter in his ~pocket~.
+# s02 hospital night rain sad | cut=1 clock=2 | kerr x=300 act=sit_chair f=1; hero x=760 act=sit_chair f=-1 p=notebook
+b05 [kerr act=sit_chair e=normal] (pause 0.4) @kerr Bad ~night~?
+b06 [hero act=sit_chair p=notebook e=sad] {note x=540 y=600 hot=1: 6 NAMES} (pause 1.2) Mr Stickman opened his notebook. There were six names in it. The last one was still ~wet~.
+b07 [hero act=sit_chair p=notebook e=sad] (pause 0.8) @hero I write them down. So that somebody ~does~.
+b08 [kerr act=sit_chair e=normal] (pause 0.9) @kerr That's right. That's ~decent~.
+b09 [kerr act=sit_chair e=normal] (pause 0.6) @kerr Where's the ~other~ book?
+b10 [hero act=sit_chair e=wide] (pause 0.4) @hero What other ~book~?
+# s03 hospital night rain warm | cut=1 clock=3 | kerr x=300 act=sit_chair f=1; hero x=760 act=sit_chair f=-1
+b11 [kerr act=sit_chair e=happy] {note x=540 y=600 hot=1: 1 AND 2: MILL LANE, 1961 / ONE UNDER EACH ARM} @kerr One and two were Mill Lane. One under each ~arm~. They bit me.
+b12 [kerr act=sit_chair e=happy] {note x=540 y=600 hot=2: 7: WOULDN'T LEAVE THE CAT / 8: THE CAT} (sfx pop) (pause 0.5) @kerr Seven wouldn't leave without the cat. I counted the ~cat~.
+b13 [kerr act=sit_chair e=normal] {note x=540 y=600 hot=1: 11: ONE YELLOW BOOT} (pause 0.9) @kerr Eleven had one yellow boot. She'll be sixty ~now~.
+b14 [hero act=sit_chair e=wide] {text size=56 y=600 hot: THE ONES HE GOT OUT} (sfx heartbeat) (pause 1.4) They weren't the ones he'd lost. They were the ones he got ~out~.
+b15 [hero act=sit_chair e=sad] (pause 0.7) @hero They don't tell us. We drop them at the door, and we never ~hear~.
+b16 [kerr act=sit_chair e=normal] (pause 0.6) @kerr Then ~ask~.
+# s04 hallway night rain tense | cut=1 | noor x=300 act=stand f=1 p=paper; hero x=760 act=stand f=-1
+b17 [noor act=stand p=paper e=angry] {text size=54 y=600: AGAINST THE RULES} @noor You know I can't tell you about ~patients~. You'd be written up.
+b18 [hero act=talk e=sad] {note x=540 y=600 hot=1: TUESDAY. BOY, 7. / BLUE LIPS.} (pause 0.7) @hero Write me up. Tuesday. A boy. He was holding my ~sleeve~.
+b19 [noor act=stand p=paper e=normal] (pause 1.8) She looked at her screen for a long ~time~.
+b20 [noor act=stand e=happy p=none] {note x=540 y=600 hot=2: BAY 4 / WANTS TOAST} (sfx chime) (pause 1.0) @noor Bay four. He's asked for ~toast~. Twice.
+# s05 hospital dawn clear hope | clock=6 | kerr x=300 act=sit_chair f=1 e=closed; hero x=760 act=sit_chair f=-1 p=notebook
+b21 [hero act=sit_chair p=notebook e=normal] {note x=540 y=600 hot=2: (NEW PAGE) / 1. TOAST} (sfx paper) (pause 1.0) He turned the notebook over, and started from the ~back~.
+b22 [kerr act=sit_chair e=closed] {text size=60 y=600: ...10 ...11} (pause 1.4) @kerr Ten. ~Eleven~.
+b23 [hero act=sit_chair e=normal p=notebook] (pause 0.6) @hero You always ~stop~ there.
+b24 [kerr act=sit_chair e=happy] {note x=540 y=600 hot=2: (NEW PAGE) / 1. TOAST} (pause 2.0) @kerr I was waiting for ~yours~.

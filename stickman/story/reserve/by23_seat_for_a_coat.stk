@@ -1,0 +1,41 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0023 | She Booked Two Seats to the Sea. One Was for a Coat. | SPOT | Relationships | second chance
+premise: Coach guide Mr Stickman has to sell the empty seat beside a hundred-and-three-year-old who has buckled a man's coat into it, and learns how many times the trip was put off.
+hook: Why would you buy a seat for a coat?
+final: Two deckchairs facing the sea, a coat in one of them, and Mr Stickman on the phone to his wife.
+synopsis: Mrs Amato has two tickets and one coat. There is a waiting list, and a rule about empty seats. In the coat pocket is a promise, and Mr Stickman has made the same one at home.
+closing: What trip do you keep putting off, and who is waiting for it?
+object: the coat
+inspired: https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html
+tags: stickman, animated story, marriage, travel, the sea, someday, love, borrowed years, short film
+thumb: b01 | A SEAT|FOR A COAT?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast amato: Mrs Amato; acc=cardigan; style=curls; hair=228,224,222; skin=226,176,138; cloth=60,120,130; age=old; soft=1; voice=bf_isabella; speed=0.95
+# s01 street dawn clear neutral | things=bus@700@1330 | amato x=250 act=stand f=1 p=ticket; hero x=640 act=stand f=-1 p=notebook
+b01 [amato act=hold p=ticket e=normal] {note x=540 y=600 hot=2: SEAT 4: MRS AMATO / SEAT 5: A COAT} (sfx door) Mrs Amato had two tickets for the coach to the seaside. The second one was for a ~coat~.
+b02 [hero act=talk p=notebook e=normal] {lab amato=AGE 103} @hero Is somebody ~joining~ you?
+b03 [amato act=stand e=normal] (pause 0.8) @amato My husband. He's running ~late~.
+b04 [hero act=hold p=notebook e=sad] {note x=540 y=600 hot=2: WAITING LIST: 6 / EMPTY SEATS MUST BE SOLD} (sfx buzz) There were six people waiting in the cold, and he had a rule about empty ~seats~.
+b05 [hero act=talk e=sad] (pause 0.3) @hero How ~late~?
+b06 [amato act=stand e=normal] {text size=60 y=600: 6 YEARS} (pause 1.6) @amato Six ~years~ in April.
+b07 [hero act=hold p=pen e=normal] {note x=540 y=600 hot=2: SEAT 5: / MR AMATO. BOARDED.} (sfx stamp) (pause 0.8) He ticked the ~box~. If anyone checked, it would come out of his pay.
+# s02 park day clear quiet | bench=0 things=bench@330@1290 | amato x=290 act=sit_chair f=1; hero x=760 act=stand f=-1 p=cup
+b08 [hero act=hold p=cup e=normal] {card REST STOP} @hero Did he like the ~sea~?
+b09 [amato act=sit_chair e=happy] (pause 0.5) @amato He never ~saw~ it.
+b10 [amato act=sit_chair e=normal] {note x=540 y=600 hot=0: 1988: WORK / 1994: THE ROOF / 2003: HIS KNEE / 2011: NEXT YEAR} (sfx paper) @amato There was always a good ~reason~. They were all good reasons. That was the trouble.
+b11 [hero act=phone p=phone e=normal] {popup hot=1: NELLIE: / DID U ASK FOR THE WEEK OFF?} (sfx buzz) (pause 0.9) Mr Stickman's wife had never seen the sea either. He typed what he always ~typed~.
+b12 [hero act=phone p=phone e=sad] {popup hot=1: YOU: / BUSY SEASON. NEXT YEAR, PROMISE.} (pause 1.4) His thumb stayed over the ~button~.
+# s03 beach day clear quiet | things=deckchair@300@1290@1.4,deckchair@570@1290@1.4 | amato x=290 act=sit_chair f=1; hero x=850 act=stand f=-1
+b13 [amato act=sit_chair e=wide] {thing coat x=560 y=1100 s=1} {text size=56 y=600: THE SEA} (sfx whoosh) (pause 1.6) She put the coat in the good chair. The one with the ~view~.
+b14 [amato act=sit_chair e=normal] {thing coat x=560 y=1100 s=1} (pause 0.8) @amato Well, Sal. It's ~big~.
+b14b [amato act=sit_chair e=closed] {thing coat x=560 y=1100 s=1} (pause 1.4) She told him about it for an hour. The boats. The dogs. The price of the ~ice~ cream.
+b15 [hero act=slump e=sad] {thing coat x=560 y=1100 s=1} (pause 0.7) The wind got up. Mr Stickman only had his ~scarf~.
+b16 [amato act=sit_chair e=happy] {thing coat x=560 y=1100 s=1} (pause 0.4) @amato Put it on. He'd hate to see a man ~shiver~.
+b17 [hero act=reach e=wide] {note x=540 y=600 hot=2: IN THE POCKET: / NEXT YEAR. I PROMISE. SAL} (sfx paper) (pause 1.8) There was something in the ~pocket~.
+b18 [hero act=stand e=sad] (pause 0.7) @hero Did you know this was ~here~?
+b19 [amato act=sit_chair e=normal] {text size=56 y=600: ONE EVERY YEAR} (pause 1.0) @amato That's only 2011. I've got a ~drawer~.
+# s04 beach dusk clear hope | cut=1 things=deckchair@300@1290@1.4,deckchair@570@1290@1.4 | amato x=290 act=sit_chair f=1; hero x=850 act=stand f=-1 p=phone
+b20 [hero act=phone p=phone e=normal] {thing coat x=560 y=1100 s=1} {card 5:00 PM. LAST CALL.} (sfx buzz) At five, the coach was ready to leave. Forty people were on it. Its guide was on the ~phone~.
+b21 [hero act=phone p=phone e=normal] {thing coat x=560 y=1100 s=1} (pause 0.4) @hero Nellie? Can you pack a ~bag~?
+b22 [hero act=phone p=phone e=happy; amato e=wide] {thing coat x=560 y=1100 s=1} {popup hot=1: NELLIE: / FOR NEXT YEAR?} (sfx pop) (pause 0.8) She asked him what ~year~.
+b23 [hero act=phone p=phone e=happy; amato e=happy] {thing coat x=560 y=1100 s=1} {popup hot=1: YOU: / THE 6:15.} (sfx chime) (pause 2.0) @hero The six ~fifteen~.

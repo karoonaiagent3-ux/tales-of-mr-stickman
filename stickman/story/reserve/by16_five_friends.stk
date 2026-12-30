@@ -1,0 +1,47 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0016 | She Called Five Friends at 3 AM. Nothing Was Wrong. | NIGHT | Friendship | open choice
+premise: Fitting an emergency button for a ninety-nine-year-old, Mr Stickman needs five names who would come in the night, and she insists on testing them at three in the morning.
+hook: Who would come if you called at three in the morning?
+final: Mr Stickman in a room full of people in slippers, his phone in his hand, ringing.
+synopsis: The emergency button needs five contacts. Mrs Vane gives him five names in ten seconds, then decides to check them at three in the morning. Mr Stickman has two hundred and fourteen names in his phone, and one he has not called in two years.
+closing: Who are your five?
+object: the list of five names
+inspired: https://nbcnewyork.com/news/business/money-report/11-quotes-on-living-a-long-happy-life-from-a-102-year-old-who-hasnt-retired-i-dont-do-exceptions/5550013
+tags: stickman, animated story, friendship, 3am friends, loneliness, funny, borrowed years, short film
+thumb: b08 | 3 AM.|WHO COMES?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast vane: Mrs Vane; acc=cardigan; style=curls; hair=226,222,220; skin=198,146,108; cloth=150,60,80; age=old; soft=1; voice=bf_isabella; speed=0.96
+cast lou: Lou; acc=cardigan,glasses; style=thin; hair=200,200,204; skin=236,190,154; cloth=70,90,140; age=old; voice=bm_lewis; speed=0.98
+# s01 lounge dusk clear quiet | things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=notebook
+b01 [hero act=hold p=notebook e=normal] {note x=540 y=600 hot=1: EMERGENCY BUTTON / WHO DO WE CALL?} (sfx paper) The button needed five names. Five people who would come in the ~night~.
+b02 [vane act=sit_chair e=happy] {lab vane=AGE 99} {note x=540 y=600 hot=1: 1 LOU  2 BEA  3 HAMISH / 4 THE TWINS  5 FATHER JOE} @vane Lou. Bea. Hamish. The twins count as one. And Father ~Joe~.
+b03 [hero act=talk p=notebook e=normal] (pause 0.4) @hero That was quick. Most people get stuck at ~two~.
+b04 [vane act=sit_chair e=normal] (pause 0.5) @vane How do you know it ~works~?
+b05 [hero act=shrug e=normal] @hero You press it. The light goes ~green~.
+b06 [vane act=sit_chair e=normal] {text size=56 y=600: NOT THE BUTTON.} (pause 0.8) @vane Not the button, dear. The ~names~.
+# s02 lounge night clear tense | cut=1 clock=3 things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=stopwatch
+b07 [hero act=hold p=stopwatch e=wide] {card 3:00 AM} (sfx buzz) Which is how he came to be in her living room at three in the ~morning~.
+b08 [vane act=sit_chair e=happy] {popup hot=1: TO: ALL FIVE / HELP.} (sfx heartbeat) (pause 0.6) She sent one word. Then she folded her ~hands~.
+# s02b street night clear sad | cut=1 seed=9 | hero x=560 act=stand f=1 p=stopwatch
+b09 [hero act=hold p=stopwatch e=sad] {text size=70 y=600: 4 MIN 10} (pause 1.4) Four minutes. He went outside to look. The street was ~empty~.
+# s02c lounge night clear tense | cut=1 clock=3 things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=stopwatch
+b10 [hero act=talk p=stopwatch e=sad] (pause 0.4) @hero People are asleep, Mrs Vane. It doesn't mean they don't ~care~.
+b11 [vane act=sit_chair e=normal] (sfx knock3) (pause 0.8) @vane That'll be ~Lou~. He sleeps in his shoes.
+# s03 lounge night clear joy | cut=1 clock=3 things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; lou x=580 act=stand f=-1 p=broom; hero x=880 act=stand f=-1
+b12 [lou act=stand p=broom e=angry] {text size=56 y=600 hot: 5 MIN 20} @lou Where is ~he~?
+b13 [vane act=sit_chair e=happy] (pause 0.4) @vane There's nobody, Lou. It's a ~test~.
+b14 [lou act=stand e=normal] {note x=540 y=600 hot=3: LOU: BROOM / BEA: FRYING PAN / TWINS: ONE COAT, SHARED} (sfx door) (pause 0.6) Bea brought a frying pan. The twins came in one ~coat~.
+b15 [hero act=stand e=wide] {popup hot=1: HAMISH: / IN SPAIN. AT AIRPORT. HOLD ON.} (sfx buzz) Hamish was in Spain. He was already at the ~airport~.
+b16 [hero act=talk e=normal] (pause 0.5) @hero Aren't you all ~angry~?
+b17 [lou act=shrug e=happy] (pause 0.7) @lou She came for ~me~ in 1971. I'd locked myself out.
+# s04 lounge night clear quiet | cut=1 clock=3 things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=phone
+b18 [vane act=sit_chair e=normal] (pause 0.4) @vane And who are ~yours~?
+b19 [hero act=phone p=phone e=normal] {text size=56 y=600: 214 CONTACTS} (pause 0.8) He had two hundred and fourteen people in his ~phone~.
+b20 [hero act=phone p=phone e=sad] {note x=540 y=600 hot=3: DENTIST / PIZZA / DEV} (pause 1.2) He scrolled past a dentist. He stopped at ~Dev~.
+b21 [hero act=slump e=sad] {note x=540 y=600 hot=2: DEV'S WEDDING / I HAD TO WORK.} (pause 0.8) @hero I missed his wedding. I said I had to ~work~.
+b22 [vane act=sit_chair e=normal] (pause 0.3) @vane ~Did~ you?
+b23 [hero act=stand e=closed] {text size=60 y=600: NO.} (pause 1.4) @hero ~No~. I just didn't want to go by myself. That was two years ago.
+b24 [vane act=sit_chair e=happy] (pause 0.9) @vane Well. It's three in the ~morning~. That's when you find out.
+# s05 lounge night clear hope | cut=1 clock=3 things=armchair@240@1290 | vane x=250 act=sit_chair f=1 y=1290; lou x=530 act=stand f=1 p=cup; hero x=920 act=phone f=-1 p=phone
+b25 [hero act=phone p=phone e=sad; lou act=hold p=cup] {popup hot=1: CALL DEV? / YES      NO} (sfx heartbeat) (pause 1.3) Nobody in the room drank their ~tea~.
+b26 [hero act=phone p=phone e=wide; lou e=wide; vane e=wide] {popup hot=1: CALLING DEV / RINGING...} (sfx buzz) (pause 1.8) @vane Put it on ~speaker~.

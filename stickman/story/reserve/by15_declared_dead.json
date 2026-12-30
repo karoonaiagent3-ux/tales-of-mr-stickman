@@ -1,0 +1,741 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "voss": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "voss": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "TICKET 41",
+     "sfx": [
+      "ding"
+     ],
+     "key": "March",
+     "text": "The man at Mr Stickman's desk had been dead since March."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "voss": {
+       "act": "stand",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "MR VOSS, 97",
+        "STATUS: DECEASED"
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "voss",
+     "key": "complain",
+     "text": "I'd like to complain."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "speaker": "hero",
+     "key": "dead",
+     "text": "Sir, it says here that you're dead."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "voss": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "4TH TIME"
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "voss",
+     "key": "fourth",
+     "text": "I know. It's the fourth time. You'd think I'd be better at it."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "PROOF OF LIFE",
+        "SIGNED BY SOMEONE",
+        "WHO KNOWS HIM"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "knew",
+     "text": "To be alive again, he needed a signature from somebody who knew him."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "neighbour",
+     "text": "A brother? A friend? A neighbour?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "voss": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "BROTHER: DECEASED",
+        "BEST MAN: DECEASED",
+        "NEIGHBOUR: DECEASED"
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "voss",
+     "key": "right",
+     "text": "They're all in your computer. And that lot, you got right."
+    }
+   ],
+   "clock": 11
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "crewe": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "crewe": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "hot": true,
+       "text": "FALSE SIGNATURE = FIRED"
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "speaker": "crewe",
+     "key": "stranger",
+     "text": "No signature, no life. And don't you dare sign for a stranger."
+    }
+   ],
+   "cut": 1,
+   "clock": 12
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "voss": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "morning",
+     "text": "Is there anything that proves it? What did you do this morning?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "voss": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "voss",
+     "key": "be",
+     "text": "I decided not to be."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "what",
+     "text": "Not to be what?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "voss": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "7:00 KETTLE",
+        "7:05 DECIDE"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "voss",
+     "key": "Dead",
+     "text": "Dead. I do it every day. Just after the kettle."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "voss": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "voss",
+     "key": "you",
+     "text": "What did you do this morning?"
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "TODAY: CAME HERE",
+        "YESTERDAY: CAME HERE",
+        "SATURDAY: ..."
+       ]
+      }
+     ],
+     "pause": 1.4,
+     "key": "here",
+     "text": "Mr Stickman thought about it. He had come here. Before that, he'd come here."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "MR STICKMAN",
+        "STATUS: ALIVE"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 0.9,
+     "key": "for",
+     "text": "The computer said he was alive. It didn't say what for."
+    }
+   ],
+   "cut": 1,
+   "clock": 12
+  },
+  {
+   "id": "s04",
+   "location": "cafe",
+   "time": "day",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "voss": {
+     "x": 230,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 850,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "card": "BACK AT 3",
+     "sfx": [
+      "door"
+     ],
+     "key": "meet",
+     "text": "He put a sign on his desk. If he had to know the man, he'd better go and meet him."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "voss": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "DOMINOES",
+        "VOSS 6, STICKMAN 0"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "times",
+     "text": "They had chips. They played dominoes. Mr Voss won six times."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "angry"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "domino",
+     "text": "That's my domino. It was in your sleeve."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "voss": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "voss",
+     "key": "dead",
+     "text": "Well, I'm dead. Who's going to arrest me?"
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.1,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "crewe": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "hold",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "crewe": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "KNOWN HIM FOR:",
+        "2 HOURS"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "crewe",
+     "key": "man",
+     "text": "You know this man?"
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "dominoes",
+     "text": "He takes three sugars, and he cheats at dominoes."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "happy"
+      },
+      "crewe": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "MR VOSS: ALIVE",
+        "MR STICKMAN: FINAL WARNING"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "pause": 0.6,
+     "key": "warning",
+     "text": "He signed it. It cost him a final warning."
+    }
+   ],
+   "cut": 1,
+   "clock": 3
+  },
+  {
+   "id": "s06",
+   "location": "apartment",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "cup"
+    }
+   },
+   "beats": [
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "cup",
+       "expr": "normal"
+      }
+     },
+     "card": "NEXT DAY, 7:05 AM",
+     "key": "buzzed",
+     "text": "The next morning, the kettle boiled. His phone buzzed."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "MR VOSS:",
+        "DECIDED YET?"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 1.2,
+     "speaker": "voss",
+     "key": "yet",
+     "text": "Decided yet?"
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "YOU:",
+        "YES. DOMINOES AT 1."
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.8,
+     "speaker": "hero",
+     "key": "Yes",
+     "text": "Yes. And roll your sleeves up."
+    }
+   ],
+   "clock": 7
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "voss": {
+   "name": "Mr Voss",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "waves",
+   "hair": [
+    222,
+    220,
+    216
+   ],
+   "skin": [
+    232,
+    184,
+    146
+   ],
+   "cloth": [
+    70,
+    110,
+    96
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.95"
+  },
+  "crewe": {
+   "name": "Ms Crewe",
+   "acc": [
+    "glasses"
+   ],
+   "style": "topbun",
+   "hair": [
+    60,
+    44,
+    40
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "BY-0015",
+ "title": "He Was Declared Dead. He Came In to Complain.",
+ "design": "SPOT",
+ "theme": "Work",
+ "ending_type": "reversal",
+ "premise": "Records clerk Mr Stickman must find someone who can swear that a ninety-seven-year-old is still alive, when everyone who knew the man is dead in the same computer.",
+ "hook_question": "How do you prove that you are alive?",
+ "final_image": "Mr Stickman at his own front door at seven in the morning, a kettle on, answering a message that asks if he has decided yet.",
+ "synopsis": "Mr Voss has been dead since March, according to the computer. To be alive again he needs a signature from someone who knows him, and they are all in the computer too. Mr Stickman has a rule book, a queue and a lunch he never takes.",
+ "closing_question": "If someone had to prove you were alive this week, what would they point at?",
+ "hero_object": "the proof of life form",
+ "inspired_by": [
+  "https://www.upworthy.com/centenarians-answer-taboo-questions-about-sex-death-and-what-they-really-think-about-young-people/?nb=1"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "funny",
+  "bureaucracy",
+  "being alive",
+  "old age",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "OFFICIALLY|DEAD."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

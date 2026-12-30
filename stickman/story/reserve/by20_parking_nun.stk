@@ -1,0 +1,44 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0020 | A Nun of 98 Got a Parking Ticket. She Said Thank You. | SPOT | Setbacks | reversal
+premise: Traffic warden Mr Stickman writes down every insult he is given and reads them at night, until a ninety-eight-year-old nun hands him a heavy shopping bag and forgets to take it back.
+hook: Why would anyone thank a traffic warden?
+final: A second parking ticket on the same small car, and a nun of ninety-eight looking at the sky.
+synopsis: Nobody has ever thanked Mr Stickman for a parking ticket. Sister Bea does. He keeps two hundred and twelve insults in a notebook, and she has only one question about her shopping.
+closing: What are you still carrying that somebody just handed to you?
+object: the shopping bag
+inspired: https://legacyproject.human.cornell.edu/page/20
+tags: stickman, animated story, funny, letting go, insults, stress, kindness, borrowed years, short film
+thumb: b02 | A TICKET.|A THANK YOU?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast bea: Sister Bea; acc=cardigan,glasses; style=waves; hair=232,232,236; skin=238,196,166; cloth=50,60,90; age=old; soft=1; voice=bf_emma; speed=0.95
+cast rudd: Mr Rudd; acc=tie; style=thin; hair=90,70,56; skin=236,180,150; voice=am_onyx
+# s01 street day clear neutral | things=car@880@1330@0.8 | bea x=250 act=stand f=1; hero x=620 act=stand f=-1 p=notebook
+b01 [hero act=hold p=notebook e=normal] {note x=540 y=600 hot=1: PARKING FINE / $60} (sfx paper) On a Tuesday, Mr Stickman gave a parking ticket to a ~nun~.
+b02 [bea act=stand e=happy] {lab bea=AGE 98} (pause 0.5) @bea ~Thank~ you, dear.
+b03 [hero act=stand e=wide] {text size=60 y=600: 9 YEARS. FIRST ONE.} (pause 1.0) In nine years, nobody had ever ~said~ that.
+# s02 apartment night clear sad | clock=11 | hero x=560 act=hold f=1 p=notebook
+b04 [hero act=hold p=notebook e=sad] {note x=540 y=600 hot=3: NO. 209: PARASITE / NO. 210: GET A REAL JOB / NO. 212: (VERY RUDE)} (pause 0.6) What people said, he wrote down. He had two hundred and twelve. He read them before ~bed~.
+b05 [hero act=hold p=notebook e=angry] {bubble x=640 y=720: AND ANOTHER THING...} (pause 0.8) Sometimes, at two in the morning, he thought of a good ~answer~.
+# s03 street day clear quiet | cut=1 things=car@880@1330@0.8 | bea x=250 act=stand f=1 p=bag; hero x=650 act=stand f=-1
+b06 [bea act=hold p=bag e=happy] {card TUESDAY AGAIN} @bea Hold this a moment, would you? I'm looking for my ~keys~.
+b07 [hero act=hold p=bag e=normal; bea act=stand p=none] {text size=56 y=600: POTATOES. ALL POTATOES.} (sfx thud) It was full of ~potatoes~.
+b08 [bea act=stand e=normal] (pause 0.4) She looked in one pocket. She told him about her knees, and the price of bread. She looked in the ~other~ pocket.
+b09 [hero act=slump p=bag e=sad] {text size=60 y=600: 9 MINUTES} (pause 0.9) Nine minutes went ~by~.
+b10 [bea act=stand e=normal] (pause 0.3) @bea Is that ~heavy~?
+b11 [hero act=slump p=bag e=sad] (pause 0.3) @hero A ~bit~, yes.
+b12 [bea act=stand e=normal] (pause 0.7) @bea Then why are you still ~holding~ it?
+b13 [hero act=hold p=bag e=wide] (pause 0.5) @hero Because you ~gave~ it to me.
+b14 [bea act=point e=happy] {note x=540 y=600 hot=1: NO. 1 TO NO. 212} (sfx chime) (pause 1.6) She looked at the notebook in his pocket. She didn't say ~anything~ at all.
+# s04 street day rain tense | cut=1 | rudd x=300 act=stand f=1; hero x=760 act=stand f=-1 p=notebook
+b15 [rudd act=point e=angry] {bubble x=360 y=700: YOU PEOPLE ARE LEECHES!} (sfx whoosh) @rudd You people are ~leeches~! You know that?
+b16 [hero act=hold p=pen e=normal] {note x=540 y=600 hot=1: NO. 213:} (sfx heartbeat) (pause 0.9) He took out his ~pen~.
+b17 [hero act=stand p=none e=closed] {text size=60 y=600: ...LET IT BE.} (pause 1.6) He could feel the ~weight~ of it. It was Mr Rudd's. He left it with Mr Rudd.
+b18 [hero act=talk e=happy; rudd act=stand e=wide] (pause 0.6) @hero Mind the ~puddle~, sir.
+# s05 street dusk clear hope | cut=1 | hero x=560 act=stand f=1 p=notebook
+b19 [hero act=reach p=notebook e=normal] {note x=540 y=600 hot=0: NO. 1 TO NO. 212 / RECYCLING} (sfx thud) (pause 1.0) Nine years of answers went into the recycling. It landed like a bag of ~potatoes~.
+# s06 street day clear joy | cut=1 things=car@880@1330@0.8 | bea x=250 act=stand f=1; hero x=620 act=stand f=-1 p=paper
+b20 [hero act=stand e=normal p=paper] {card TUESDAY. AGAIN.} The next week, at the same time, the little car was parked on exactly the same double ~line~.
+b21 [hero act=talk e=happy p=paper] (pause 0.3) @hero Sister Bea. You do this on ~purpose~.
+b22 [bea act=stand e=happy] (pause 0.5) @bea I like the ~company~.
+b23 [hero act=think e=normal p=paper] {note x=540 y=600 hot=2: DRIVER'S AGE: 98 / LICENCE: ?} (pause 1.0) @hero You're ninety-eight. Have you got a ~licence~?
+b24 [bea act=stand e=closed] {text size=60 y=600 hot: ...} (pause 2.0) @bea Let it ~be~, dear.

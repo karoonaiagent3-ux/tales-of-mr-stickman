@@ -1,0 +1,722 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "bea": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "PARKING FINE",
+        "$60"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "nun",
+     "text": "On a Tuesday, Mr Stickman gave a parking ticket to a nun."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "bea": "AGE 98"
+     },
+     "pause": 0.5,
+     "speaker": "bea",
+     "key": "Thank",
+     "text": "Thank you, dear."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "9 YEARS. FIRST ONE."
+      }
+     ],
+     "pause": 1.0,
+     "key": "said",
+     "text": "In nine years, nobody had ever said that."
+    }
+   ],
+   "things": [
+    {
+     "kind": "thing",
+     "name": "car",
+     "x": 880.0,
+     "y": 1330.0,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "apartment",
+   "time": "night",
+   "weather": "clear",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "hold",
+     "face": 1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "NO. 209: PARASITE",
+        "NO. 210: GET A REAL JOB",
+        "NO. 212: (VERY RUDE)"
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "key": "bed",
+     "text": "What people said, he wrote down. He had two hundred and twelve. He read them before bed."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "notebook",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 640,
+       "y": 720,
+       "text": "AND ANOTHER THING..."
+      }
+     ],
+     "pause": 0.8,
+     "key": "answer",
+     "text": "Sometimes, at two in the morning, he thought of a good answer."
+    }
+   ],
+   "clock": 11
+  },
+  {
+   "id": "s03",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "bea": {
+     "x": 250,
+     "act": "stand",
+     "face": 1,
+     "prop": "bag"
+    },
+    "hero": {
+     "x": 650,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "bea": {
+       "act": "hold",
+       "prop": "bag",
+       "expr": "happy"
+      }
+     },
+     "card": "TUESDAY AGAIN",
+     "speaker": "bea",
+     "key": "keys",
+     "text": "Hold this a moment, would you? I'm looking for my keys."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "bag",
+       "expr": "normal"
+      },
+      "bea": {
+       "act": "stand",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "POTATOES. ALL POTATOES."
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "potatoes",
+     "text": "It was full of potatoes."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "key": "other",
+     "text": "She looked in one pocket. She told him about her knees, and the price of bread. She looked in the other pocket."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "prop": "bag",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "9 MINUTES"
+      }
+     ],
+     "pause": 0.9,
+     "key": "by",
+     "text": "Nine minutes went by."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "bea",
+     "key": "heavy",
+     "text": "Is that heavy?"
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "prop": "bag",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "bit",
+     "text": "A bit, yes."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "bea",
+     "key": "holding",
+     "text": "Then why are you still holding it?"
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "bag",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "gave",
+     "text": "Because you gave it to me."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "bea": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "NO. 1 TO NO. 212"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.6,
+     "key": "anything",
+     "text": "She looked at the notebook in his pocket. She didn't say anything at all."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "car",
+     "x": 880.0,
+     "y": 1330.0,
+     "s": 0.8
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "day",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "rudd": {
+     "x": 300,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "rudd": {
+       "act": "point",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 360,
+       "y": 700,
+       "text": "YOU PEOPLE ARE LEECHES!"
+      }
+     ],
+     "sfx": [
+      "whoosh"
+     ],
+     "speaker": "rudd",
+     "key": "leeches",
+     "text": "You people are leeches! You know that?"
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "NO. 213:"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 0.9,
+     "key": "pen",
+     "text": "He took out his pen."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": null,
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "...LET IT BE."
+      }
+     ],
+     "pause": 1.6,
+     "key": "weight",
+     "text": "He could feel the weight of it. It was Mr Rudd's. He left it with Mr Rudd."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy"
+      },
+      "rudd": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "puddle",
+     "text": "Mind the puddle, sir."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "NO. 1 TO NO. 212",
+        "RECYCLING"
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 1.0,
+     "key": "potatoes",
+     "text": "Nine years of answers went into the recycling. It landed like a bag of potatoes."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "day",
+   "weather": "clear",
+   "mood": "joy",
+   "cast": {
+    "bea": {
+     "x": 250,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 620,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "prop": "paper"
+      }
+     },
+     "card": "TUESDAY. AGAIN.",
+     "key": "line",
+     "text": "The next week, at the same time, the little car was parked on exactly the same double line."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "happy",
+       "prop": "paper"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "purpose",
+     "text": "Sister Bea. You do this on purpose."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "bea",
+     "key": "company",
+     "text": "I like the company."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "normal",
+       "prop": "paper"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "DRIVER'S AGE: 98",
+        "LICENCE: ?"
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "hero",
+     "key": "licence",
+     "text": "You're ninety-eight. Have you got a licence?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "bea": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "hot": true,
+       "text": "..."
+      }
+     ],
+     "pause": 2.0,
+     "speaker": "bea",
+     "key": "be",
+     "text": "Let it be, dear."
+    }
+   ],
+   "cut": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "car",
+     "x": 880.0,
+     "y": 1330.0,
+     "s": 0.8
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "bea": {
+   "name": "Sister Bea",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "waves",
+   "hair": [
+    232,
+    232,
+    236
+   ],
+   "skin": [
+    238,
+    196,
+    166
+   ],
+   "cloth": [
+    50,
+    60,
+    90
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.95"
+  },
+  "rudd": {
+   "name": "Mr Rudd",
+   "acc": [
+    "tie"
+   ],
+   "style": "thin",
+   "hair": [
+    90,
+    70,
+    56
+   ],
+   "skin": [
+    236,
+    180,
+    150
+   ],
+   "voice": "am_onyx"
+  }
+ },
+ "episode_id": "BY-0020",
+ "title": "A Nun of 98 Got a Parking Ticket. She Said Thank You.",
+ "design": "SPOT",
+ "theme": "Setbacks",
+ "ending_type": "reversal",
+ "premise": "Traffic warden Mr Stickman writes down every insult he is given and reads them at night, until a ninety-eight-year-old nun hands him a heavy shopping bag and forgets to take it back.",
+ "hook_question": "Why would anyone thank a traffic warden?",
+ "final_image": "A second parking ticket on the same small car, and a nun of ninety-eight looking at the sky.",
+ "synopsis": "Nobody has ever thanked Mr Stickman for a parking ticket. Sister Bea does. He keeps two hundred and twelve insults in a notebook, and she has only one question about her shopping.",
+ "closing_question": "What are you still carrying that somebody just handed to you?",
+ "hero_object": "the shopping bag",
+ "inspired_by": [
+  "https://legacyproject.human.cornell.edu/page/20"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "funny",
+  "letting go",
+  "insults",
+  "stress",
+  "kindness",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "A TICKET.|A THANK YOU?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

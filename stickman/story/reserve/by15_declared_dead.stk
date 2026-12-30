@@ -1,0 +1,45 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0015 | He Was Declared Dead. He Came In to Complain. | SPOT | Work | reversal
+premise: Records clerk Mr Stickman must find someone who can swear that a ninety-seven-year-old is still alive, when everyone who knew the man is dead in the same computer.
+hook: How do you prove that you are alive?
+final: Mr Stickman at his own front door at seven in the morning, a kettle on, answering a message that asks if he has decided yet.
+synopsis: Mr Voss has been dead since March, according to the computer. To be alive again he needs a signature from someone who knows him, and they are all in the computer too. Mr Stickman has a rule book, a queue and a lunch he never takes.
+closing: If someone had to prove you were alive this week, what would they point at?
+object: the proof of life form
+inspired: https://www.upworthy.com/centenarians-answer-taboo-questions-about-sex-death-and-what-they-really-think-about-young-people/?nb=1
+tags: stickman, animated story, funny, bureaucracy, being alive, old age, borrowed years, short film
+thumb: b02 | OFFICIALLY|DEAD.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast voss: Mr Voss; acc=cardigan; style=waves; hair=222,220,216; skin=232,184,146; cloth=70,110,96; age=old; voice=bm_daniel; speed=0.95
+cast crewe: Ms Crewe; acc=glasses; style=topbun; hair=60,44,40; skin=206,154,116; voice=af_bella
+# s01 office day clear neutral | clock=11 | voss x=300 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b01 [voss act=stand e=normal] {card TICKET 41} (sfx ding) The man at Mr Stickman's desk had been dead since ~March~.
+b02 [voss act=stand e=angry] {note x=540 y=600 hot=2: MR VOSS, 97 / STATUS: DECEASED} (pause 0.6) @voss I'd like to ~complain~.
+b03 [hero act=hold p=paper e=wide] @hero Sir, it says here that you're ~dead~.
+b04 [voss act=shrug e=normal] {text size=60 y=600: 4TH TIME} (pause 0.5) @voss I know. It's the ~fourth~ time. You'd think I'd be better at it.
+b05 [hero act=hold p=paper e=normal] {note x=540 y=600 hot=2: PROOF OF LIFE / SIGNED BY SOMEONE / WHO KNOWS HIM} (sfx paper) To be alive again, he needed a signature from somebody who ~knew~ him.
+b06 [hero act=talk p=paper e=normal] (pause 0.3) @hero A brother? A friend? A ~neighbour~?
+b07 [voss act=stand e=sad] {note x=540 y=600 hot=3: BROTHER: DECEASED / BEST MAN: DECEASED / NEIGHBOUR: DECEASED} (pause 1.0) @voss They're all in your computer. And that lot, you got ~right~.
+# s02 office day clear tense | cut=1 clock=12 | crewe x=300 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b08 [crewe act=point e=angry] {text size=54 y=600 hot: FALSE SIGNATURE = FIRED} (sfx thud) @crewe No signature, no life. And don't you dare sign for a ~stranger~.
+# s03 office day clear quiet | cut=1 clock=12 | voss x=300 act=stand f=1; hero x=780 act=stand f=-1
+b09 [hero act=talk e=sad] @hero Is there anything that proves it? What did you do this ~morning~?
+b10 [voss act=stand e=normal] (pause 0.6) @voss I decided not to ~be~.
+b11 [hero act=stand e=wide] (pause 0.3) @hero Not to be ~what~?
+b12 [voss act=stand e=happy] {note x=540 y=600 hot=2: 7:00 KETTLE / 7:05 DECIDE} (pause 0.8) @voss ~Dead~. I do it every day. Just after the kettle.
+b13 [voss act=point e=normal] (pause 0.6) @voss What did ~you~ do this morning?
+b14 [hero act=think e=normal] {note x=540 y=600 hot=3: TODAY: CAME HERE / YESTERDAY: CAME HERE / SATURDAY: ...} (pause 1.4) Mr Stickman thought about it. He had come here. Before that, he'd come ~here~.
+b15 [hero act=slump e=sad] {note x=540 y=600 hot=0: MR STICKMAN / STATUS: ALIVE} (sfx buzz) (pause 0.9) The computer said he was alive. It didn't say what ~for~.
+# s04 cafe day clear warm | things=table@540@1290@1.1@front | voss x=230 act=sit_chair f=1; hero x=850 act=sit_chair f=-1
+b16 [hero act=sit_chair e=normal] {card BACK AT 3} (sfx door) He put a sign on his desk. If he had to know the man, he'd better go and ~meet~ him.
+b17 [voss act=sit_chair e=happy] {note x=540 y=600 hot=2: DOMINOES / VOSS 6, STICKMAN 0} (sfx pop) They had chips. They played dominoes. Mr Voss won six ~times~.
+b18 [hero act=sit_chair e=angry] (pause 0.4) @hero That's my ~domino~. It was in your sleeve.
+b19 [voss act=sit_chair e=happy] (pause 0.8) @voss Well, I'm ~dead~. Who's going to arrest me?
+# s05 office dusk clear hope | cut=1 clock=3 | crewe x=300 act=stand f=1; hero x=780 act=hold f=-1 p=pen
+b20 [crewe act=point e=angry] {note x=540 y=600 hot=2: KNOWN HIM FOR: / 2 HOURS} (sfx paper) @crewe You know this ~man~?
+b21 [hero act=hold p=pen e=normal] (pause 0.7) @hero He takes three sugars, and he cheats at ~dominoes~.
+b22 [hero act=hold p=pen e=happy; crewe act=stand e=wide] {note x=540 y=600 hot=1: MR VOSS: ALIVE / MR STICKMAN: FINAL WARNING} (sfx stamp) (pause 0.6) He signed it. It cost him a final ~warning~.
+# s06 apartment dawn clear hope | clock=7 | hero x=560 act=stand f=1 p=cup
+b23 [hero act=hold p=cup e=normal] {card NEXT DAY, 7:05 AM} The next morning, the kettle boiled. His phone ~buzzed~.
+b24 [hero act=phone p=phone e=normal] {popup hot=1: MR VOSS: / DECIDED YET?} (sfx buzz) (pause 1.2) @voss Decided ~yet~?
+b25 [hero act=phone p=phone e=happy] {popup hot=1: YOU: / YES. DOMINOES AT 1.} (sfx chime) (pause 1.8) @hero ~Yes~. And roll your sleeves up.

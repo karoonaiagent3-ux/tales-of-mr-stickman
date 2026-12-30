@@ -1,0 +1,40 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0025 | He Never Opened His Father's Letter. For 80 Years. | NIGHT | Relationships | open choice
+premise: A ninety-nine-year-old who grew up in an orphanage asks the night carer, Mr Stickman, to open the letter his father sent eighty years ago, on the night Mr Stickman's own unheard voicemail is about to be deleted.
+hook: Why would you keep a letter for eighty years and never open it?
+final: Mr Stickman's thumb over a voicemail from his father, at two minutes to midnight.
+synopsis: Mr Dunmore's father left him at an orphanage and wrote once. The envelope has never been opened. Tonight he wants it read, and his eyes are gone, so the reading falls to Mr Stickman, who has a message of his own he has not played.
+closing: Would you press play?
+object: the unopened letter
+inspired: https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html
+tags: stickman, animated story, forgiveness, fathers, unopened letter, family, borrowed years, short film
+thumb: b01 | UNOPENED|80 YEARS.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast dunmore: Mr Dunmore; acc=cardigan,glasses; style=thin; hair=222,222,224; skin=196,142,104; cloth=60,80,60; age=old; voice=bm_daniel; speed=0.92
+# s01 lounge night rain quiet | clock=11 things=armchair@240@1290 | dunmore x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1
+b01 [dunmore act=sit_chair e=normal] {note x=540 y=600 hot=1: FROM: FATHER / 1946. NEVER OPENED.} (sfx paper) Mr Dunmore had kept the letter for eighty years. He had never ~opened~ it.
+b02 [hero act=stand e=normal] {lab dunmore=AGE 99} (pause 0.4) @hero Weren't you ~curious~?
+b03 [dunmore act=sit_chair e=normal] {note x=540 y=600 hot=0: ST BRENDAN'S HOME FOR BOYS / AGE 6} (pause 0.6) @dunmore He left me on some steps when I was six. Said he'd be five ~minutes~.
+b04 [dunmore act=sit_chair e=sad] {note x=540 y=600 hot=1: SHUT: HE MIGHT BE SORRY / OPEN: HE MIGHT NOT} (pause 1.1) @dunmore While it's shut, he might be ~sorry~.
+b05 [hero act=stand e=sad] (pause 1.4) Mr Stickman didn't say anything. He put his hand over his ~phone~.
+# s02 landing night rain sad | cut=1 shut=1 | hero x=400 act=phone f=1 p=phone
+b06 [hero act=phone p=phone e=sad] {popup hot=2: VOICEMAIL: DAD / 0:41  NOT PLAYED} (sfx buzz) It was three years old. Forty-one seconds. He'd never pressed ~play~.
+b07 [hero act=phone p=phone e=wide] {popup hot=2: THIS MESSAGE WILL BE DELETED / TONIGHT, 12:00} (sfx heartbeat) (pause 1.2) And that night, it was going to delete ~itself~.
+# s03 lounge night rain tense | cut=1 clock=11 things=armchair@240@1290 | dunmore x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=letter
+b08 [dunmore act=sit_chair e=normal] (pause 0.5) @dunmore I'm a hundred on Friday. I think I can ~take~ it. But my eyes have gone.
+b09 [dunmore act=sit_chair e=normal] (pause 0.5) @dunmore So you'll have to be ~brave~ for both of us.
+b10 [hero act=hold p=letter e=normal] {text size=60 y=600: 80 YEARS} (sfx paper) (pause 1.4) The glue gave up without a ~sound~.
+b11 [hero act=hold p=paper e=wide] {text size=60 y=600: BLANK.} (sfx thud) (pause 2.0) He unfolded it. He turned it ~over~. He turned it back.
+b12 [dunmore act=sit_chair e=wide] (pause 0.8) @dunmore ~Well~? What does it say?
+# s04 lounge night rain grief | cut=1 clock=11 things=armchair@240@1290 | dunmore x=250 act=sit_chair f=1 y=1290; hero x=780 act=stand f=-1 p=paper
+b13 [hero act=hold p=paper e=sad] {bubble x=700 y=700: HE SAYS HE'S SORRY.} (sfx heartbeat) (pause 1.2) It would have been so ~easy~. Three words. Nobody would ever know.
+b14 [hero act=stand p=paper e=closed] {text size=56 y=600 hot: THE INK HAS GONE} (pause 1.4) @hero It's faded, Mr Dunmore. The ink's gone. There's ~nothing~ there.
+b15 [dunmore act=sit_chair e=closed] (pause 2.2) The rain went on for a ~while~.
+b16 [dunmore act=sit_chair e=happy] {text size=56 y=600: HA.} (pause 0.8) @dunmore Eighty years, I've been frightened of a blank piece of ~paper~.
+b17 [hero act=talk e=sad p=paper] (pause 0.5) @hero I'm sorry. Now you'll never ~know~.
+b18 [dunmore act=sit_chair e=normal] {note x=540 y=600 hot=1: DEAR DAD, / FIVE MINUTES IS UP. / COME IN.} (sfx paper) (pause 1.4) @dunmore No. So I'll have to do it ~myself~. Have you got a pen?
+# s05 landing night rain tense | cut=1 shut=1 | hero x=400 act=phone f=1 p=phone
+b19 [hero act=phone p=phone e=normal] {popup hot=1: 11:58 PM / VOICEMAIL: DAD  0:41} (sfx buzz) At two minutes to midnight, Mr Stickman stood outside the ~door~.
+b20 [hero act=phone p=phone e=sad] {popup hot=1: 11:58 PM / PLAY      DELETE} (pause 1.2) @hero It might be ~anything~.
+b21 [hero act=phone p=phone e=normal] {popup hot=1: 11:58 PM / PLAY      DELETE} (pause 1.0) @dunmore Is that you out there? What does ~yours~ say?
+b22 [hero act=phone p=phone e=closed] {popup hot=1: 11:59 PM / PLAY      DELETE} (sfx heartbeat) (pause 2.2) His thumb came down towards the ~glass~.

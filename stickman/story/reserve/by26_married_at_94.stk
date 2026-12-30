@@ -1,0 +1,46 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0026 | She Got Married at 94. He Told Her Not to Rush. | SPOT | Personal growth | second chance
+premise: Registrar Mr Stickman, engaged for nine years himself, must make sure a ninety-four-year-old bride is not hurrying into anything.
+hook: When is it too soon to be sure?
+final: Mr Stickman on the wrong side of his own desk, filling in the form he has handed to other people for years.
+synopsis: Mrs Fairley is ninety-four, and would like to get married on Tuesday. The form says Mr Stickman must ask if she has thought it over. He has been thinking his own over for nine years.
+closing: What are you waiting to be sure about?
+object: the marriage form
+inspired: https://legacyproject.human.cornell.edu/page/3
+tags: stickman, animated story, wedding, love, never too late, funny, engagement, borrowed years, short film
+thumb: b01 | BRIDE:|AGE 94.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast fairley: Mrs Fairley; acc=cardigan,bow; style=topbun; hair=232,228,226; skin=240,198,168; cloth=196,120,140; age=old; soft=1; voice=bf_emma; speed=0.97
+cast ames: Mr Ames; acc=cardigan,tie; style=waves; hair=214,214,216; skin=190,136,98; cloth=70,80,120; age=old; voice=bm_lewis; speed=0.95
+cast june: June; style=ponytail; hair=110,64,40; skin=230,182,146; voice=af_bella
+# s01 office day clear neutral | clock=10 | fairley x=290 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b01 [fairley act=stand e=happy] {note x=540 y=600 hot=1: MARRIAGE FORM / BRIDE: AGE 94} (sfx paper) Mrs Fairley was ninety-four. She wanted to get ~married~.
+b02 [hero act=talk p=paper e=normal] {note x=540 y=600 hot=2: QUESTION 7 / IS SHE RUSHING?} @hero I have to ask. How long have you ~known~ him?
+b03 [fairley act=stand e=happy] (pause 0.5) @fairley Since ~Tuesday~.
+b04 [hero act=stand p=paper e=wide] (pause 0.4) @hero ~Which~ Tuesday?
+b05 [fairley act=stand e=happy] (pause 0.8) @fairley The good ~one~.
+b06 [hero act=talk p=paper e=normal] (pause 0.3) @hero Mrs Fairley, what's the ~hurry~?
+b07 [fairley act=shrug e=normal] {text size=80 y=600: 94} (pause 1.0) @fairley I'm ~ninety-four~.
+# s02 office day clear quiet | cut=1 clock=10 | fairley x=290 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b08 [hero act=hold p=paper e=sad] {note x=540 y=600 hot=2: LEGAL WAIT: / 28 DAYS} (sfx stamp) But the law said twenty-eight ~days~. He couldn't change that.
+b09 [fairley act=stand e=normal] (pause 0.7) @fairley At my age, that's a long ~engagement~.
+b10 [hero act=stand e=happy] {text size=56 y=600: ENGAGED: 9 YEARS} (pause 0.4) @hero I've been engaged for ~nine~ years.
+b11 [fairley act=stand e=wide] (pause 0.9) @fairley Oh, dear. Is she ~ill~?
+b12 [hero act=stand e=normal] {note x=540 y=600 hot=0: AFTER THE HOUSE / AFTER THE PROMOTION / AFTER THE KITCHEN / A NICE SPRING} (sfx paper) @hero No! We're just waiting for the right ~time~.
+b13 [fairley act=point e=happy] (pause 0.7) @fairley What does it ~look~ like? In case I see it.
+b14 [hero act=think e=sad] {text size=70 y=600: ...} (pause 1.6) He opened his mouth. He'd never been asked for a ~description~.
+# s03 office day rain tense | cut=1 clock=2 | fairley x=190 act=stand f=1; ames x=480 act=stand f=-1; hero x=840 act=stand f=-1 p=book
+b15 [ames act=stand e=happy; fairley e=happy] {card 28 DAYS LATER} (sfx door) They came back an hour ~early~, holding hands. Mr Ames had ironed his only shirt, twice.
+b16 [hero act=hold p=book e=sad] {note x=540 y=600 hot=2: WITNESSES NEEDED: 2 / WITNESSES: 1 (CLEANER)} (sfx buzz) They needed two witnesses. Everyone they'd have asked was ~gone~.
+b17 [ames act=talk e=sad] (pause 0.8) @ames We could come back another ~day~.
+# s03b hallway day rain tense | cut=1 | hero x=560 act=stand f=1 p=phone
+b18 [hero act=phone p=phone e=normal] {popup hot=2: YOU: ARE YOU BUSY? / YOU: COME NOW. DON'T CHANGE.} (sfx buzz) (pause 0.6) Mr Stickman looked at the two of them through the glass. Then he sent a ~message~.
+# s04 office day rain joy | cut=1 clock=3 | fairley x=140 act=stand f=1; ames x=410 act=stand f=-1; june x=680 act=stand f=-1; hero x=900 act=stand f=-1 p=book
+b19 [june act=stand e=wide] {text size=54 y=600: STILL IN HER WORK BOOTS} (sfx step) June came straight from the building site, in her work boots, with rain on her ~face~.
+b20 [ames act=hug e=closed; fairley act=hug e=closed; june e=sad; hero e=normal] (sfx chime) {text size=56 y=600 hot: MARRIED. 3:04 PM} (pause 1.6) It took four ~minutes~. There was no music. Mr Ames cried for all of them.
+b21 [june act=stand e=happy f=1] (pause 0.9) @june That was a horrible room, and it was ~perfect~.
+# s05 office dusk clear hope | cut=1 clock=5 | june x=700 act=stand f=-1; hero x=330 act=hold f=1 p=pen
+b22 [hero act=hold p=pen e=normal] {note x=540 y=600 hot=1: MARRIAGE FORM / GROOM: MR STICKMAN} (sfx paper) At five to five, he turned the sign round, and stood on the wrong side of his own ~desk~.
+b23 [june act=stand e=wide] {note x=540 y=600 hot=2: QUESTION 7 / IS HE RUSHING?} (pause 0.8) @june What about the ~kitchen~?
+b24 [hero act=hold p=pen e=happy] (pause 0.7) @hero It'll have to ~come~ as it is.
+b25 [june act=stand e=happy] {note x=540 y=600 hot=2: QUESTION 7 / 9 YEARS + 28 DAYS} (sfx chime) (pause 2.0) @june What's the ~hurry~?
