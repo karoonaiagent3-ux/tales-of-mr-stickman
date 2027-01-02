@@ -224,3 +224,28 @@ def draw_thing(P, it):
         P.R(x - 66 * s, y - 182 * s, x - 18 * s, y - 170 * s, (40, 34, 34))
     elif n == "egg":  # fried, on a plate at y
         P.E(x - 40 * s, y - 14 * s, x + 40 * s, y + 2, (252, 250, 240), raw=True); P.E(x - 14 * s, y - 20 * s, x + 16 * s, y - 4 * s, (250, 180, 50), raw=True)
+    elif n == "bench":
+        P.R(x - 130 * s, y - 70, x + 130 * s, y - 58, WOOD); P.R(x - 130 * s, y - 130, x + 130 * s, y - 112, WOOD)
+        for k in (-1, 1):
+            P.R(x + k * 112 * s - 6, y - 130, x + k * 112 * s + 6, y, (70, 70, 80))
+    elif n == "mat":  # a practice mat on the floor at y
+        P.R(x - 300 * s, y - 14, x + 300 * s, y + 14, (70, 120, 150), r=8); P.LN([(x - 280 * s, y), (x + 280 * s, y)], (150, 190, 210), 4)
+    elif n == "car":  # a small old car
+        P.PG([(x - 110 * s, y - 120 * s), (x - 70 * s, y - 196 * s), (x + 60 * s, y - 196 * s), (x + 110 * s, y - 120 * s)], (90, 140, 150))
+        P.PG([(x - 88 * s, y - 124 * s), (x - 58 * s, y - 180 * s), (x - 8 * s, y - 180 * s), (x - 8 * s, y - 124 * s)], (190, 215, 230), raw=not P.retro)
+        P.PG([(x + 8 * s, y - 124 * s), (x + 8 * s, y - 180 * s), (x + 50 * s, y - 180 * s), (x + 88 * s, y - 124 * s)], (190, 215, 230), raw=not P.retro)
+        P.R(x - 190 * s, y - 126 * s, x + 190 * s, y - 40 * s, (90, 140, 150), r=20)
+        P.E(x + 164 * s, y - 104 * s, x + 188 * s, y - 78 * s, (255, 230, 150), raw=True)
+        for k in (-1, 1):
+            cx = x + k * 112 * s
+            P.E(cx - 38 * s, y - 72 * s, cx + 38 * s, y + 4, (30, 30, 36)); P.E(cx - 15 * s, y - 49 * s, cx + 15 * s, y - 19 * s, (150, 150, 160))
+    elif n == "coat":  # folded over a seat: its collar at (x, y)
+        P.PG([(x - 46 * s, y + 8), (x - 26 * s, y - 14), (x + 26 * s, y - 14), (x + 46 * s, y + 8), (x + 40 * s, y + 118 * s), (x - 40 * s, y + 118 * s)], (150, 96, 60))
+        P.LN([(x, y - 8), (x, y + 112 * s)], (104, 64, 40), 5)
+        for k in (0, 1):
+            P.E(x + 10, y + (30 + 34 * k) * s, x + 20, y + (40 + 34 * k) * s, (236, 206, 140), raw=True)
+    elif n == "deckchair":
+        P.PG([(x - 70 * s, y - 150 * s), (x - 50 * s, y - 156 * s), (x + 60 * s, y - 44 * s), (x + 44 * s, y - 34 * s)], (214, 90, 80))
+        P.LN([(x - 74 * s, y - 158 * s), (x + 70 * s, y)], WOOD, 8); P.LN([(x + 70 * s, y - 50 * s), (x - 50 * s, y)], WOOD, 8)
+    elif n == "candle":  # in a holder on a surface at y
+        P.R(x - 8, y - 46, x + 8, y - 6, (244, 238, 220)); P.R(x - 20, y - 8, x + 20, y, (176, 140, 70)); P.E(x - 7, y - 66, x + 7, y - 44, (255, 200, 90), raw=True)

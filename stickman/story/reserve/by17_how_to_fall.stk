@@ -1,0 +1,45 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0017 | At 100, He Taught Only One Thing: How to Fall | RETRO | Setbacks | second chance
+premise: After his noodle stall goes under, Mr Stickman joins a judo class to become someone who never falls again, but its hundred-year-old teacher will not teach him anything else.
+hook: Why would a judo teacher never teach you to win?
+final: Mr Stickman behind a new stall after a day with no customers, slapping the counter with an open hand.
+synopsis: Mr Lamb is a hundred and still teaches judo on Tuesdays. Lesson one is falling down. So is lesson nine. Mr Stickman, who has lost his shop and his nerve, would like to know when they get to the good part.
+closing: What did you stop doing after you fell once?
+object: the practice mat
+inspired: https://www.service95.com/life-lessons-from-100-year-olds
+tags: stickman, animated story, failure, starting again, judo, courage, small business, borrowed years, short film
+thumb: b04 | LESSON 1:|FALL DOWN.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast lamb: Mr Lamb; acc=cardigan; style=thin; hair=224,224,224; skin=230,182,146; cloth=230,230,230; age=old; voice=bm_lewis; speed=0.95
+cast kit: Kit; acc=headband; style=ponytail; hair=50,40,40; skin=206,154,116; voice=af_nicole
+# s01 gym day clear neutral | plain=1 things=mat@540@1296 | lamb x=290 act=stand f=1; hero x=780 act=stand f=-1
+b01 [hero act=stand e=angry] {text size=54 y=600: NEVER AGAIN.} Mr Stickman came to learn judo so that nothing could ever knock him ~down~ again.
+b02 [lamb act=stand e=normal] {lab lamb=AGE 100} The teacher was a hundred years old. He weighed about as much as a wet ~coat~.
+b03 [hero act=talk e=normal] @hero What do we do ~first~?
+b04 [lamb act=stand e=happy] {note x=540 y=600 hot=1: LESSON 1 / FALL DOWN} (pause 0.6) @lamb Fall ~down~.
+b05 [hero act=lie e=wide] (sfx thud) (fx shake) {note x=540 y=600 hot=1: LESSON 1 / FALL DOWN} (pause 0.8) So he ~did~. It hurt.
+b06 [lamb act=point e=normal] {text size=56 y=600: SLAP THE MAT} @lamb Slap the mat as you land. Open ~hand~. Give the floor some of it.
+# s02 gym day clear neutral | cut=1 plain=1 things=mat@540@1296 | lamb x=290 act=stand f=1; hero x=780 act=stand f=-1
+b07 [hero act=stand e=angry] {note x=540 y=600 hot=2: LESSON 2: FALL DOWN / LESSON 9: FALL DOWN} (sfx thud) Lesson two was falling down. So was lesson ~nine~.
+b08 [hero act=talk e=angry] (pause 0.3) @hero When do we learn to ~win~?
+b09 [lamb act=shrug e=normal] (pause 0.7) @lamb Oh, anyone can do ~that~. It's only standing there.
+b10 [kit act=stand e=happy] {text size=56 y=600: 4 YEARS IN} (pause 0.4) @kit I've been coming for four years. I'm ~brilliant~ at falling.
+# s03 gym dusk clear quiet | cut=1 plain=1 things=mat@540@1296 | lamb x=360 act=sit_floor f=1; hero x=720 act=sit_floor f=-1
+b11 [lamb act=sit_floor e=normal] (pause 0.4) @lamb How many times have you ~fallen~?
+b12 [hero act=sit_floor e=sad] {note x=540 y=600 hot=2: STICKMAN'S NOODLES / CLOSED} (pause 1.0) @hero Once. I had a noodle stall. It took eleven years to build and one winter to ~lose~.
+b13 [lamb act=sit_floor e=wide] {text size=90 y=600 hot: ONCE?} (pause 0.8) @lamb ~Once~? Well, no wonder it hurt.
+b14 [hero act=sit_floor e=normal] (pause 0.4) @hero How many times have ~you~?
+b15 [lamb act=sit_floor e=happy] {note x=540 y=600 hot=2: FALLS: 40,000 / GOT UP: 40,000} (sfx pop) (pause 0.9) @lamb About forty thousand. I've got up the same ~number~. You can check.
+# s04 street night snow tense | seed=5 | hero x=300 act=walk to=560 f=1 p=paper
+b16 [hero act=walk to=560 p=paper e=normal] {note x=540 y=600 hot=2: STALL 14 TO RENT / DEPOSIT: $2,000} (sfx paper) He'd carried the advert about for a month. The only thing he had left to sell was his ~car~.
+b17 [hero act=lie e=wide p=none] (sfx whoosh,thud) (fx shake) {text size=80 y=600 hot: ICE.} (pause 1.0) He was looking at the advert when he found the ~ice~.
+b18 [hero act=sit_floor e=wide] (pause 1.4) He lay there. His hand was stinging. He had slapped the ~road~.
+b19 [hero act=sit_floor e=happy] {text size=60 y=600: NOTHING BROKEN} (sfx pop) (pause 0.8) Nothing was ~broken~. He started to laugh.
+# s05 cafe dusk snow quiet | clock=9 | hero x=700 act=stand f=-1
+b20 [hero act=stand e=normal] {card STALL 14. DAY ONE.|y=330} (sfx chime) He sold the car. He signed for the ~stall~.
+b21 [hero act=stand e=sad] {note x=540 y=600 hot=2: BOWLS MADE: 40 / BOWLS SOLD: 0} (pause 1.4) On the first day, he made forty bowls. He sold ~none~.
+b22 [hero act=slump e=closed] (pause 1.6) At nine o'clock, he turned off the ~light~.
+b23 [hero act=reach e=normal] (sfx thud) {text size=90 y=600 hot: SLAP.} (pause 1.2) Then he slapped the counter. Open ~hand~.
+# s06 cafe dusk snow hope | cut=1 | lamb x=290 act=stand f=1; hero x=740 act=stand f=-1 p=pot
+b24 [hero act=stand e=wide] (sfx door) (pause 0.7) @lamb Nice ~sound~.
+b25 [lamb act=stand e=happy; hero act=hold p=pot e=happy] {note x=540 y=600 hot=2: BOWLS SOLD: 1 / DAY TWO: 11 AM} (sfx ding) (pause 1.8) @lamb One bowl, please. And ~again~ tomorrow.

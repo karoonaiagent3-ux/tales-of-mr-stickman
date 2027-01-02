@@ -1,0 +1,44 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0018 | He Took Out $24 Every Morning. By Midnight It Was Gone. | SPOT | Personal growth | bittersweet realization
+premise: Bank clerk Mr Stickman, who never takes a day off, serves a ninety-one-year-old who withdraws one dollar for every hour of the day and must never bring any back.
+hook: Why would a man take out exactly twenty-four dollars every single day?
+final: Mr Stickman under a street lamp at two minutes to midnight, putting his last dollar into a guitar case.
+synopsis: Every morning at nine, Mr Moss takes out twenty-four dollars, and by midnight he has to have spent it. Mr Stickman saves everything, including a hundred and sixty-four days of holiday. Then one morning an envelope comes instead.
+closing: What would you spend today on, if you couldn't keep it?
+object: the twenty-four dollars
+inspired: https://legacyproject.human.cornell.edu/page/20
+tags: stickman, animated story, time, live today, work life, savings, borrowed years, short film
+thumb: b01 | $24 A DAY.|WHY?
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast moss: Mr Moss; acc=cardigan,glasses; style=waves; hair=220,218,214; skin=184,130,92; cloth=170,120,50; age=old; voice=bm_daniel; speed=0.95
+cast ida: Ida; style=bob; hair=90,60,44; skin=198,146,108; voice=af_nicole
+cast busker: Busker; acc=beanie; style=ponytail; hair=150,90,50; skin=236,190,154; voice=am_puck
+# s01 office day clear neutral | clock=9 things=counter@700@1290@0.8@front | moss x=270 act=stand f=1; hero x=760 act=stand f=-1
+b01 [moss act=stand e=happy] {note x=540 y=600 hot=2: 9:00 AM / WITHDRAW: $24.00} (sfx ding) Every morning, Mr Moss took twenty-four dollars out of the ~bank~.
+b02 [hero act=talk e=normal] {lab moss=AGE 91} @hero You could take it out once a week, sir. Save the ~walk~.
+b03 [moss act=stand e=normal] (pause 0.5) @moss You can't take out ~Thursday~ on a Monday.
+b04 [moss act=raise e=happy] {note x=540 y=600 hot=2: 24 HOURS / 24 DOLLARS} (sfx pop) One dollar for every hour of the day. And one rule. By midnight, it had to be ~gone~.
+b05 [hero act=talk e=wide] (pause 0.3) @hero What do you ~spend~ it on?
+b06 [moss act=stand e=happy] {note x=540 y=600 hot=3: $3 TEA / $6 FLOWERS, FOR THE BUS DRIVER / $1 BET WITH A CHILD (LOST)} (pause 0.5) @moss Yesterday? Tea. Flowers for the bus driver. And I lost a bet with a ~child~.
+# s02 office day clear quiet | cut=1 clock=10 things=counter@700@1290@0.8@front | moss x=270 act=stand f=1; hero x=760 act=stand f=-1
+b07 [moss act=point e=normal] @moss And what do ~you~ save?
+b08 [hero act=stand e=happy] {note x=540 y=600 hot=2: HOLIDAY NOT TAKEN: / 164 DAYS} (pause 0.4) @hero ~Days~. I've got a hundred and sixty-four. I've never touched them.
+b09 [moss act=stand e=wide] (pause 0.8) @moss What's the ~interest~?
+b10 [hero act=think e=sad] {text size=80 y=600: 0%} (pause 1.3) He looked it up. There wasn't ~any~.
+# s03 office day rain sad | cut=1 clock=9 things=counter@700@1290@0.8@front | hero x=760 act=stand f=-1
+b11 [hero act=stand e=normal] {card THURSDAY, 9:00 AM} On Thursday, he counted out twenty-four dollars, and had it ~ready~.
+b12 [hero act=stand e=sad] {text size=60 y=600: 9:20 ... 10:00 ...} (pause 1.6) By ten, it was still on the ~counter~.
+# s04 office day rain grief | cut=1 clock=3 things=counter@700@1290@0.8@front | ida x=270 act=hold f=1 p=letter; hero x=760 act=stand f=-1
+b13 [ida act=hold p=letter e=sad] {card 3:00 PM} (sfx door) At three, a woman in a black coat brought him an ~envelope~.
+b14 [ida act=talk p=letter e=sad] (pause 0.8) @ida He said the man at the bank would know what to ~do~.
+b15 [ida act=stand p=none; hero act=hold p=letter e=normal] {note x=540 y=600 hot=1: $9.00 / FELL ASLEEP AT 3. SORRY. / SPEND IT FOR ME.} (sfx paper) (pause 1.6) Inside were nine ~dollars~.
+b16 [hero act=stand e=closed] (pause 1.4) Mr Stickman looked at the clock. It was three in the afternoon. Nine ~hours~.
+b17 [hero act=reach e=normal] {note x=540 y=600 hot=1: WINDOW CLOSED / BACK IN 164 DAYS} (sfx stamp) (pause 0.9) There were eleven people in the queue. He put up a ~sign~.
+# s05 street dusk clear warm | | hero x=560 act=stand f=1 p=flower
+b18 [hero act=hold p=flower e=normal] {note x=540 y=600 hot=1: $2 TEA / $4 A FLOWER / $1 BET WITH A CHILD (LOST)} (sfx pop) He bought tea. He bought a flower for the bus driver, who ~cried~.
+b19 [hero act=stand e=happy p=none] {text size=60 y=600: $2 LEFT} He lost a bet with a child. He suspected the child was a ~professional~.
+# s06 street night clear hope | cut=1 | busker x=310 act=hold f=1 p=guitar; hero x=760 act=stand f=-1
+b20 [hero act=stand e=normal] {card 11:58 PM} {text size=60 y=600 hot: $1 LEFT} At two minutes to midnight, he had one dollar ~left~.
+b21 [hero act=reach e=normal] (sfx ding) (pause 0.8) He put it in the guitar ~case~.
+b22 [busker act=hold p=guitar e=happy] {text size=60 y=600: $0} (pause 0.6) @busker Any ~requests~?
+b23 [hero act=stand e=closed] (sfx chime) (pause 2.0) @hero Something ~long~.

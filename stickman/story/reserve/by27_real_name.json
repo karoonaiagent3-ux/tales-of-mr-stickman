@@ -1,0 +1,740 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "library",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "dot": {
+     "x": 240,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 830,
+     "act": "stand",
+     "face": -1,
+     "prop": "box"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "box",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 2,
+       "lines": [
+        "BABY GIRL, 1933",
+        "SEALED UNTIL 2033"
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "years",
+     "text": "Her real name was in the box. The box was sealed for a hundred years."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "dot": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "dot": "AGE 93"
+     },
+     "pause": 0.6,
+     "speaker": "dot",
+     "key": "make",
+     "text": "There are seven left. I don't think I'll make it."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "box",
+       "expr": "sad"
+      }
+     },
+     "speaker": "hero",
+     "key": "job",
+     "text": "I'm sorry. I'd lose my job."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "dot": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "dot",
+     "key": "nice",
+     "text": "Of course. I only wondered if it was a nice one."
+    }
+   ],
+   "clock": 6,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "library",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "dot": {
+     "x": 240,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 830,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "dot": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 1,
+       "lines": [
+        "KETTLE FARM",
+        "ONE BABY, ONE SUITCASE"
+       ]
+      }
+     ],
+     "speaker": "dot",
+     "key": "fair",
+     "text": "The Kettles took me in for the farm. They were fair. They weren't unkind."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "dot": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.0,
+     "speaker": "dot",
+     "key": "thank",
+     "text": "I just always knew that somebody had looked at me, and said no thank you."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "key": "hands",
+     "text": "She buttoned her coat. It took a while, with her hands."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 620,
+       "hot": true,
+       "text": "SNAP."
+      }
+     ],
+     "sfx": [
+      "crack"
+     ],
+     "pause": 1.0,
+     "key": "seal",
+     "text": "He broke the seal."
+    }
+   ],
+   "cut": 1,
+   "clock": 6,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "library",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "dot": {
+     "x": 240,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 830,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b09",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 1,
+       "lines": [
+        "NAME: ROSE"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.8,
+     "speaker": "hero",
+     "key": "Rose",
+     "text": "It's Rose. Your name was Rose."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.8,
+     "speaker": "dot",
+     "key": "Rose",
+     "text": "Rose. Oh. That's far too pretty for me."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 2,
+       "lines": [
+        "VISITORS",
+        "4 JUNE 1933. MOTHER."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.8,
+     "key": "visitors",
+     "text": "There was a second page. It was a list of visitors."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 4,
+       "lines": [
+        "4 JUNE. MOTHER.",
+        "11 JUNE. MOTHER.",
+        "18 JUNE. MOTHER.",
+        "TOLD: CHILD GONE."
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "key": "that",
+     "text": "She'd come back after a week. And the week after that."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 2,
+       "lines": [
+        "LAST VISIT:",
+        "MARCH 1951"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.4,
+     "speaker": "hero",
+     "key": "years",
+     "text": "She asked for you for eighteen years."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "pause": 2.4,
+     "key": "page",
+     "text": "Nobody turned a page."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "speaker": "dot",
+     "key": "cross",
+     "text": "All that time. And I was cross with her."
+    }
+   ],
+   "cut": 1,
+   "clock": 7,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 580.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "library",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "dot": {
+     "x": 240,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 830,
+     "act": "stand",
+     "face": -1,
+     "prop": "photo"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "photo",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 620,
+       "pic": "wedding",
+       "w": 280,
+       "h": 210
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "years",
+     "text": "Mr Stickman took out his wallet. There was a photograph in it he'd had for years."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 620,
+       "pic": "wedding",
+       "w": 280,
+       "h": 210
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "dot",
+     "key": "they",
+     "text": "Who are they?"
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "photo",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "thing",
+       "name": "photo",
+       "x": 540,
+       "y": 620,
+       "pic": "wedding",
+       "w": 280,
+       "h": 210
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "hero",
+     "key": "asked",
+     "text": "My gran kept it by her bed. I never asked."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "dot",
+     "key": "tonight",
+     "text": "Well, ask her tonight."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "prop": "photo",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 620,
+       "text": "LAST SPRING"
+      }
+     ],
+     "pause": 2.0,
+     "key": "answer",
+     "text": "He looked at the photograph, and didn't answer."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "dot": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.2,
+     "speaker": "dot",
+     "key": "do",
+     "text": "Oh, love. Then write down what you do know. Somebody will want it."
+    }
+   ],
+   "cut": 1,
+   "clock": 8,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 1.0,
+     "front": true
+    },
+    {
+     "kind": "thing",
+     "name": "desklamp",
+     "x": 580.0,
+     "y": 1162.0,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "apartment",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 800,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "card": "NO JOB. ONE PEN.",
+     "pause": 0.8,
+     "key": "morning",
+     "text": "He was home early. He didn't have to be up in the morning."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "pen",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 3,
+       "lines": [
+        "(BACK OF THE PHOTO)",
+        "GRAN'S BEDSIDE. LEFT SIDE.",
+        "SHE SAID GOODNIGHT TO THEM."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.4,
+     "key": "knew",
+     "text": "On the back, he wrote everything he knew."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "pen",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 620,
+       "hot": 3,
+       "lines": [
+        "(BACK OF THE PHOTO)",
+        "GRAN'S BEDSIDE. LEFT SIDE.",
+        "SHE SAID GOODNIGHT TO THEM."
+       ]
+      }
+     ],
+     "pause": 2.4,
+     "key": "lines",
+     "text": "It was two lines."
+    }
+   ],
+   "clock": 11,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "table",
+     "x": 540.0,
+     "y": 1290.0,
+     "s": 0.9,
+     "front": true
+    }
+   ]
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "dot": {
+   "name": "Dot Kettle",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "waves",
+   "hair": [
+    230,
+    226,
+    222
+   ],
+   "skin": [
+    228,
+    180,
+    146
+   ],
+   "cloth": [
+    110,
+    80,
+    60
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.93"
+  }
+ },
+ "episode_id": "BY-0027",
+ "title": "At 93, She Found Out Her Real Name",
+ "design": "NIGHT",
+ "theme": "Relationships",
+ "ending_type": "quiet loss",
+ "premise": "Archive clerk Mr Stickman breaks a hundred-year seal for a ninety-three-year-old adopted as a baby, and finds a record of someone who kept coming back to look for her.",
+ "hook_question": "What if you had been called by the wrong name for ninety-three years?",
+ "final_image": "Mr Stickman at his kitchen table with a pen and an old photograph of a woman nobody can name any more.",
+ "synopsis": "Dot Kettle was left at a farm as a baby, and always believed that nobody wanted her. The file is sealed for seven more years, and she is ninety-three. Mr Stickman has the key, and a photograph in his wallet he has never asked about.",
+ "closing_question": "Who could you still ask, while there is somebody to ask?",
+ "hero_object": "the sealed file",
+ "inspired_by": [
+  "https://bestlifeonline.com/90-somethings/",
+  "https://legacyproject.human.cornell.edu/page/20"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "adoption",
+  "family history",
+  "grandmothers",
+  "identity",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "REAL NAME:|SEALED."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

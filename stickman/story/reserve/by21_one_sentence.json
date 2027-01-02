@@ -1,0 +1,758 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "classroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "lowe": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "STUDENTS NEEDED: 6",
+        "STUDENTS: 1"
+       ]
+      }
+     ],
+     "key": "one",
+     "text": "The class needed six students. It had one."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "lowe": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "labels": {
+      "lowe": "AGE 94"
+     },
+     "pause": 0.4,
+     "speaker": "lowe",
+     "key": "sentence",
+     "text": "I only need one sentence. By Friday."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "book",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "hello",
+     "text": "We usually start with hello."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "lowe": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "lowe",
+     "key": "hello",
+     "text": "I'm ninety-four. I'll skip hello. And the numbers, and the way to the station."
+    }
+   ],
+   "board": "GERMAN 1",
+   "clock": 7
+  },
+  {
+   "id": "s02",
+   "location": "classroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "lowe": {
+     "x": 290,
+     "act": "hold",
+     "face": 1,
+     "prop": "letter"
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "lowe": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "1955 TO 2026",
+        "852 LETTERS"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "years",
+     "text": "She had a friend called Greta, in Hamburg. They'd met once, on a beach, and written every month for seventy-one years."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "German",
+     "text": "In German?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "lowe": {
+       "act": "stand",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "ALL IN ENGLISH"
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "lowe",
+     "key": "asked",
+     "text": "In English. I never even asked if it was hard."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "lowe": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 3,
+       "lines": [
+        "DEAR PEGGY",
+        "THE GARDEN IS",
+        "DER GARTEN IST"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.0,
+     "key": "less",
+     "text": "Then Greta got ill. The English was going first. Each letter had a bit less."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "lowe": {
+       "act": "stand",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "lowe",
+     "key": "side",
+     "text": "Seventy-one years she's come to my side. I'd like to go to hers."
+    }
+   ],
+   "cut": 1,
+   "board": "GERMAN 1",
+   "clock": 7
+  },
+  {
+   "id": "s03",
+   "location": "classroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "lowe": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 1,
+       "lines": [
+        "CLASS CANCELLED",
+        "TEACHER'S PAY: $0"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "key": "anyway",
+     "text": "On Tuesday the college cancelled the class. On Wednesday they both came anyway."
+    },
+    {
+     "id": "b10b",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal",
+       "prop": "paper"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 640,
+       "text": "9 HOURS OF ONE SENTENCE"
+      }
+     ],
+     "pause": 0.5,
+     "key": "lights",
+     "text": "He should have gone home. He stayed until the caretaker put the lights out."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "lowe": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 640,
+       "text": "ICH BIN NOCH DA"
+      }
+     ],
+     "pause": 0.5,
+     "key": "wrong",
+     "text": "The sentence was four words long. She got three of them wrong."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "hole",
+     "text": "You just told her you're a hole."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "lowe": {
+       "act": "shrug",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "lowe",
+     "key": "seen",
+     "text": "She's seen me worse."
+    }
+   ],
+   "cut": 1,
+   "board": "GERMAN 1",
+   "clock": 8
+  },
+  {
+   "id": "s04",
+   "location": "classroom",
+   "time": "night",
+   "weather": "clear",
+   "mood": "tense",
+   "cast": {
+    "lowe": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "phone",
+     "face": -1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "SOL:",
+        "TRAIN'S AT 9. SEE YOU AT YOURS!"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "see",
+     "text": "His phone buzzed. It was Sol. Every month, Sol took the train down to see him."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "lowe": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "lowe",
+     "key": "you",
+     "text": "And when do you go up?"
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal",
+       "prop": "phone"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "way",
+     "text": "Oh, it's two hours each way."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "wide",
+       "prop": "phone"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "SOL CAME: 61 TIMES",
+        "YOU WENT: 0"
+       ]
+      }
+     ],
+     "pause": 1.6,
+     "key": "say",
+     "text": "He heard himself say it."
+    }
+   ],
+   "cut": 1,
+   "board": "GERMAN 1",
+   "clock": 9
+  },
+  {
+   "id": "s05",
+   "location": "lounge",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "lowe": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290,
+     "prop": "phone"
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "lowe": {
+       "act": "sit_chair",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "card": "FRIDAY",
+     "y": 330.0,
+     "sfx": [
+      "buzz"
+     ],
+     "key": "called",
+     "text": "On Friday, they called."
+    }
+   ],
+   "pics": "few",
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "bedroom",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "greta": {
+     "x": 420,
+     "act": "sit_up",
+     "face": 1,
+     "expr": "normal"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "greta": {
+       "act": "sit_up",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 640,
+       "text": "HAMBURG"
+      }
+     ],
+     "pause": 1.4,
+     "key": "stranger",
+     "text": "Greta looked at the screen politely, the way you look at a stranger."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "greta": {
+       "act": "sit_up",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 640,
+       "hot": true,
+       "text": "ICH BIN NOCH DA."
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.6,
+     "speaker": "lowe",
+     "key": "here",
+     "text": "I'm still here, Greta."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "greta": {
+       "act": "sit_up",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 560,
+       "y": 640,
+       "text": "FINALLY!"
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.0,
+     "speaker": "greta",
+     "key": "Peggy",
+     "text": "Peggy! Your accent is terrible."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s07",
+   "location": "station",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "ticket"
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "SOL: ON MY WAY TO STATION",
+        "YOU: STAY THERE."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "message",
+     "text": "That evening, Sol was already putting on his coat when he got a message."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "ticket",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 640,
+       "hot": 2,
+       "lines": [
+        "ONE TICKET, NORTH",
+        "MY TURN"
+       ]
+      }
+     ],
+     "sfx": [
+      "train"
+     ],
+     "pause": 1.9,
+     "speaker": "hero",
+     "key": "turn",
+     "text": "Stay there. It's my turn."
+    }
+   ],
+   "board": "NORTHBOUND 9:00",
+   "train": true
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "lowe": {
+   "name": "Mrs Lowe",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "topbun",
+   "hair": [
+    224,
+    224,
+    226
+   ],
+   "skin": [
+    226,
+    178,
+    142
+   ],
+   "cloth": [
+    90,
+    60,
+    110
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_isabella",
+   "speed": "0.95"
+  },
+  "greta": {
+   "name": "Greta",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "curls",
+   "hair": [
+    230,
+    230,
+    232
+   ],
+   "skin": [
+    236,
+    192,
+    160
+   ],
+   "cloth": [
+    70,
+    100,
+    80
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.9"
+  }
+ },
+ "episode_id": "BY-0021",
+ "title": "She Started German at 94. She Had One Sentence to Say.",
+ "design": "RETRO",
+ "theme": "Friendship",
+ "ending_type": "reconciliation",
+ "premise": "Evening-class teacher Mr Stickman has a single student left, a ninety-four-year-old who wants to learn exactly one sentence before Friday, for a friend who is losing her English.",
+ "hook_question": "Why learn a whole language to say one sentence?",
+ "final_image": "Mr Stickman on a railway platform with a ticket, going to the friend who always came to him.",
+ "synopsis": "Mrs Lowe is ninety-four and starting German. She does not want the numbers, or the weather, or the way to the station. For seventy-one years her friend Greta has written to her in English. Now it is her turn.",
+ "closing_question": "Who has always been the one to make the effort with you?",
+ "hero_object": "the letters from Greta",
+ "inspired_by": [
+  "https://bestlifeonline.com/90-somethings/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "friendship",
+  "languages",
+  "pen friends",
+  "never too late",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b02",
+  "text": "ONE STUDENT.|AGE 94."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

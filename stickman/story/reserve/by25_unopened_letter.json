@@ -1,0 +1,679 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "lounge",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "dunmore": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "FROM: FATHER",
+        "1946. NEVER OPENED."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "opened",
+     "text": "Mr Dunmore had kept the letter for eighty years. He had never opened it."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "dunmore": "AGE 99"
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "curious",
+     "text": "Weren't you curious?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "ST BRENDAN'S HOME FOR BOYS",
+        "AGE 6"
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "dunmore",
+     "key": "minutes",
+     "text": "He left me on some steps when I was six. Said he'd be five minutes."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "SHUT: HE MIGHT BE SORRY",
+        "OPEN: HE MIGHT NOT"
+       ]
+      }
+     ],
+     "pause": 1.1,
+     "speaker": "dunmore",
+     "key": "sorry",
+     "text": "While it's shut, he might be sorry."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "pause": 1.4,
+     "key": "phone",
+     "text": "Mr Stickman didn't say anything. He put his hand over his phone."
+    }
+   ],
+   "clock": 11,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "landing",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 400,
+     "act": "phone",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "VOICEMAIL: DAD",
+        "0:41  NOT PLAYED"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "play",
+     "text": "It was three years old. Forty-one seconds. He'd never pressed play."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "THIS MESSAGE WILL BE DELETED",
+        "TONIGHT, 12:00"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.2,
+     "key": "itself",
+     "text": "And that night, it was going to delete itself."
+    }
+   ],
+   "cut": 1,
+   "shut": 1
+  },
+  {
+   "id": "s03",
+   "location": "lounge",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "dunmore": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "letter"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "dunmore",
+     "key": "take",
+     "text": "I'm a hundred on Friday. I think I can take it. But my eyes have gone."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "dunmore",
+     "key": "brave",
+     "text": "So you'll have to be brave for both of us."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "80 YEARS"
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.4,
+     "key": "sound",
+     "text": "The glue gave up without a sound."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "BLANK."
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "pause": 2.0,
+     "key": "over",
+     "text": "He unfolded it. He turned it over. He turned it back."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "dunmore",
+     "key": "Well",
+     "text": "Well? What does it say?"
+    }
+   ],
+   "cut": 1,
+   "clock": 11,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "lounge",
+   "time": "night",
+   "weather": "rain",
+   "mood": "grief",
+   "cast": {
+    "dunmore": {
+     "x": 250,
+     "act": "sit_chair",
+     "face": 1,
+     "y": 1290
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "bubble",
+       "x": 700,
+       "y": 700,
+       "text": "HE SAYS HE'S SORRY."
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.2,
+     "key": "easy",
+     "text": "It would have been so easy. Three words. Nobody would ever know."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "paper",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "hot": true,
+       "text": "THE INK HAS GONE"
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "hero",
+     "key": "nothing",
+     "text": "It's faded, Mr Dunmore. The ink's gone. There's nothing there."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "pause": 2.2,
+     "key": "while",
+     "text": "The rain went on for a while."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "HA."
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "dunmore",
+     "key": "paper",
+     "text": "Eighty years, I've been frightened of a blank piece of paper."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad",
+       "prop": "paper"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "hero",
+     "key": "know",
+     "text": "I'm sorry. Now you'll never know."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "dunmore": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "DEAR DAD,",
+        "FIVE MINUTES IS UP.",
+        "COME IN."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.4,
+     "speaker": "dunmore",
+     "key": "myself",
+     "text": "No. So I'll have to do it myself. Have you got a pen?"
+    }
+   ],
+   "cut": 1,
+   "clock": 11,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "armchair",
+     "x": 240.0,
+     "y": 1290.0
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "landing",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 400,
+     "act": "phone",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "11:58 PM",
+        "VOICEMAIL: DAD  0:41"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "door",
+     "text": "At two minutes to midnight, Mr Stickman stood outside the door."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "11:58 PM",
+        "PLAY      DELETE"
+       ]
+      }
+     ],
+     "pause": 1.2,
+     "speaker": "hero",
+     "key": "anything",
+     "text": "It might be anything."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "11:58 PM",
+        "PLAY      DELETE"
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "dunmore",
+     "key": "yours",
+     "text": "Is that you out there? What does yours say?"
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 1,
+       "lines": [
+        "11:59 PM",
+        "PLAY      DELETE"
+       ]
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 2.2,
+     "key": "glass",
+     "text": "His thumb came down towards the glass."
+    }
+   ],
+   "cut": 1,
+   "shut": 1
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "dunmore": {
+   "name": "Mr Dunmore",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "thin",
+   "hair": [
+    222,
+    222,
+    224
+   ],
+   "skin": [
+    196,
+    142,
+    104
+   ],
+   "cloth": [
+    60,
+    80,
+    60
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.92"
+  }
+ },
+ "episode_id": "BY-0025",
+ "title": "He Never Opened His Father's Letter. For 80 Years.",
+ "design": "NIGHT",
+ "theme": "Relationships",
+ "ending_type": "open choice",
+ "premise": "A ninety-nine-year-old who grew up in an orphanage asks the night carer, Mr Stickman, to open the letter his father sent eighty years ago, on the night Mr Stickman's own unheard voicemail is about to be deleted.",
+ "hook_question": "Why would you keep a letter for eighty years and never open it?",
+ "final_image": "Mr Stickman's thumb over a voicemail from his father, at two minutes to midnight.",
+ "synopsis": "Mr Dunmore's father left him at an orphanage and wrote once. The envelope has never been opened. Tonight he wants it read, and his eyes are gone, so the reading falls to Mr Stickman, who has a message of his own he has not played.",
+ "closing_question": "Would you press play?",
+ "hero_object": "the unopened letter",
+ "inspired_by": [
+  "https://inquirer.com/opinion/commentary/wisdom-from-100-year-old-centenarians-pennsylvania-20240927.html"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "forgiveness",
+  "fathers",
+  "unopened letter",
+  "family",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "UNOPENED|80 YEARS."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

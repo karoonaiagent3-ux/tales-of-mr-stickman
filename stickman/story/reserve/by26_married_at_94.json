@@ -1,0 +1,785 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "fairley": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "fairley": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "MARRIAGE FORM",
+        "BRIDE: AGE 94"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "married",
+     "text": "Mrs Fairley was ninety-four. She wanted to get married."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "QUESTION 7",
+        "IS SHE RUSHING?"
+       ]
+      }
+     ],
+     "speaker": "hero",
+     "key": "known",
+     "text": "I have to ask. How long have you known him?"
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "fairley": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "fairley",
+     "key": "Tuesday",
+     "text": "Since Tuesday."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "prop": "paper",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "Which",
+     "text": "Which Tuesday?"
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "fairley": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "fairley",
+     "key": "one",
+     "text": "The good one."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "hurry",
+     "text": "Mrs Fairley, what's the hurry?"
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "fairley": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 600,
+       "text": "94"
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "fairley",
+     "key": "ninety-four",
+     "text": "I'm ninety-four."
+    }
+   ],
+   "clock": 10
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "fairley": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "paper",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "LEGAL WAIT:",
+        "28 DAYS"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "key": "days",
+     "text": "But the law said twenty-eight days. He couldn't change that."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "fairley": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "fairley",
+     "key": "engagement",
+     "text": "At my age, that's a long engagement."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "ENGAGED: 9 YEARS"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "nine",
+     "text": "I've been engaged for nine years."
+    },
+    {
+     "id": "b11",
+     "actors": {
+      "fairley": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "fairley",
+     "key": "ill",
+     "text": "Oh, dear. Is she ill?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 0,
+       "lines": [
+        "AFTER THE HOUSE",
+        "AFTER THE PROMOTION",
+        "AFTER THE KITCHEN",
+        "A NICE SPRING"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "speaker": "hero",
+     "key": "time",
+     "text": "No! We're just waiting for the right time."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "fairley": {
+       "act": "point",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "fairley",
+     "key": "look",
+     "text": "What does it look like? In case I see it."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 70,
+       "y": 600,
+       "text": "..."
+      }
+     ],
+     "pause": 1.6,
+     "key": "description",
+     "text": "He opened his mouth. He'd never been asked for a description."
+    }
+   ],
+   "cut": 1,
+   "clock": 10
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "fairley": {
+     "x": 190,
+     "act": "stand",
+     "face": 1
+    },
+    "ames": {
+     "x": 480,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 840,
+     "act": "stand",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b15",
+     "actors": {
+      "ames": {
+       "act": "stand",
+       "expr": "happy"
+      },
+      "fairley": {
+       "expr": "happy"
+      }
+     },
+     "card": "28 DAYS LATER",
+     "sfx": [
+      "door"
+     ],
+     "key": "early",
+     "text": "They came back an hour early, holding hands. Mr Ames had ironed his only shirt, twice."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "book",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "WITNESSES NEEDED: 2",
+        "WITNESSES: 1 (CLEANER)"
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "key": "gone",
+     "text": "They needed two witnesses. Everyone they'd have asked was gone."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "ames": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "ames",
+     "key": "day",
+     "text": "We could come back another day."
+    }
+   ],
+   "cut": 1,
+   "clock": 2
+  },
+  {
+   "id": "s03b",
+   "location": "hallway",
+   "time": "day",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "phone"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "phone",
+       "prop": "phone",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "popup",
+       "hot": 2,
+       "lines": [
+        "YOU: ARE YOU BUSY?",
+        "YOU: COME NOW. DON'T CHANGE."
+       ]
+      }
+     ],
+     "sfx": [
+      "buzz"
+     ],
+     "pause": 0.6,
+     "key": "message",
+     "text": "Mr Stickman looked at the two of them through the glass. Then he sent a message."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s04",
+   "location": "office",
+   "time": "day",
+   "weather": "rain",
+   "mood": "joy",
+   "cast": {
+    "fairley": {
+     "x": 140,
+     "act": "stand",
+     "face": 1
+    },
+    "ames": {
+     "x": 410,
+     "act": "stand",
+     "face": -1
+    },
+    "june": {
+     "x": 680,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 900,
+     "act": "stand",
+     "face": -1,
+     "prop": "book"
+    }
+   },
+   "beats": [
+    {
+     "id": "b19",
+     "actors": {
+      "june": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "text": "STILL IN HER WORK BOOTS"
+      }
+     ],
+     "sfx": [
+      "step"
+     ],
+     "key": "face",
+     "text": "June came straight from the building site, in her work boots, with rain on her face."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "ames": {
+       "act": "hug",
+       "expr": "closed"
+      },
+      "fairley": {
+       "act": "hug",
+       "expr": "closed"
+      },
+      "june": {
+       "expr": "sad"
+      },
+      "hero": {
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "chime"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "hot": true,
+       "text": "MARRIED. 3:04 PM"
+      }
+     ],
+     "pause": 1.6,
+     "key": "minutes",
+     "text": "It took four minutes. There was no music. Mr Ames cried for all of them."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "june": {
+       "act": "stand",
+       "expr": "happy",
+       "face": 1
+      }
+     },
+     "pause": 0.9,
+     "speaker": "june",
+     "key": "perfect",
+     "text": "That was a horrible room, and it was perfect."
+    }
+   ],
+   "cut": 1,
+   "clock": 3
+  },
+  {
+   "id": "s05",
+   "location": "office",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "june": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    },
+    "hero": {
+     "x": 330,
+     "act": "hold",
+     "face": 1,
+     "prop": "pen"
+    }
+   },
+   "beats": [
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "MARRIAGE FORM",
+        "GROOM: MR STICKMAN"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "desk",
+     "text": "At five to five, he turned the sign round, and stood on the wrong side of his own desk."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "june": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "QUESTION 7",
+        "IS HE RUSHING?"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "june",
+     "key": "kitchen",
+     "text": "What about the kitchen?"
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "pen",
+       "expr": "happy"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "come",
+     "text": "It'll have to come as it is."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "june": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "QUESTION 7",
+        "9 YEARS + 28 DAYS"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "speaker": "june",
+     "key": "hurry",
+     "text": "What's the hurry?"
+    }
+   ],
+   "cut": 1,
+   "clock": 5
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "fairley": {
+   "name": "Mrs Fairley",
+   "acc": [
+    "cardigan",
+    "bow"
+   ],
+   "style": "topbun",
+   "hair": [
+    232,
+    228,
+    226
+   ],
+   "skin": [
+    240,
+    198,
+    168
+   ],
+   "cloth": [
+    196,
+    120,
+    140
+   ],
+   "age": "old",
+   "soft": "1",
+   "voice": "bf_emma",
+   "speed": "0.97"
+  },
+  "ames": {
+   "name": "Mr Ames",
+   "acc": [
+    "cardigan",
+    "tie"
+   ],
+   "style": "waves",
+   "hair": [
+    214,
+    214,
+    216
+   ],
+   "skin": [
+    190,
+    136,
+    98
+   ],
+   "cloth": [
+    70,
+    80,
+    120
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.95"
+  },
+  "june": {
+   "name": "June",
+   "style": "ponytail",
+   "hair": [
+    110,
+    64,
+    40
+   ],
+   "skin": [
+    230,
+    182,
+    146
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "BY-0026",
+ "title": "She Got Married at 94. He Told Her Not to Rush.",
+ "design": "SPOT",
+ "theme": "Personal growth",
+ "ending_type": "second chance",
+ "premise": "Registrar Mr Stickman, engaged for nine years himself, must make sure a ninety-four-year-old bride is not hurrying into anything.",
+ "hook_question": "When is it too soon to be sure?",
+ "final_image": "Mr Stickman on the wrong side of his own desk, filling in the form he has handed to other people for years.",
+ "synopsis": "Mrs Fairley is ninety-four, and would like to get married on Tuesday. The form says Mr Stickman must ask if she has thought it over. He has been thinking his own over for nine years.",
+ "closing_question": "What are you waiting to be sure about?",
+ "hero_object": "the marriage form",
+ "inspired_by": [
+  "https://legacyproject.human.cornell.edu/page/3"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "wedding",
+  "love",
+  "never too late",
+  "funny",
+  "engagement",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "BRIDE:|AGE 94."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

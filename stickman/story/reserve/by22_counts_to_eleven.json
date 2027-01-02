@@ -1,0 +1,692 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "hospital",
+   "time": "night",
+   "weather": "rain",
+   "mood": "quiet",
+   "cast": {
+    "kerr": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1,
+     "expr": "closed"
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "...9 ...10 ...11"
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "kerr",
+     "key": "Eleven",
+     "text": "Nine. Ten. Eleven."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "2:00 AM",
+     "labels": {
+      "kerr": "AGE 92"
+     },
+     "key": "eleven",
+     "text": "The old fireman counted in his sleep, every night, out loud. He always stopped at eleven."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "noor": {
+       "act": "stand",
+       "x": 560,
+       "face": 1,
+       "expr": "sad"
+      },
+      "hero": {
+       "expr": "sad"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "noor",
+     "key": "save",
+     "text": "Sixty years. Those must be the ones he couldn't save."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "noor": {
+       "x": 1300
+      },
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "TO THE AMBULANCE SERVICE",
+        "I RESIGN"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 0.8,
+     "key": "pocket",
+     "text": "Mr Stickman knew about lists. After eleven years of driving the ambulance, there was a letter in his pocket."
+    }
+   ],
+   "clock": 2
+  },
+  {
+   "id": "s02",
+   "location": "hospital",
+   "time": "night",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "kerr": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b05",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "kerr",
+     "key": "night",
+     "text": "Bad night?"
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "notebook",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "6 NAMES"
+       ]
+      }
+     ],
+     "pause": 1.2,
+     "key": "wet",
+     "text": "Mr Stickman opened his notebook. There were six names in it. The last one was still wet."
+    },
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "notebook",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "hero",
+     "key": "does",
+     "text": "I write them down. So that somebody does."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.9,
+     "speaker": "kerr",
+     "key": "decent",
+     "text": "That's right. That's decent."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "kerr",
+     "key": "other",
+     "text": "Where's the other book?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "book",
+     "text": "What other book?"
+    }
+   ],
+   "cut": 1,
+   "clock": 2
+  },
+  {
+   "id": "s03",
+   "location": "hospital",
+   "time": "night",
+   "weather": "rain",
+   "mood": "warm",
+   "cast": {
+    "kerr": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "sit_chair",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "1 AND 2: MILL LANE, 1961",
+        "ONE UNDER EACH ARM"
+       ]
+      }
+     ],
+     "speaker": "kerr",
+     "key": "arm",
+     "text": "One and two were Mill Lane. One under each arm. They bit me."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "7: WOULDN'T LEAVE THE CAT",
+        "8: THE CAT"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.5,
+     "speaker": "kerr",
+     "key": "cat",
+     "text": "Seven wouldn't leave without the cat. I counted the cat."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "11: ONE YELLOW BOOT"
+       ]
+      }
+     ],
+     "pause": 0.9,
+     "speaker": "kerr",
+     "key": "now",
+     "text": "Eleven had one yellow boot. She'll be sixty now."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "hot": true,
+       "text": "THE ONES HE GOT OUT"
+      }
+     ],
+     "sfx": [
+      "heartbeat"
+     ],
+     "pause": 1.4,
+     "key": "out",
+     "text": "They weren't the ones he'd lost. They were the ones he got out."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "hear",
+     "text": "They don't tell us. We drop them at the door, and we never hear."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "kerr",
+     "key": "ask",
+     "text": "Then ask."
+    }
+   ],
+   "cut": 1,
+   "clock": 3
+  },
+  {
+   "id": "s04",
+   "location": "hallway",
+   "time": "night",
+   "weather": "rain",
+   "mood": "tense",
+   "cast": {
+    "noor": {
+     "x": 300,
+     "act": "stand",
+     "face": 1,
+     "prop": "paper"
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b17",
+     "actors": {
+      "noor": {
+       "act": "stand",
+       "prop": "paper",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "text": "AGAINST THE RULES"
+      }
+     ],
+     "speaker": "noor",
+     "key": "patients",
+     "text": "You know I can't tell you about patients. You'd be written up."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "TUESDAY. BOY, 7.",
+        "BLUE LIPS."
+       ]
+      }
+     ],
+     "pause": 0.7,
+     "speaker": "hero",
+     "key": "sleeve",
+     "text": "Write me up. Tuesday. A boy. He was holding my sleeve."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "noor": {
+       "act": "stand",
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "pause": 1.8,
+     "key": "time",
+     "text": "She looked at her screen for a long time."
+    },
+    {
+     "id": "b20",
+     "actors": {
+      "noor": {
+       "act": "stand",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "BAY 4",
+        "WANTS TOAST"
+       ]
+      }
+     ],
+     "sfx": [
+      "chime"
+     ],
+     "pause": 1.0,
+     "speaker": "noor",
+     "key": "toast",
+     "text": "Bay four. He's asked for toast. Twice."
+    }
+   ],
+   "cut": 1
+  },
+  {
+   "id": "s05",
+   "location": "hospital",
+   "time": "dawn",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "kerr": {
+     "x": 300,
+     "act": "sit_chair",
+     "face": 1,
+     "expr": "closed"
+    },
+    "hero": {
+     "x": 760,
+     "act": "sit_chair",
+     "face": -1,
+     "prop": "notebook"
+    }
+   },
+   "beats": [
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "prop": "notebook",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "(NEW PAGE)",
+        "1. TOAST"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.0,
+     "key": "back",
+     "text": "He turned the notebook over, and started from the back."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "closed"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "...10 ...11"
+      }
+     ],
+     "pause": 1.4,
+     "speaker": "kerr",
+     "key": "Eleven",
+     "text": "Ten. Eleven."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "sit_chair",
+       "expr": "normal",
+       "prop": "notebook"
+      }
+     },
+     "pause": 0.6,
+     "speaker": "hero",
+     "key": "stop",
+     "text": "You always stop there."
+    },
+    {
+     "id": "b24",
+     "actors": {
+      "kerr": {
+       "act": "sit_chair",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "(NEW PAGE)",
+        "1. TOAST"
+       ]
+      }
+     ],
+     "pause": 2.0,
+     "speaker": "kerr",
+     "key": "yours",
+     "text": "I was waiting for yours."
+    }
+   ],
+   "clock": 6
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "kerr": {
+   "name": "Mr Kerr",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "thin",
+   "hair": [
+    216,
+    216,
+    218
+   ],
+   "skin": [
+    232,
+    182,
+    146
+   ],
+   "cloth": [
+    120,
+    50,
+    44
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.92"
+  },
+  "noor": {
+   "name": "Noor",
+   "acc": [
+    "tie"
+   ],
+   "style": "ponytail",
+   "hair": [
+    40,
+    34,
+    40
+   ],
+   "skin": [
+    198,
+    146,
+    108
+   ],
+   "voice": "af_bella"
+  }
+ },
+ "episode_id": "BY-0022",
+ "title": "The Old Fireman Counted in His Sleep. Always to Eleven.",
+ "design": "NIGHT",
+ "theme": "Setbacks",
+ "ending_type": "bittersweet realization",
+ "premise": "On the night he has written his resignation, paramedic Mr Stickman sits by a ninety-two-year-old fireman who counts to eleven in his sleep, and assumes he is counting the ones he lost.",
+ "hook_question": "What does a man count for sixty years?",
+ "final_image": "A page in Mr Stickman's notebook, blank except for one line, and an old man who has stopped counting to wait for him.",
+ "synopsis": "Mr Kerr carried children out of fires, one under each arm. Now he counts in his sleep and stops at eleven. Mr Stickman keeps a list of his own, and tonight it got one name longer.",
+ "closing_question": "Which list do you keep: what you lost, or what you carried out?",
+ "hero_object": "the notebook with six names",
+ "inspired_by": [
+  "https://bestlifeonline.com/90-somethings/"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "firefighter",
+  "paramedic",
+  "burnout",
+  "hope",
+  "night shift",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "ALWAYS|TO ELEVEN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

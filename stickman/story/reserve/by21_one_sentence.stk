@@ -1,0 +1,45 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0021 | She Started German at 94. She Had One Sentence to Say. | RETRO | Friendship | reconciliation
+premise: Evening-class teacher Mr Stickman has a single student left, a ninety-four-year-old who wants to learn exactly one sentence before Friday, for a friend who is losing her English.
+hook: Why learn a whole language to say one sentence?
+final: Mr Stickman on a railway platform with a ticket, going to the friend who always came to him.
+synopsis: Mrs Lowe is ninety-four and starting German. She does not want the numbers, or the weather, or the way to the station. For seventy-one years her friend Greta has written to her in English. Now it is her turn.
+closing: Who has always been the one to make the effort with you?
+object: the letters from Greta
+inspired: https://bestlifeonline.com/90-somethings/
+tags: stickman, animated story, friendship, languages, pen friends, never too late, borrowed years, short film
+thumb: b02 | ONE STUDENT.|AGE 94.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast lowe: Mrs Lowe; acc=cardigan; style=topbun; hair=224,224,226; skin=226,178,142; cloth=90,60,110; age=old; soft=1; voice=bf_isabella; speed=0.95
+cast greta: Greta; acc=cardigan,glasses; style=curls; hair=230,230,232; skin=236,192,160; cloth=70,100,80; age=old; soft=1; voice=bf_emma; speed=0.9
+# s01 classroom night clear neutral | board=GERMAN_1 clock=7 | lowe x=290 act=stand f=1; hero x=780 act=stand f=-1 p=book
+b01 [hero act=hold p=book e=normal] {note x=540 y=640 hot=2: STUDENTS NEEDED: 6 / STUDENTS: 1} The class needed six students. It had ~one~.
+b02 [lowe act=stand e=happy] {lab lowe=AGE 94} (pause 0.4) @lowe I only need one ~sentence~. By Friday.
+b03 [hero act=talk p=book e=normal] @hero We usually start with ~hello~.
+b04 [lowe act=stand e=normal] (pause 0.6) @lowe I'm ninety-four. I'll skip ~hello~. And the numbers, and the way to the station.
+# s02 classroom night clear quiet | cut=1 board=GERMAN_1 clock=7 | lowe x=290 act=hold f=1 p=letter; hero x=780 act=stand f=-1
+b05 [lowe act=hold p=letter e=normal] {note x=540 y=640 hot=1: 1955 TO 2026 / 852 LETTERS} (sfx paper) She had a friend called Greta, in Hamburg. They'd met once, on a beach, and written every month for seventy-one ~years~.
+b06 [hero act=talk e=normal] (pause 0.3) @hero In ~German~?
+b07 [lowe act=stand p=letter e=sad] {text size=56 y=640: ALL IN ENGLISH} (pause 0.9) @lowe In English. I never even ~asked~ if it was hard.
+b08 [lowe act=hold p=letter e=sad] {note x=540 y=640 hot=3: DEAR PEGGY / THE GARDEN IS / DER GARTEN IST} (sfx paper) (pause 1.0) Then Greta got ill. The English was going first. Each letter had a bit ~less~.
+b09 [lowe act=stand p=letter e=normal] (pause 0.7) @lowe Seventy-one years she's come to my ~side~. I'd like to go to hers.
+# s03 classroom night clear neutral | cut=1 board=GERMAN_1 clock=8 | lowe x=290 act=stand f=1; hero x=780 act=stand f=-1 p=paper
+b10 [hero act=hold p=paper e=sad] {note x=540 y=640 hot=1: CLASS CANCELLED / TEACHER'S PAY: $0} (sfx stamp) On Tuesday the college cancelled the class. On Wednesday they both came ~anyway~.
+b10b [hero act=talk e=normal p=paper] {text size=54 y=640: 9 HOURS OF ONE SENTENCE} (pause 0.5) He should have gone home. He stayed until the caretaker put the ~lights~ out.
+b11 [lowe act=talk e=angry] {text size=56 y=640: ICH BIN NOCH DA} (pause 0.5) The sentence was four words long. She got three of them ~wrong~.
+b12 [hero act=stand e=happy p=none] (pause 0.4) @hero You just told her you're a ~hole~.
+b13 [lowe act=shrug e=happy] (pause 0.6) @lowe She's ~seen~ me worse.
+# s04 classroom night clear tense | cut=1 board=GERMAN_1 clock=9 | lowe x=290 act=stand f=1; hero x=780 act=phone f=-1 p=phone
+b14 [hero act=phone p=phone e=normal] {popup hot=1: SOL: / TRAIN'S AT 9. SEE YOU AT YOURS!} (sfx buzz) His phone buzzed. It was Sol. Every month, Sol took the train down to ~see~ him.
+b15 [lowe act=stand e=normal] (pause 0.3) @lowe And when do ~you~ go up?
+b16 [hero act=stand e=normal p=phone] (pause 0.4) @hero Oh, it's two hours each ~way~.
+b17 [hero act=slump e=wide p=phone] {note x=540 y=640 hot=2: SOL CAME: 61 TIMES / YOU WENT: 0} (pause 1.6) He heard himself ~say~ it.
+# s05 lounge day clear quiet | pics=few things=armchair@240@1290 | lowe x=250 act=sit_chair f=1 y=1290 p=phone; hero x=780 act=stand f=-1
+b18 [lowe act=sit_chair p=phone e=wide] {card FRIDAY|y=330} (sfx buzz) On Friday, they ~called~.
+# s06 bedroom day clear quiet | cut=1 | greta x=420 act=sit_up f=1 e=normal
+b19 [greta act=sit_up e=sad] {text size=54 y=640: HAMBURG} (pause 1.4) Greta looked at the screen politely, the way you look at a ~stranger~.
+b20 [greta act=sit_up e=wide] {text size=60 y=640 hot: ICH BIN NOCH DA.} (sfx heartbeat) (pause 1.6) @lowe I'm still ~here~, Greta.
+b21 [greta act=sit_up e=happy] {bubble x=560 y=640: FINALLY!} (sfx chime) (pause 1.0) @greta ~Peggy~! Your accent is terrible.
+# s07 station dusk clear hope | board=NORTHBOUND_9:00 train=1 | hero x=560 act=stand f=1 p=ticket
+b22 [hero act=phone p=phone e=normal] {popup hot=2: SOL: ON MY WAY TO STATION / YOU: STAY THERE.} (sfx buzz) That evening, Sol was already putting on his coat when he got a ~message~.
+b23 [hero act=hold p=ticket e=happy] {note x=540 y=640 hot=2: ONE TICKET, NORTH / MY TURN} (sfx train) (pause 1.9) @hero Stay there. It's my ~turn~.

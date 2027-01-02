@@ -1,0 +1,42 @@
+// Borrowed Years. Staged for its own design; the daily rotation does not change it.
+@ep BY-0027 | At 93, She Found Out Her Real Name | NIGHT | Relationships | quiet loss
+premise: Archive clerk Mr Stickman breaks a hundred-year seal for a ninety-three-year-old adopted as a baby, and finds a record of someone who kept coming back to look for her.
+hook: What if you had been called by the wrong name for ninety-three years?
+final: Mr Stickman at his kitchen table with a pen and an old photograph of a woman nobody can name any more.
+synopsis: Dot Kettle was left at a farm as a baby, and always believed that nobody wanted her. The file is sealed for seven more years, and she is ninety-three. Mr Stickman has the key, and a photograph in his wallet he has never asked about.
+closing: Who could you still ask, while there is somebody to ask?
+object: the sealed file
+inspired: https://bestlifeonline.com/90-somethings/, https://legacyproject.human.cornell.edu/page/20
+tags: stickman, animated story, adoption, family history, grandmothers, identity, borrowed years, short film
+thumb: b01 | REAL NAME:|SEALED.
+cast hero: Mr Stickman; acc=scarf; style=quiff; hair=52,38,34; skin=240,196,158; voice=am_michael
+cast dot: Dot Kettle; acc=cardigan; style=waves; hair=230,226,222; skin=228,180,146; cloth=110,80,60; age=old; soft=1; voice=bf_isabella; speed=0.93
+# s01 library night rain quiet | clock=6 things=table@540@1290@1@front | dot x=240 act=stand f=1; hero x=830 act=stand f=-1 p=box
+b01 [hero act=hold p=box e=normal] {note x=540 y=620 hot=2: BABY GIRL, 1933 / SEALED UNTIL 2033} (sfx thud) Her real name was in the box. The box was sealed for a hundred ~years~.
+b02 [dot act=stand e=normal] {lab dot=AGE 93} (pause 0.6) @dot There are seven left. I don't think I'll ~make~ it.
+b03 [hero act=talk p=box e=sad] @hero I'm sorry. I'd lose my ~job~.
+b04 [dot act=stand e=normal] (pause 0.7) @dot Of course. I only wondered if it was a ~nice~ one.
+# s02 library night rain sad | cut=1 clock=6 things=table@540@1290@1@front | dot x=240 act=stand f=1; hero x=830 act=stand f=-1
+b05 [dot act=stand e=normal] {note x=540 y=620 hot=1: KETTLE FARM / ONE BABY, ONE SUITCASE} @dot The Kettles took me in for the farm. They were ~fair~. They weren't unkind.
+b06 [dot act=stand e=sad] (pause 1.0) @dot I just always knew that somebody had looked at me, and said no ~thank~ you.
+b07 [hero act=think e=sad] (pause 1.2) She buttoned her coat. It took a while, with her ~hands~.
+b08 [hero act=reach e=normal] {text size=60 y=620 hot: SNAP.} (sfx crack) (pause 1.0) He broke the ~seal~.
+# s03 library night rain tense | cut=1 clock=7 things=table@540@1290@1@front,desklamp@580@1162@front | dot x=240 act=sit_chair f=1; hero x=830 act=stand f=-1 p=paper
+b09 [hero act=hold p=paper e=normal] {note x=540 y=620 hot=1: NAME: ROSE} (sfx paper) (pause 0.8) @hero It's ~Rose~. Your name was Rose.
+b10 [dot act=sit_chair e=wide] (pause 1.8) @dot ~Rose~. Oh. That's far too pretty for me.
+b11 [hero act=hold p=paper e=wide] {note x=540 y=620 hot=2: VISITORS / 4 JUNE 1933. MOTHER.} (sfx paper) (pause 0.8) There was a second page. It was a list of ~visitors~.
+b12 [hero act=hold p=paper e=sad] {note x=540 y=620 hot=4: 4 JUNE. MOTHER. / 11 JUNE. MOTHER. / 18 JUNE. MOTHER. / TOLD: CHILD GONE.} (pause 1.0) She'd come back after a week. And the week after ~that~.
+b13 [hero act=talk p=paper e=sad] {note x=540 y=620 hot=2: LAST VISIT: / MARCH 1951} (sfx heartbeat) (pause 1.4) @hero She asked for you for eighteen ~years~.
+b14 [dot act=sit_chair e=closed] (pause 2.4) Nobody turned a ~page~.
+b15 [dot act=sit_chair e=sad] (pause 1.2) @dot All that time. And I was ~cross~ with her.
+# s04 library night rain quiet | cut=1 clock=8 things=table@540@1290@1@front,desklamp@580@1162@front | dot x=240 act=sit_chair f=1; hero x=830 act=stand f=-1 p=photo
+b16 [hero act=hold p=photo e=normal] {thing photo x=540 y=620 pic=wedding w=280 h=210} (sfx paper) Mr Stickman took out his wallet. There was a photograph in it he'd had for ~years~.
+b17 [dot act=sit_chair e=normal] {thing photo x=540 y=620 pic=wedding w=280 h=210} (pause 0.5) @dot Who are ~they~?
+b18 [hero act=stand p=photo e=sad] {thing photo x=540 y=620 pic=wedding w=280 h=210} (pause 0.9) @hero My gran kept it by her bed. I never ~asked~.
+b19 [dot act=sit_chair e=happy] (pause 0.4) @dot Well, ask her ~tonight~.
+b20 [hero act=slump p=photo e=sad] {text size=54 y=620: LAST SPRING} (pause 2.0) He looked at the photograph, and didn't ~answer~.
+b21 [dot act=sit_chair e=sad] (pause 1.2) @dot Oh, love. Then write down what you ~do~ know. Somebody will want it.
+# s05 apartment night rain quiet | clock=11 things=table@540@1290@0.9@front | hero x=800 act=sit_chair f=-1 p=pen
+b22 [hero act=sit_chair p=pen e=normal] {card NO JOB. ONE PEN.} (pause 0.8) He was home early. He didn't have to be up in the ~morning~.
+b23 [hero act=sit_chair p=pen e=sad] {note x=540 y=620 hot=3: (BACK OF THE PHOTO) / GRAN'S BEDSIDE. LEFT SIDE. / SHE SAID GOODNIGHT TO THEM.} (sfx paper) (pause 1.4) On the back, he wrote everything he ~knew~.
+b24 [hero act=sit_chair p=pen e=closed] {note x=540 y=620 hot=3: (BACK OF THE PHOTO) / GRAN'S BEDSIDE. LEFT SIDE. / SHE SAID GOODNIGHT TO THEM.} (pause 2.4) It was two ~lines~.

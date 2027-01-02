@@ -1,0 +1,725 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "moss": {
+     "x": 270,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "moss": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "9:00 AM",
+        "WITHDRAW: $24.00"
+       ]
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "key": "bank",
+     "text": "Every morning, Mr Moss took twenty-four dollars out of the bank."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "moss": "AGE 91"
+     },
+     "speaker": "hero",
+     "key": "walk",
+     "text": "You could take it out once a week, sir. Save the walk."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "moss": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.5,
+     "speaker": "moss",
+     "key": "Thursday",
+     "text": "You can't take out Thursday on a Monday."
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "moss": {
+       "act": "raise",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "24 HOURS",
+        "24 DOLLARS"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "gone",
+     "text": "One dollar for every hour of the day. And one rule. By midnight, it had to be gone."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "spend",
+     "text": "What do you spend it on?"
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "moss": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 3,
+       "lines": [
+        "$3 TEA",
+        "$6 FLOWERS, FOR THE BUS DRIVER",
+        "$1 BET WITH A CHILD (LOST)"
+       ]
+      }
+     ],
+     "pause": 0.5,
+     "speaker": "moss",
+     "key": "child",
+     "text": "Yesterday? Tea. Flowers for the bus driver. And I lost a bet with a child."
+    }
+   ],
+   "clock": 9,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "office",
+   "time": "day",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "moss": {
+     "x": 270,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "moss": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "speaker": "moss",
+     "key": "you",
+     "text": "And what do you save?"
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "HOLIDAY NOT TAKEN:",
+        "164 DAYS"
+       ]
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "Days",
+     "text": "Days. I've got a hundred and sixty-four. I've never touched them."
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "moss": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "moss",
+     "key": "interest",
+     "text": "What's the interest?"
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "hero": {
+       "act": "think",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 600,
+       "text": "0%"
+      }
+     ],
+     "pause": 1.3,
+     "key": "any",
+     "text": "He looked it up. There wasn't any."
+    }
+   ],
+   "cut": 1,
+   "clock": 10,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "office",
+   "time": "day",
+   "weather": "rain",
+   "mood": "sad",
+   "cast": {
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "THURSDAY, 9:00 AM",
+     "key": "ready",
+     "text": "On Thursday, he counted out twenty-four dollars, and had it ready."
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "9:20 ... 10:00 ..."
+      }
+     ],
+     "pause": 1.6,
+     "key": "counter",
+     "text": "By ten, it was still on the counter."
+    }
+   ],
+   "cut": 1,
+   "clock": 9,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "office",
+   "time": "day",
+   "weather": "rain",
+   "mood": "grief",
+   "cast": {
+    "ida": {
+     "x": 270,
+     "act": "hold",
+     "face": 1,
+     "prop": "letter"
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b13",
+     "actors": {
+      "ida": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "card": "3:00 PM",
+     "sfx": [
+      "door"
+     ],
+     "key": "envelope",
+     "text": "At three, a woman in a black coat brought him an envelope."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "ida": {
+       "act": "talk",
+       "prop": "letter",
+       "expr": "sad"
+      }
+     },
+     "pause": 0.8,
+     "speaker": "ida",
+     "key": "do",
+     "text": "He said the man at the bank would know what to do."
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "ida": {
+       "act": "stand",
+       "prop": null
+      },
+      "hero": {
+       "act": "hold",
+       "prop": "letter",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "$9.00",
+        "FELL ASLEEP AT 3. SORRY.",
+        "SPEND IT FOR ME."
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "pause": 1.6,
+     "key": "dollars",
+     "text": "Inside were nine dollars."
+    },
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "pause": 1.4,
+     "key": "hours",
+     "text": "Mr Stickman looked at the clock. It was three in the afternoon. Nine hours."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "WINDOW CLOSED",
+        "BACK IN 164 DAYS"
+       ]
+      }
+     ],
+     "sfx": [
+      "stamp"
+     ],
+     "pause": 0.9,
+     "key": "sign",
+     "text": "There were eleven people in the queue. He put up a sign."
+    }
+   ],
+   "cut": 1,
+   "clock": 3,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "counter",
+     "x": 700.0,
+     "y": 1290.0,
+     "s": 0.8,
+     "front": true
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "location": "street",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "warm",
+   "cast": {
+    "hero": {
+     "x": 560,
+     "act": "stand",
+     "face": 1,
+     "prop": "flower"
+    }
+   },
+   "beats": [
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "hold",
+       "prop": "flower",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "$2 TEA",
+        "$4 A FLOWER",
+        "$1 BET WITH A CHILD (LOST)"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "key": "cried",
+     "text": "He bought tea. He bought a flower for the bus driver, who cried."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "happy",
+       "prop": null
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "$2 LEFT"
+      }
+     ],
+     "key": "professional",
+     "text": "He lost a bet with a child. He suspected the child was a professional."
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "location": "street",
+   "time": "night",
+   "weather": "clear",
+   "mood": "hope",
+   "cast": {
+    "busker": {
+     "x": 310,
+     "act": "hold",
+     "face": 1,
+     "prop": "guitar"
+    },
+    "hero": {
+     "x": 760,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "11:58 PM",
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "hot": true,
+       "text": "$1 LEFT"
+      }
+     ],
+     "key": "left",
+     "text": "At two minutes to midnight, he had one dollar left."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "ding"
+     ],
+     "pause": 0.8,
+     "key": "case",
+     "text": "He put it in the guitar case."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "busker": {
+       "act": "hold",
+       "prop": "guitar",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "$0"
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "busker",
+     "key": "requests",
+     "text": "Any requests?"
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "closed"
+      }
+     },
+     "sfx": [
+      "chime"
+     ],
+     "pause": 2.0,
+     "speaker": "hero",
+     "key": "long",
+     "text": "Something long."
+    }
+   ],
+   "cut": 1
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "moss": {
+   "name": "Mr Moss",
+   "acc": [
+    "cardigan",
+    "glasses"
+   ],
+   "style": "waves",
+   "hair": [
+    220,
+    218,
+    214
+   ],
+   "skin": [
+    184,
+    130,
+    92
+   ],
+   "cloth": [
+    170,
+    120,
+    50
+   ],
+   "age": "old",
+   "voice": "bm_daniel",
+   "speed": "0.95"
+  },
+  "ida": {
+   "name": "Ida",
+   "style": "bob",
+   "hair": [
+    90,
+    60,
+    44
+   ],
+   "skin": [
+    198,
+    146,
+    108
+   ],
+   "voice": "af_nicole"
+  },
+  "busker": {
+   "name": "Busker",
+   "acc": [
+    "beanie"
+   ],
+   "style": "ponytail",
+   "hair": [
+    150,
+    90,
+    50
+   ],
+   "skin": [
+    236,
+    190,
+    154
+   ],
+   "voice": "am_puck"
+  }
+ },
+ "episode_id": "BY-0018",
+ "title": "He Took Out $24 Every Morning. By Midnight It Was Gone.",
+ "design": "SPOT",
+ "theme": "Personal growth",
+ "ending_type": "bittersweet realization",
+ "premise": "Bank clerk Mr Stickman, who never takes a day off, serves a ninety-one-year-old who withdraws one dollar for every hour of the day and must never bring any back.",
+ "hook_question": "Why would a man take out exactly twenty-four dollars every single day?",
+ "final_image": "Mr Stickman under a street lamp at two minutes to midnight, putting his last dollar into a guitar case.",
+ "synopsis": "Every morning at nine, Mr Moss takes out twenty-four dollars, and by midnight he has to have spent it. Mr Stickman saves everything, including a hundred and sixty-four days of holiday. Then one morning an envelope comes instead.",
+ "closing_question": "What would you spend today on, if you couldn't keep it?",
+ "hero_object": "the twenty-four dollars",
+ "inspired_by": [
+  "https://legacyproject.human.cornell.edu/page/20"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "time",
+  "live today",
+  "work life",
+  "savings",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b01",
+  "text": "$24 A DAY.|WHY?"
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}

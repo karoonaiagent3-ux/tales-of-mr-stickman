@@ -1,0 +1,756 @@
+{
+ "scenes": [
+  {
+   "id": "s01",
+   "location": "gym",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "lamb": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b01",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 54,
+       "y": 600,
+       "text": "NEVER AGAIN."
+      }
+     ],
+     "key": "down",
+     "text": "Mr Stickman came to learn judo so that nothing could ever knock him down again."
+    },
+    {
+     "id": "b02",
+     "actors": {
+      "lamb": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "labels": {
+      "lamb": "AGE 100"
+     },
+     "key": "coat",
+     "text": "The teacher was a hundred years old. He weighed about as much as a wet coat."
+    },
+    {
+     "id": "b03",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "normal"
+      }
+     },
+     "speaker": "hero",
+     "key": "first",
+     "text": "What do we do first?"
+    },
+    {
+     "id": "b04",
+     "actors": {
+      "lamb": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LESSON 1",
+        "FALL DOWN"
+       ]
+      }
+     ],
+     "pause": 0.6,
+     "speaker": "lamb",
+     "key": "down",
+     "text": "Fall down."
+    },
+    {
+     "id": "b05",
+     "actors": {
+      "hero": {
+       "act": "lie",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "fx": "shake",
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 1,
+       "lines": [
+        "LESSON 1",
+        "FALL DOWN"
+       ]
+      }
+     ],
+     "pause": 0.8,
+     "key": "did",
+     "text": "So he did. It hurt."
+    },
+    {
+     "id": "b06",
+     "actors": {
+      "lamb": {
+       "act": "point",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "SLAP THE MAT"
+      }
+     ],
+     "speaker": "lamb",
+     "key": "hand",
+     "text": "Slap the mat as you land. Open hand. Give the floor some of it."
+    }
+   ],
+   "plain": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "mat",
+     "x": 540.0,
+     "y": 1296.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "location": "gym",
+   "time": "day",
+   "weather": "clear",
+   "mood": "neutral",
+   "cast": {
+    "lamb": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 780,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b07",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "angry"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "LESSON 2: FALL DOWN",
+        "LESSON 9: FALL DOWN"
+       ]
+      }
+     ],
+     "sfx": [
+      "thud"
+     ],
+     "key": "nine",
+     "text": "Lesson two was falling down. So was lesson nine."
+    },
+    {
+     "id": "b08",
+     "actors": {
+      "hero": {
+       "act": "talk",
+       "expr": "angry"
+      }
+     },
+     "pause": 0.3,
+     "speaker": "hero",
+     "key": "win",
+     "text": "When do we learn to win?"
+    },
+    {
+     "id": "b09",
+     "actors": {
+      "lamb": {
+       "act": "shrug",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.7,
+     "speaker": "lamb",
+     "key": "that",
+     "text": "Oh, anyone can do that. It's only standing there."
+    },
+    {
+     "id": "b10",
+     "actors": {
+      "kit": {
+       "act": "stand",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 56,
+       "y": 600,
+       "text": "4 YEARS IN"
+      }
+     ],
+     "pause": 0.4,
+     "speaker": "kit",
+     "key": "brilliant",
+     "text": "I've been coming for four years. I'm brilliant at falling."
+    }
+   ],
+   "cut": 1,
+   "plain": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "mat",
+     "x": 540.0,
+     "y": 1296.0
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "location": "gym",
+   "time": "dusk",
+   "weather": "clear",
+   "mood": "quiet",
+   "cast": {
+    "lamb": {
+     "x": 360,
+     "act": "sit_floor",
+     "face": 1
+    },
+    "hero": {
+     "x": 720,
+     "act": "sit_floor",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b11",
+     "actors": {
+      "lamb": {
+       "act": "sit_floor",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "lamb",
+     "key": "fallen",
+     "text": "How many times have you fallen?"
+    },
+    {
+     "id": "b12",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "STICKMAN'S NOODLES",
+        "CLOSED"
+       ]
+      }
+     ],
+     "pause": 1.0,
+     "speaker": "hero",
+     "key": "lose",
+     "text": "Once. I had a noodle stall. It took eleven years to build and one winter to lose."
+    },
+    {
+     "id": "b13",
+     "actors": {
+      "lamb": {
+       "act": "sit_floor",
+       "expr": "wide"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "ONCE?"
+      }
+     ],
+     "pause": 0.8,
+     "speaker": "lamb",
+     "key": "Once",
+     "text": "Once? Well, no wonder it hurt."
+    },
+    {
+     "id": "b14",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "normal"
+      }
+     },
+     "pause": 0.4,
+     "speaker": "hero",
+     "key": "you",
+     "text": "How many times have you?"
+    },
+    {
+     "id": "b15",
+     "actors": {
+      "lamb": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "FALLS: 40,000",
+        "GOT UP: 40,000"
+       ]
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.9,
+     "speaker": "lamb",
+     "key": "number",
+     "text": "About forty thousand. I've got up the same number. You can check."
+    }
+   ],
+   "cut": 1,
+   "plain": 1,
+   "things": [
+    {
+     "kind": "thing",
+     "name": "mat",
+     "x": 540.0,
+     "y": 1296.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "location": "street",
+   "time": "night",
+   "weather": "snow",
+   "mood": "tense",
+   "cast": {
+    "hero": {
+     "x": 300,
+     "act": "walk",
+     "to": 560,
+     "face": 1,
+     "prop": "paper"
+    }
+   },
+   "beats": [
+    {
+     "id": "b16",
+     "actors": {
+      "hero": {
+       "act": "walk",
+       "to": 560,
+       "prop": "paper",
+       "expr": "normal"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "STALL 14 TO RENT",
+        "DEPOSIT: $2,000"
+       ]
+      }
+     ],
+     "sfx": [
+      "paper"
+     ],
+     "key": "car",
+     "text": "He'd carried the advert about for a month. The only thing he had left to sell was his car."
+    },
+    {
+     "id": "b17",
+     "actors": {
+      "hero": {
+       "act": "lie",
+       "expr": "wide",
+       "prop": null
+      }
+     },
+     "sfx": [
+      "whoosh",
+      "thud"
+     ],
+     "fx": "shake",
+     "show": [
+      {
+       "kind": "text",
+       "size": 80,
+       "y": 600,
+       "hot": true,
+       "text": "ICE."
+      }
+     ],
+     "pause": 1.0,
+     "key": "ice",
+     "text": "He was looking at the advert when he found the ice."
+    },
+    {
+     "id": "b18",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "wide"
+      }
+     },
+     "pause": 1.4,
+     "key": "road",
+     "text": "He lay there. His hand was stinging. He had slapped the road."
+    },
+    {
+     "id": "b19",
+     "actors": {
+      "hero": {
+       "act": "sit_floor",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "text",
+       "size": 60,
+       "y": 600,
+       "text": "NOTHING BROKEN"
+      }
+     ],
+     "sfx": [
+      "pop"
+     ],
+     "pause": 0.8,
+     "key": "broken",
+     "text": "Nothing was broken. He started to laugh."
+    }
+   ],
+   "seed": 5
+  },
+  {
+   "id": "s05",
+   "location": "cafe",
+   "time": "dusk",
+   "weather": "snow",
+   "mood": "quiet",
+   "cast": {
+    "hero": {
+     "x": 700,
+     "act": "stand",
+     "face": -1
+    }
+   },
+   "beats": [
+    {
+     "id": "b20",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "normal"
+      }
+     },
+     "card": "STALL 14. DAY ONE.",
+     "y": 330.0,
+     "sfx": [
+      "chime"
+     ],
+     "key": "stall",
+     "text": "He sold the car. He signed for the stall."
+    },
+    {
+     "id": "b21",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "sad"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "BOWLS MADE: 40",
+        "BOWLS SOLD: 0"
+       ]
+      }
+     ],
+     "pause": 1.4,
+     "key": "none",
+     "text": "On the first day, he made forty bowls. He sold none."
+    },
+    {
+     "id": "b22",
+     "actors": {
+      "hero": {
+       "act": "slump",
+       "expr": "closed"
+      }
+     },
+     "pause": 1.6,
+     "key": "light",
+     "text": "At nine o'clock, he turned off the light."
+    },
+    {
+     "id": "b23",
+     "actors": {
+      "hero": {
+       "act": "reach",
+       "expr": "normal"
+      }
+     },
+     "sfx": [
+      "thud"
+     ],
+     "show": [
+      {
+       "kind": "text",
+       "size": 90,
+       "y": 600,
+       "hot": true,
+       "text": "SLAP."
+      }
+     ],
+     "pause": 1.2,
+     "key": "hand",
+     "text": "Then he slapped the counter. Open hand."
+    }
+   ],
+   "clock": 9
+  },
+  {
+   "id": "s06",
+   "location": "cafe",
+   "time": "dusk",
+   "weather": "snow",
+   "mood": "hope",
+   "cast": {
+    "lamb": {
+     "x": 290,
+     "act": "stand",
+     "face": 1
+    },
+    "hero": {
+     "x": 740,
+     "act": "stand",
+     "face": -1,
+     "prop": "pot"
+    }
+   },
+   "beats": [
+    {
+     "id": "b24",
+     "actors": {
+      "hero": {
+       "act": "stand",
+       "expr": "wide"
+      }
+     },
+     "sfx": [
+      "door"
+     ],
+     "pause": 0.7,
+     "speaker": "lamb",
+     "key": "sound",
+     "text": "Nice sound."
+    },
+    {
+     "id": "b25",
+     "actors": {
+      "lamb": {
+       "act": "stand",
+       "expr": "happy"
+      },
+      "hero": {
+       "act": "hold",
+       "prop": "pot",
+       "expr": "happy"
+      }
+     },
+     "show": [
+      {
+       "kind": "note",
+       "x": 540,
+       "y": 600,
+       "hot": 2,
+       "lines": [
+        "BOWLS SOLD: 1",
+        "DAY TWO: 11 AM"
+       ]
+      }
+     ],
+     "sfx": [
+      "ding"
+     ],
+     "pause": 1.8,
+     "speaker": "lamb",
+     "key": "again",
+     "text": "One bowl, please. And again tomorrow."
+    }
+   ],
+   "cut": 1
+  }
+ ],
+ "characters": {
+  "hero": {
+   "name": "Mr Stickman",
+   "acc": [
+    "scarf"
+   ],
+   "style": "quiff",
+   "hair": [
+    52,
+    38,
+    34
+   ],
+   "skin": [
+    240,
+    196,
+    158
+   ],
+   "voice": "am_michael"
+  },
+  "lamb": {
+   "name": "Mr Lamb",
+   "acc": [
+    "cardigan"
+   ],
+   "style": "thin",
+   "hair": [
+    224,
+    224,
+    224
+   ],
+   "skin": [
+    230,
+    182,
+    146
+   ],
+   "cloth": [
+    230,
+    230,
+    230
+   ],
+   "age": "old",
+   "voice": "bm_lewis",
+   "speed": "0.95"
+  },
+  "kit": {
+   "name": "Kit",
+   "acc": [
+    "headband"
+   ],
+   "style": "ponytail",
+   "hair": [
+    50,
+    40,
+    40
+   ],
+   "skin": [
+    206,
+    154,
+    116
+   ],
+   "voice": "af_nicole"
+  }
+ },
+ "episode_id": "BY-0017",
+ "title": "At 100, He Taught Only One Thing: How to Fall",
+ "design": "RETRO",
+ "theme": "Setbacks",
+ "ending_type": "second chance",
+ "premise": "After his noodle stall goes under, Mr Stickman joins a judo class to become someone who never falls again, but its hundred-year-old teacher will not teach him anything else.",
+ "hook_question": "Why would a judo teacher never teach you to win?",
+ "final_image": "Mr Stickman behind a new stall after a day with no customers, slapping the counter with an open hand.",
+ "synopsis": "Mr Lamb is a hundred and still teaches judo on Tuesdays. Lesson one is falling down. So is lesson nine. Mr Stickman, who has lost his shop and his nerve, would like to know when they get to the good part.",
+ "closing_question": "What did you stop doing after you fell once?",
+ "hero_object": "the practice mat",
+ "inspired_by": [
+  "https://www.service95.com/life-lessons-from-100-year-olds"
+ ],
+ "tags": [
+  "stickman",
+  "animated story",
+  "failure",
+  "starting again",
+  "judo",
+  "courage",
+  "small business",
+  "borrowed years",
+  "short film"
+ ],
+ "thumbnail": {
+  "beat": "b04",
+  "text": "LESSON 1:|FALL DOWN."
+ },
+ "narrator_voice": "bm_george",
+ "speed": 1.08
+}
